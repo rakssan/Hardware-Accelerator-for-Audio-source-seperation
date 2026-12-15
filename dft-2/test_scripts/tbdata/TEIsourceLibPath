@@ -1,0 +1,3 @@
+SOURCE=/home/kite/FYP/dft-2/test_scripts/mac_unit.test_netlist.v
+TECHLIB=/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v
+RUNDIR=/home/kite/FYP/dft-2/

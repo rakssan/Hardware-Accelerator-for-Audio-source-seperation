@@ -1,0 +1,11 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+mac_unit.v
+tb_mac_unit.v
+-access
++rwc
+-gui
+-coverage
+all

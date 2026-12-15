@@ -1,0 +1,1010 @@
+
+Cadence Tempus(TM) Timing Signoff Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.18-s100_1, built Mon Jul 24 10:44:52 PDT 2023
+Options:	
+Date:		Fri Oct 23 09:32:23 2026
+Host:		cad08 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+
+License:
+		[09:32:24.395681] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+		tpsxl	Tempus Timing Signoff Solution XL	21.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (15 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_7895_49JBHL'.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+<CMD> read_design -physical_data mac_unit.enc.dat/ mac_unit
+# Tempus Timing Signoff Solution 21.18-s100_1
+# read_design
+#  -physical_data 1
+#  dir mac_unit.enc.dat/ mac_unit
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'mac_unit' saved by 'Innovus' '21.15-s110_1' on 'Wed Oct 21 14:17:05 2026'.
+#% Begin Load MMMC data ... (date=10/23 09:34:31, mem=943.5M)
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=10/23 09:34:32, total cpu=0:00:00.0, real=0:00:01.0, peak res=943.6M, current mem=943.6M)
+rc_corner
+
+Loading LEF file /home/kite/FYP/Pd/mac_unit.enc.dat/libs/lef/gsclib090_translated.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+Set DBUPerIGU to M2 pitch 580.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/kite/FYP/Pd/mac_unit.enc.dat/viewDefinition.tcl
+Reading slow_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+Read 479 cells in library 'slow' 
+Reading fast_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+Read 479 cells in library 'fast' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=43.0M, fe_cpu=0.48min, fe_real=2.17min, fe_mem=1041.0M) ***
+#% Begin Load netlist data ... (date=10/23 09:34:33, mem=1006.4M)
+*** Begin netlist parsing (mem=1041.0M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Reading verilogBinary netlist '/home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1192.992M, initial mem = 481.699M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1193.0M) ***
+#% End Load netlist data ... (date=10/23 09:34:33, total cpu=0:00:00.4, real=0:00:00.0, peak res=1114.3M, current mem=1102.3M)
+Top level cell is mac_unit.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Building hierarchical netlist for Cell mac_unit ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 967 modules.
+** info: there are 946 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1545.438M, initial mem = 481.699M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Loading preference file /home/kite/FYP/Pd/mac_unit.enc.dat/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Signoff Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Signoff Solution. To avoid this message, remove this option from your scripts.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+#WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+#WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Change floorplan default-technical-site to 'gsclib090site'.
+/home/kite/FYP/Pd/mac_unit.enc.dat/mmmc/modes/sdc/sdc.sdc
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.gz (mem = 1800.5M).
+#% Begin Load floorplan data ... (date=10/23 09:34:34, mem=1611.4M)
+*info: reset 991 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 189660 183860)
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.spr.gz (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+28 swires and 86 svias were compressed
+28 swires and 62 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1613.4M, current mem=1613.4M)
+There are 10 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+#% End Load floorplan data ... (date=10/23 09:34:34, total cpu=0:00:00.1, real=0:00:00.0, peak res=1626.7M, current mem=1626.7M)
+#% Begin Load SymbolTable ... (date=10/23 09:34:34, mem=1626.7M)
+#% End Load SymbolTable ... (date=10/23 09:34:35, total cpu=0:00:00.0, real=0:00:01.0, peak res=1627.0M, current mem=1627.0M)
+Loading place ...
+#% Begin Load placement data ... (date=10/23 09:34:35, mem=1627.0M)
+Reading placement file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Checked 2 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1817.5M) ***
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Total net length = 9.924e+03 (5.030e+03 4.894e+03) (ext = 2.400e+03)
+#% End Load placement data ... (date=10/23 09:34:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=1628.9M, current mem=1628.9M)
+Reading PG file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Wed Oct 21 14:17:04 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1814.5M) ***
+#% Begin Load routing data ... (date=10/23 09:34:35, mem=1629.3M)
+Reading routing file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.route.gz.
+Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026 Format: 20.1) ...
+*** Total 991 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1815.5M) ***
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+#% End Load routing data ... (date=10/23 09:34:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=1631.1M, current mem=1631.1M)
+Reading property file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1819.5M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: worst_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+ 
+ Analysis View: best_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+#% Begin Load power constraints ... (date=10/23 09:34:36, mem=1635.1M)
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=10/23 09:34:36, total cpu=0:00:00.0, real=0:00:00.0, peak res=1642.6M, current mem=1642.6M)
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (EMS-62):	Message <IMPCTE-290> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+**WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+max_delay min_delay
+#% Begin load AAE data ... (date=10/23 09:34:36, mem=1665.5M)
+AAE DB initialization (MEM=1875.51 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=10/23 09:34:36, total cpu=0:00:00.6, real=0:00:00.0, peak res=1671.7M, current mem=1671.7M)
+Restoring CCOpt config...
+  Extracting original clock gating for sys_clk...
+    clock_tree sys_clk contains 32 sinks and 0 clock gates.
+  Extracting original clock gating for sys_clk done.
+  The skew group sys_clk/sdc was created. It contains 32 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:04.3, real=0:00:05.0, peak res=1696.0M, current mem=1678.7M)
+Loading  (mac_unit)
+Traverse HInst (mac_unit)
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> read_spef mac_unit.spef
+Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+
+SPEF files for RC Corner rc_corner:
+Top-level spef file 'mac_unit.spef'.
+Start spef parsing (MEM=1903.51).
+SPEF file mac_unit.spef.
+Number of Resistors     : 12293
+Number of Ground Caps   : 9556
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=1940.51 CPU=0:00:00.1 REAL=0:00:00.0).
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+<CMD> read_sdf mac_unit.sdf
+**WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2074.98)
+/home/kite/FYP/Pd/mac_unit.enc.dat/mmmc/modes/sdc/sdc.sdc
+End delay calculation. (MEM=2197.57 CPU=0:00:00.3 REAL=0:00:01.0)
+End delay calculation (fullDC). (MEM=2197.57 CPU=0:00:00.3 REAL=0:00:01.0)
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> fit
+<CMD> gui_select -next -point {30.159 117.4935}
+<CMD> gui_select -next -point {173.5865 123.6165}
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Estimated cell power/ground rail width = 0.408 um
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X2) to NAND2X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2XL
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2XL.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2XL) to NAND2X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2X1.
+<CMD_INTERNAL> redraw
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2XL
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2XL.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2XL) to NAND2X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7879__7098 -cell OAI21X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g7879__7098 (OAI21X2) to OAI21X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7879__7098 -cell OAI21XL
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g7879__7098 (OAI21X1) to OAI21XL.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7879__7098 -cell OAI21X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g7879__7098 (OAI21XL) to OAI21X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7708__5122 -cell ADDFX1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g7708__5122 (ADDFHX2) to ADDFX1.
+<CMD_INTERNAL> redraw
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {} -cell ADDFX1
+**ERROR: (UI-310):	Empty instance-list specified with option '-inst' in 'change_cell' command.
+**ERROR: (IMPSYT-7004):	Failed to execute change_cell command.
+<CMD_INTERNAL> redraw
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7708__5122 -cell ADDFX1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize csa_tree_ADD_TC_OP_groupi_g7708__5122 (ADDFX1) to ADDFX1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst g1305__6783 -cell AO22X1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize g1305__6783 (AO22XL) to AO22X1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst g1305__6783 -cell AO22XL
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize g1305__6783 (AO22X1) to AO22XL.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {acc_reg[1]} -cell DFFRHQX1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize acc_reg[1] (DFFRHQX4) to DFFRHQX1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {acc_reg[1]} -cell DFFRHQX2
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize acc_reg[1] (DFFRHQX1) to DFFRHQX2.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {acc_reg[1]} -cell DFFRHQX4
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize acc_reg[1] (DFFRHQX2) to DFFRHQX4.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> fit
+<CMD> deselectAll
+<CMD> selectWire 35.1650 36.6150 35.3050 38.4950 2 csa_tree_ADD_TC_OP_groupi_n_161
+<CMD> deselectAll
+<CMD> selectInst {acc_reg[0]}
+<CMD> deselectAll
+<CMD> selectInst FE_RC_514_0
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8032__8246
+<CMD> deselectAll
+<CMD> selectWire 61.2650 68.5150 61.4050 69.8150 2 {acc[12]}
+<CMD> deselectAll
+<CMD> selectWire 43.8650 43.8650 44.0050 46.0350 2 csa_tree_ADD_TC_OP_groupi_n_275
+<CMD> deselectAll
+<CMD> selectWire 86.2750 46.1950 86.9150 46.3150 1 FE_OFN2_n_17
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7936__5107
+<CMD> deselectAll
+<CMD> selectWire 40.0950 1.2350 40.2350 21.6750 4 {w[1]}
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7537__6783
+<CMD> deselectAll
+<CMD> selectWire 4.3100 55.8400 90.5200 57.6400 9 VDD
+<CMD> deselectAll
+<CMD> selectInst FE_RC_454_0
+<CMD> deselectAll
+<CMD> selectInst FE_DBTC2_csa_tree_ADD_TC_OP_groupi_n_439
+<CMD> deselectAll
+<CMD> selectInst FE_RC_605_0
+<CMD> deselectAll
+<CMD> selectInst {acc_reg[19]}
+<CMD> deselectAll
+<CMD> selectInst FE_RC_253_0
+<CMD> deselectAll
+<CMD> selectWire 36.9050 27.6250 43.4250 27.7650 3 FE_OCPN7_acc_4
+<CMD> deselectAll
+<CMD> selectInst {acc_reg[21]}
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7879__7098
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8206__2883
+<CMD> deselectAll
+<CMD> selectWire 18.3450 42.9950 26.8950 43.1350 3 {x[3]}
+<CMD> deselectAll
+<CMD> selectWire 25.3050 65.0350 41.3950 65.1750 3 csa_tree_ADD_TC_OP_groupi_n_607
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8032__8246
+<CMD> deselectAll
+<CMD> selectInst FE_RC_400_0
+<CMD> deselectAll
+<CMD_INTERNAL> zoomBox -108.11850 -31.18500 187.21600 108.77800
+<CMD_INTERNAL> zoomBox -59.80150 -3.03550 153.57850 98.08800
+<CMD_INTERNAL> fit
+<CMD> selectInst g8284
+<CMD> deselectAll
+<CMD> selectInst FE_RC_609_0
+<CMD> deselectAll
+<CMD> selectWire 36.0350 51.0300 36.1750 51.4750 2 csa_tree_ADD_TC_OP_groupi_n_128
+<CMD> deselectAll
+<CMD> selectWire 51.1150 30.2350 53.2850 30.3750 3 csa_tree_ADD_TC_OP_groupi_n_152
+<CMD> gui_select -rect {104.56350 40.49150 102.15100 40.67700}
+<CMD> deselectAll
+<CMD> selectWire 62.4250 54.8850 68.3650 55.0250 3 rst_n
+<CMD> deselectAll
+<CMD> selectWire 30.5250 45.8950 30.6650 52.4150 4 {x[3]}
+<CMD> deselectAll
+<CMD> selectInst {acc_reg[20]}
+<CMD> deselectAll
+<CMD> selectInst FE_RC_105_0
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8029__2802
+<CMD> deselectAll
+<CMD> selectInst fopt8262
+<CMD> deselectAll
+<CMD_INTERNAL> zoomBox 0.41300 23.96150 111.79900 76.74900
+<CMD_INTERNAL> zoomBox 10.19000 28.63950 104.86900 73.50900
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7919__1881
+<CMD> deselectAll
+<CMD> selectInst FE_RC_404_0
+<CMD> deselectAll
+<CMD> selectInst g8282
+<CMD> deselectAll
+<CMD> selectInst FE_RC_387_0
+<CMD> deselectAll
+<CMD> selectVia 55.9850 63.5250 56.2450 63.7850 3 FE_RN_334_0
+<CMD> deselectAll
+<CMD> selectInst FE_OFC50_csa_tree_ADD_TC_OP_groupi_n_257
+<CMD> deselectAll
+<CMD> selectWire 40.3850 49.6650 40.5250 51.8350 2 csa_tree_ADD_TC_OP_groupi_n_137
+<CMD> deselectAll
+<CMD> selectWire 51.4050 55.4650 54.7350 55.6050 3 csa_tree_ADD_TC_OP_groupi_n_311
+<CMD> deselectAll
+<CMD> selectInst FE_RC_237_0
+<CMD> deselectAll
+<CMD> selectVia 42.0650 46.9950 42.3250 47.2550 3 csa_tree_ADD_TC_OP_groupi_n_105
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8023__8428
+<CMD> deselectAll
+<CMD> selectInst FE_RC_602_0
+<CMD> deselectAll
+<CMD> selectWire 40.3850 56.3350 40.5250 60.8250 2 csa_tree_ADD_TC_OP_groupi_n_47
+<CMD> deselectAll
+<CMD> selectWire 40.0950 57.4950 46.0350 57.6350 3 FE_RN_257_0
+<CMD> deselectAll
+<CMD> selectInst FE_RC_390_0
+<CMD> deselectAll
+<CMD> selectInst FE_RC_390_0
+<CMD> deselectAll
+<CMD> selectInst FE_RC_390_0
+<CMD> deselectAll
+<CMD> selectWire 40.0950 57.4950 46.0350 57.6350 3 FE_RN_257_0
+<CMD> deselectAll
+<CMD> selectInst FE_RC_390_0
+<CMD> deselectAll
+<CMD> selectInst FE_RC_387_0
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7936__5107_dup
+<CMD> deselectAll
+<CMD> selectWire 26.1750 50.5350 41.1050 50.6750 5 {x[6]}
+<CMD> deselectAll
+<CMD> selectVia 53.1400 64.1050 53.2900 64.3650 2 csa_tree_ADD_TC_OP_groupi_n_366
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8027__3680
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7904__6260
+<CMD> deselectAll
+<CMD> selectInst FE_RC_552_0
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8057
+<CMD_INTERNAL> zoomBox 26.59850 43.15150 62.30750 60.07450
+<CMD_INTERNAL> zoomBox 32.78750 48.62500 46.25500 55.00750
+<CMD> deselectAll
+<CMD> selectWire 37.4850 51.1150 40.5250 51.2550 3 {w[5]}
+<CMD_INTERNAL> zoomBox 35.77600 50.02500 40.85700 52.43300
+<CMD> deselectAll
+<CMD> selectWire 37.4950 51.1250 37.6150 51.4750 1 {w[5]}
+<CMD> deselectAll
+<CMD> selectObject Pin csa_tree_ADD_TC_OP_groupi_g8030__1705/B
+<CMD_INTERNAL> zoomBox 29.44000 46.98100 48.08900 55.81900
+<CMD_INTERNAL> zoomBox 10.98050 38.11300 69.15800 65.68400
+<CMD_INTERNAL> zoomBox -61.55150 3.26500 151.95400 104.44800
+<CMD_INTERNAL> zoomBox -327.73300 -125.11700 455.80550 246.21200
+<CMD_INTERNAL> zoomBox -1532.48750 -715.06250 1850.42550 888.14400
+<CMD_INTERNAL> zoomBox -7880.57950 -3895.10800 9302.53100 4248.19200
+<CMD_INTERNAL> zoomBox -24632.60800 -12286.95600 28967.95400 13115.04950
+<CMD_INTERNAL> zoomBox -90461.18000 -45263.46200 106244.97250 47958.14950
+<CMD_INTERNAL> zoomBox -282232.42500 -141330.34200 331367.73650 149462.77800
+<CMD_INTERNAL> zoomBox 526893.97200 -518833.63750 -546847.85200 548334.18450
+<CMD_INTERNAL> fit
+<CMD> deselectAll
+<CMD> selectWire 85.0450 43.5750 94.3950 43.7150 3 {acc[21]}
+<CMD> deselectAll
+<CMD> selectInst FE_RC_284_0
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7959__2883
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7805__5122
+<CMD_INTERNAL> zoomBox -78.75700 -14.35450 172.27700 104.61400
+<CMD_INTERNAL> zoomBox 508663.90500 -421288.03000 -565077.91900 349281.11100
+<CMD_INTERNAL> zoomBox -174428.99500 -59053.99050 145683.19300 92651.35100
+<CMD_INTERNAL> zoomBox -13002.30250 29730.69150 -12960.29250 29750.60050
+<CMD_INTERNAL> zoomBox -12982.69100 29741.47850 -12979.57000 29742.95750
+<CMD_INTERNAL> zoomBox -12981.07300 29741.94950 -12980.96950 29741.99850
+<CMD_INTERNAL> zoomBox -12981.19300 29741.91400 -12980.86700 29742.06850
+<CMD_INTERNAL> zoomBox -12981.22450 29741.90500 -12980.84050 29742.08700
+<CMD_INTERNAL> zoomBox -12995.14050 29737.84400 -12968.82150 29750.31700
+<CMD_INTERNAL> zoomBox -12997.63250 29737.11700 -12966.66900 29751.79100
+<CMD_INTERNAL> zoomBox -255499.82250 -41009.06700 196520.63000 173209.32150
+<CMD_INTERNAL> zoomBox -255499.82300 -126696.42300 196520.63000 87521.96550
+<CMD_INTERNAL> zoomBox -255499.82300 -148118.26200 196520.63000 66100.12650
+<CMD_INTERNAL> zoomBox -255499.82300 -105274.58400 196520.63000 108943.80450
+<CMD_INTERNAL> zoomBox -255499.82300 -83852.74500 196520.63000 130365.64350
+<CMD_INTERNAL> zoomBox -255499.82300 -62430.90600 196520.63000 151787.48250
+<CMD_INTERNAL> zoomBox -255499.82300 -19587.22800 196520.63000 194631.16050
+<CMD_INTERNAL> zoomBox -255499.82300 23256.45000 196520.63000 237474.83850
+<CMD_INTERNAL> zoomBox -255499.82300 1834.61100 196520.63000 216052.99950
+<CMD_INTERNAL> zoomBox -255499.82300 -41009.06700 196520.63000 173209.32150
+<CMD_INTERNAL> zoomBox -255499.82300 -62430.90600 196520.63000 151787.48250
+<CMD_INTERNAL> zoomBox -255499.82300 -169540.10100 196520.63000 44678.28750
+<CMD_INTERNAL> zoomBox -255499.82300 -190961.94000 196520.63000 23256.44850
+<CMD_INTERNAL> zoomBox -156154.32700 -121647.60100 121442.73500 9909.26750
+<CMD_INTERNAL> zoomBox 1717.77350 -11498.66950 2134.80900 -11301.03100
+<CMD_INTERNAL> zoomBox 1930.89050 -11349.97600 1973.75000 -11329.66450
+<CMD_INTERNAL> zoomBox 1940.31000 -11343.40400 1966.63150 -11330.93000
+<CMD_INTERNAL> zoomBox 1946.09450 -11339.36850 1962.25950 -11331.70750
+<CMD> gui_select -rect {1955.30150 -11332.94450 1955.39950 -11337.55500}
+<CMD> deselectAll
+<CMD_INTERNAL> fit
+<CMD_INTERNAL> zoomBox -92.28000 -18.12000 158.75400 100.84850
+<CMD_INTERNAL> zoomBox -3358.62950 -1356.41550 618.89350 528.58450
+<CMD_INTERNAL> zoomBox -59.27700 -4.59750 154.10500 96.52700
+<CMD> selectInst FE_RC_409_0
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7904__6260
+<CMD> deselectAll
+<CMD> selectWire 15.7350 66.7750 52.9950 66.9150 5 FE_RN_83_0
+<CMD> deselectAll
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...

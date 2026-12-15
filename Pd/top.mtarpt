@@ -1,0 +1,4001 @@
+VERSION {1.0}
+PTDEF {instance} {pin} {cell} {edge} {clock_edge} {clock} {phase}
+BANNER
+  {Module} {mac_unit}
+  {Timing} {EARLY}
+  {Slew Propagation} {WORST}
+  {Operating Condition} {fast}
+  {PVT Mode} {min}
+  {Tree Type} {worst_case}
+  {Process} {1.000}
+  {Voltage} {1.100}
+  {Temperature} {0.000}
+  {time unit} {1.000 ns}
+  {capacitance unit} {1.000 pF}
+  {resistance unit} {1.000 kOhm}
+  {TOOL} {v21.18-s100_1 ((64bit) 07/24/2023 10:44 (Linux 3.10.0-693.el7.x86_64))}
+  {DATE} {November 24, 2026}
+END_BANNER
+PATH 1
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[18]} {CK}
+  ENDPT {acc_reg[18]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[18]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.134}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.164}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.166}
+    {} {Slack Time} {0.002}
+  END_SLK_CLC
+  SLK 0.002
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.002} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.002} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[18]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.011} {} {0.128} {0.126} {} {6} {(83.67, 48.87) (85.41, 48.87)} 
+    NET {} {} {} {} {} {n_52} {} {0.000} {0.000} {0.011} {0.002} {0.128} {0.126} {} {} {} 
+    INST {FE_RC_110_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.014} {} {0.155} {0.153} {} {1} {(85.11, 51.19) (84.53, 50.90)} 
+    NET {} {} {} {} {} {FE_RN_61_0} {} {0.000} {0.000} {0.014} {0.003} {0.155} {0.153} {} {} {} 
+    INST {FE_RC_106_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.011} {} {0.166} {0.164} {} {1} {(82.22, 51.48) (81.92, 51.77)} 
+    NET {} {} {} {} {} {n_45} {} {0.000} {0.000} {0.011} {0.002} {0.166} {0.164} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.002} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.002} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 1
+PATH 2
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[31]} {CK}
+  ENDPT {acc_reg[31]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[31]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.134}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.164}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.166}
+    {} {Slack Time} {0.003}
+  END_SLK_CLC
+  SLK 0.003
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.003} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.003} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[31]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.011} {} {0.128} {0.125} {} {3} {(62.20, 12.33) (63.95, 12.33)} 
+    NET {} {} {} {} {} {n_65} {} {0.000} {0.000} {0.011} {0.002} {0.128} {0.125} {} {} {} 
+    INST {FE_RC_88_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.014} {} {0.155} {0.152} {} {1} {(63.66, 14.64) (63.08, 14.36)} 
+    NET {} {} {} {} {} {FE_RN_43_0} {} {0.000} {0.000} {0.014} {0.003} {0.155} {0.152} {} {} {} 
+    INST {FE_RC_511_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.011} {} {0.166} {0.164} {} {1} {(61.62, 14.94) (61.34, 15.22)} 
+    NET {} {} {} {} {} {n_26} {} {0.000} {0.000} {0.011} {0.002} {0.166} {0.164} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.003} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.003} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 2
+PATH 3
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[21]} {CK}
+  ENDPT {acc_reg[21]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[21]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.134}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.164}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.167}
+    {} {Slack Time} {0.003}
+  END_SLK_CLC
+  SLK 0.003
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.003} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.003} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[21]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.012} {} {0.128} {0.125} {} {6} {(63.37, 45.68) (65.11, 45.68)} 
+    NET {} {} {} {} {} {n_55} {} {0.000} {0.000} {0.012} {0.003} {0.128} {0.125} {} {} {} 
+    INST {FE_RC_156_0} {A} {^} {Y} {^} {} {OR2X1} {0.027} {0.000} {0.014} {} {0.156} {0.152} {} {1} {(60.76, 48.58) (61.34, 48.87)} 
+    NET {} {} {} {} {} {FE_RN_95_0} {} {0.000} {0.000} {0.014} {0.003} {0.156} {0.152} {} {} {} 
+    INST {FE_RC_408_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.011} {} {0.167} {0.164} {} {1} {(62.20, 48.29) (61.91, 48.00)} 
+    NET {} {} {} {} {} {n_41} {} {0.000} {0.000} {0.011} {0.002} {0.167} {0.164} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.003} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.003} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 3
+PATH 4
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[26]} {CK}
+  ENDPT {acc_reg[26]} {D} {DFFRX1} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[26]} {QN} {DFFRX1} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.125}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.155}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.158}
+    {} {Slack Time} {0.004}
+  END_SLK_CLC
+  SLK 0.004
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.004} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.004} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[26]} {CK} {^} {QN} {^} {} {DFFRX1} {0.117} {0.000} {0.012} {} {0.117} {0.114} {} {6} {(79.61, 9.43) (77.86, 10.01)} 
+    NET {} {} {} {} {} {n_60} {} {0.000} {0.000} {0.012} {0.002} {0.117} {0.114} {} {} {} 
+    INST {FE_RC_279_0} {A} {^} {Y} {^} {} {OR2XL} {0.030} {0.000} {0.020} {} {0.147} {0.144} {} {1} {(83.38, 12.33) (82.80, 11.46)} 
+    NET {} {} {} {} {} {FE_RN_182_0} {} {0.000} {0.000} {0.020} {0.003} {0.147} {0.144} {} {} {} 
+    INST {FE_RC_278_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.012} {} {0.158} {0.155} {} {1} {(80.77, 11.75) (80.48, 11.46)} 
+    NET {} {} {} {} {} {n_33} {} {0.000} {0.000} {0.012} {0.002} {0.158} {0.155} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.004} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.004} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 4
+PATH 5
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[24]} {CK}
+  ENDPT {acc_reg[24]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[24]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.131}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.161}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.167}
+    {} {Slack Time} {0.006}
+  END_SLK_CLC
+  SLK 0.006
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.006} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.006} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[24]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.011} {} {0.128} {0.121} {} {6} {(83.67, 35.23) (85.41, 35.23)} 
+    NET {} {} {} {} {} {n_58} {} {0.000} {0.000} {0.011} {0.002} {0.128} {0.121} {} {} {} 
+    INST {FE_RC_123_0} {A} {^} {Y} {^} {} {OR2X1} {0.029} {0.000} {0.015} {} {0.156} {0.150} {} {1} {(85.41, 32.91) (84.83, 33.20)} 
+    NET {} {} {} {} {} {FE_RN_71_0} {} {0.000} {0.000} {0.015} {0.004} {0.156} {0.150} {} {} {} 
+    INST {FE_RC_249_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.011} {} {0.167} {0.161} {} {1} {(80.77, 30.59) (81.06, 30.89)} 
+    NET {} {} {} {} {} {n_37} {} {0.000} {0.000} {0.011} {0.002} {0.167} {0.161} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.006} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.006} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 5
+PATH 6
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[20]} {CK}
+  ENDPT {acc_reg[20]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[20]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.130}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.160}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.167}
+    {} {Slack Time} {0.008}
+  END_SLK_CLC
+  SLK 0.008
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.008} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.008} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[20]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.011} {} {0.128} {0.120} {} {6} {(65.97, 54.09) (67.72, 54.09)} 
+    NET {} {} {} {} {} {n_54} {} {0.000} {0.000} {0.011} {0.002} {0.128} {0.120} {} {} {} 
+    INST {FE_RC_105_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.015} {} {0.156} {0.148} {} {1} {(67.42, 56.41) (66.84, 56.12)} 
+    NET {} {} {} {} {} {FE_RN_57_0} {} {0.000} {0.000} {0.015} {0.004} {0.156} {0.148} {} {} {} 
+    INST {FE_RC_101_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.012} {0.000} {0.011} {} {0.167} {0.160} {} {1} {(66.27, 51.48) (65.97, 51.77)} 
+    NET {} {} {} {} {} {n_42} {} {0.000} {0.000} {0.011} {0.003} {0.167} {0.160} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.008} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.008} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 6
+PATH 7
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[30]} {CK}
+  ENDPT {acc_reg[30]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[30]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.130}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.160}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.170}
+    {} {Slack Time} {0.009}
+  END_SLK_CLC
+  SLK 0.009
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.009} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.009} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[30]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.012} {} {0.128} {0.119} {} {5} {(62.79, 27.98) (64.53, 27.98)} 
+    NET {} {} {} {} {} {n_64} {} {0.000} {0.000} {0.012} {0.002} {0.128} {0.119} {} {} {} 
+    INST {FE_RC_207_0} {A} {^} {Y} {^} {} {OR2X1} {0.031} {0.000} {0.018} {} {0.159} {0.150} {} {1} {(63.95, 32.91) (64.53, 33.20)} 
+    NET {} {} {} {} {} {FE_RN_134_0} {} {0.000} {0.000} {0.018} {0.005} {0.159} {0.150} {} {} {} 
+    INST {FE_RC_517_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.011} {} {0.170} {0.160} {} {1} {(56.98, 25.38) (56.70, 25.66)} 
+    NET {} {} {} {} {} {n_28} {} {0.000} {0.000} {0.011} {0.002} {0.170} {0.160} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.009} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.009} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 7
+PATH 8
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[22]} {CK}
+  ENDPT {acc_reg[22]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[22]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.128}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.158}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.169}
+    {} {Slack Time} {0.011}
+  END_SLK_CLC
+  SLK 0.011
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.011} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.011} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[22]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.012} {} {0.128} {0.118} {} {6} {(74.97, 35.23) (76.70, 35.23)} 
+    NET {} {} {} {} {} {n_56} {} {0.000} {0.000} {0.012} {0.003} {0.128} {0.118} {} {} {} 
+    INST {FE_RC_151_0} {A} {^} {Y} {^} {} {OR2X1} {0.029} {0.000} {0.015} {} {0.157} {0.146} {} {1} {(70.61, 38.13) (71.20, 38.43)} 
+    NET {} {} {} {} {} {FE_RN_91_0} {} {0.000} {0.000} {0.015} {0.004} {0.157} {0.146} {} {} {} 
+    INST {FE_RC_405_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.012} {0.000} {0.012} {} {0.169} {0.158} {} {1} {(66.84, 41.04) (67.14, 41.33)} 
+    NET {} {} {} {} {} {n_40} {} {0.000} {0.000} {0.012} {0.003} {0.169} {0.158} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.011} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.011} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 8
+PATH 9
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[29]} {CK}
+  ENDPT {acc_reg[29]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[29]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.126}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.156}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.168}
+    {} {Slack Time} {0.012}
+  END_SLK_CLC
+  SLK 0.012
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.012} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.012} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[29]} {CK} {^} {QN} {^} {} {DFFRX2} {0.130} {0.000} {0.014} {} {0.130} {0.118} {} {6} {(63.08, 9.13) (61.34, 9.13)} 
+    NET {} {} {} {} {} {n_63} {} {0.000} {0.000} {0.014} {0.004} {0.130} {0.118} {} {} {} 
+    INST {FE_RC_246_0} {A} {^} {Y} {v} {} {CLKINVX1} {0.008} {0.000} {0.008} {} {0.138} {0.126} {} {1} {(66.56, 14.94) (66.93, 14.94)} 
+    NET {} {} {} {} {} {FE_RN_157_0} {} {0.000} {0.000} {0.008} {0.002} {0.138} {0.126} {} {} {} 
+    INST {FE_RC_245_0} {B} {v} {Y} {^} {} {NAND2BXL} {0.020} {0.000} {0.019} {} {0.158} {0.146} {} {1} {(66.84, 11.75) (67.14, 11.46)} 
+    NET {} {} {} {} {} {FE_RN_158_0} {} {0.000} {0.000} {0.019} {0.003} {0.158} {0.146} {} {} {} 
+    INST {FE_RC_259_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.011} {0.000} {0.012} {} {0.168} {0.156} {} {1} {(67.72, 11.75) (67.42, 11.46)} 
+    NET {} {} {} {} {} {n_30} {} {0.000} {0.000} {0.012} {0.002} {0.168} {0.156} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.012} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.012} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 9
+PATH 10
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[17]} {CK}
+  ENDPT {acc_reg[17]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[17]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.123}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.153}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.168}
+    {} {Slack Time} {0.015}
+  END_SLK_CLC
+  SLK 0.015
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.015} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.015} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[17]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.011} {} {0.128} {0.113} {} {6} {(81.06, 61.34) (82.80, 61.34)} 
+    NET {} {} {} {} {} {n_51} {} {0.000} {0.000} {0.011} {0.002} {0.128} {0.113} {} {} {} 
+    INST {FE_RC_140_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.014} {} {0.156} {0.141} {} {1} {(84.53, 59.02) (83.95, 59.30)} 
+    NET {} {} {} {} {} {FE_RN_84_0} {} {0.000} {0.000} {0.014} {0.003} {0.156} {0.141} {} {} {} 
+    INST {FE_RC_505_0} {B0} {^} {Y} {v} {} {OAI21X1} {0.012} {0.000} {0.012} {} {0.168} {0.153} {} {1} {(85.98, 61.91) (86.28, 62.20)} 
+    NET {} {} {} {} {} {n_46} {} {0.000} {0.000} {0.012} {0.003} {0.168} {0.153} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.015} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.015} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 10
+PATH 11
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[28]} {CK}
+  ENDPT {acc_reg[28]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[28]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.121}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.151}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.176}
+    {} {Slack Time} {0.025}
+  END_SLK_CLC
+  SLK 0.025
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.025} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.025} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[28]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.012} {} {0.128} {0.103} {} {6} {(63.08, 35.23) (61.34, 35.23)} 
+    NET {} {} {} {} {} {n_62} {} {0.000} {0.000} {0.012} {0.003} {0.128} {0.103} {} {} {} 
+    INST {FE_RC_452_0} {A} {^} {Y} {^} {} {OR2X1} {0.034} {0.000} {0.021} {} {0.162} {0.137} {} {1} {(65.69, 32.91) (66.27, 33.20)} 
+    NET {} {} {} {} {} {FE_RN_303_0} {} {0.000} {0.000} {0.021} {0.006} {0.162} {0.137} {} {} {} 
+    INST {FE_RC_450_0} {B0} {^} {Y} {v} {} {OAI211X2} {0.014} {0.000} {0.013} {} {0.176} {0.151} {} {1} {(69.17, 32.91) (70.61, 33.49)} 
+    NET {} {} {} {} {} {n_31} {} {0.000} {0.000} {0.013} {0.002} {0.176} {0.151} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.025} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.025} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 11
+PATH 12
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[0]} {CK}
+  ENDPT {acc_reg[0]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[0]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.087}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.117}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.152}
+    {} {Slack Time} {0.036}
+  END_SLK_CLC
+  SLK 0.036
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.036} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.036} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[0]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.112} {0.000} {0.015} {} {0.112} {0.076} {} {4} {(54.95, 51.19) (55.54, 51.19)} 
+    NET {} {} {} {} {} {FE_OCPN11_acc_0} {} {0.000} {0.000} {0.015} {0.014} {0.112} {0.076} {} {} {} 
+    INST {g1314__1881} {A1} {v} {Y} {v} {} {AO22XL} {0.041} {0.000} {0.016} {} {0.152} {0.117} {} {1} {(57.56, 48.29) (59.02, 48.00)} 
+    NET {} {} {} {} {} {n_35} {} {0.000} {0.000} {0.016} {0.003} {0.152} {0.117} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.036} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.036} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 12
+PATH 13
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[2]} {CK}
+  ENDPT {acc_reg[2]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[2]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.086}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.116}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.153}
+    {} {Slack Time} {0.037}
+  END_SLK_CLC
+  SLK 0.037
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.037} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.037} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[2]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.113} {0.000} {0.016} {} {0.113} {0.076} {} {5} {(65.97, 30.30) (65.39, 30.30)} 
+    NET {} {} {} {} {} {FE_OCPN9_acc_2} {} {0.000} {0.000} {0.016} {0.017} {0.113} {0.076} {} {} {} 
+    INST {g1311__8246} {A1} {v} {Y} {v} {} {AO22XL} {0.040} {0.000} {0.015} {} {0.153} {0.116} {} {1} {(59.59, 32.62) (61.05, 32.34)} 
+    NET {} {} {} {} {} {n_38} {} {0.000} {0.000} {0.015} {0.003} {0.153} {0.116} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.037} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.037} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 13
+PATH 14
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[3]} {CK}
+  ENDPT {acc_reg[3]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[3]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.085}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.115}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.156}
+    {} {Slack Time} {0.041}
+  END_SLK_CLC
+  SLK 0.041
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.041} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.041} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[3]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.116} {0.000} {0.019} {} {0.116} {0.075} {} {5} {(48.00, 9.43) (48.58, 9.43)} 
+    NET {} {} {} {} {} {FE_OCPN8_acc_3} {} {0.000} {0.000} {0.019} {0.024} {0.116} {0.075} {} {} {} 
+    INST {g1299__2398} {A1} {v} {Y} {v} {} {AO22XL} {0.040} {0.000} {0.014} {} {0.156} {0.115} {} {1} {(54.09, 11.75) (55.54, 11.46)} 
+    NET {} {} {} {} {} {n_50} {} {0.000} {0.000} {0.014} {0.003} {0.156} {0.115} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.041} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.041} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 14
+PATH 15
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[7]} {CK}
+  ENDPT {acc_reg[7]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[7]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.086}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.116}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.160}
+    {} {Slack Time} {0.044}
+  END_SLK_CLC
+  SLK 0.044
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.044} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.044} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[7]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.116} {0.000} {0.020} {} {0.116} {0.072} {} {5} {(23.05, 14.64) (23.64, 14.64)} 
+    NET {} {} {} {} {} {FE_OCPN20_acc_7} {} {0.000} {0.000} {0.020} {0.025} {0.117} {0.072} {} {} {} 
+    INST {g1324__7410} {A0} {v} {Y} {v} {} {AO22XL} {0.044} {0.000} {0.015} {} {0.160} {0.116} {} {1} {(25.96, 17.25) (27.70, 16.68)} 
+    NET {} {} {} {} {} {n_25} {} {0.000} {0.000} {0.015} {0.003} {0.160} {0.116} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.044} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.044} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 15
+PATH 16
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[11]} {CK}
+  ENDPT {acc_reg[11]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[11]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.086}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.116}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.161}
+    {} {Slack Time} {0.045}
+  END_SLK_CLC
+  SLK 0.045
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.045} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.045} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[11]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.117} {0.000} {0.020} {} {0.117} {0.072} {} {5} {(32.05, 82.50) (32.62, 82.50)} 
+    NET {} {} {} {} {} {FE_OCPN22_acc_11} {} {0.000} {0.000} {0.020} {0.027} {0.117} {0.072} {} {} {} 
+    INST {FE_RC_428_0} {A1N} {v} {Y} {v} {} {OAI2BB2X2} {0.043} {0.000} {0.015} {} {0.161} {0.116} {} {1} {(44.52, 79.89) (42.48, 80.19)} 
+    NET {} {} {} {} {} {n_21} {} {0.000} {0.000} {0.015} {0.003} {0.161} {0.116} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.045} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.045} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 16
+PATH 17
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[6]} {CK}
+  ENDPT {acc_reg[6]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[6]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.086}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.116}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.161}
+    {} {Slack Time} {0.045}
+  END_SLK_CLC
+  SLK 0.045
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.045} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.045} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[6]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.117} {0.000} {0.020} {} {0.117} {0.072} {} {8} {(32.34, 9.43) (31.75, 9.43)} 
+    NET {} {} {} {} {} {FE_OCPN25_acc_6} {} {0.000} {0.000} {0.020} {0.027} {0.117} {0.072} {} {} {} 
+    INST {g1322__2346} {A0} {v} {Y} {v} {} {AO22XL} {0.043} {0.000} {0.015} {} {0.161} {0.116} {} {1} {(24.50, 12.04) (26.25, 11.46)} 
+    NET {} {} {} {} {} {n_27} {} {0.000} {0.000} {0.015} {0.003} {0.161} {0.116} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.045} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.045} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 17
+PATH 18
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[13]} {CK}
+  ENDPT {acc_reg[13]} {D} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[13]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.089}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.119}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.165}
+    {} {Slack Time} {0.045}
+  END_SLK_CLC
+  SLK 0.045
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.045} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.045} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[13]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.119} {0.000} {0.027} {} {0.119} {0.073} {} {3} {(64.81, 77.28) (64.23, 77.00)} 
+    NET {} {} {} {} {} {acc[13]} {} {0.000} {0.000} {0.027} {0.022} {0.119} {0.073} {} {} {} 
+    INST {FE_RC_370_0} {A} {v} {Y} {^} {} {NAND2XL} {0.026} {0.000} {0.025} {} {0.145} {0.100} {} {1} {(64.53, 74.67) (65.11, 74.09)} 
+    NET {} {} {} {} {} {FE_RN_244_0} {} {0.000} {0.000} {0.025} {0.003} {0.145} {0.100} {} {} {} 
+    INST {FE_RC_366_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.020} {0.000} {0.019} {} {0.165} {0.119} {} {1} {(66.56, 74.67) (67.14, 75.25)} 
+    NET {} {} {} {} {} {n_34} {} {0.000} {0.000} {0.019} {0.003} {0.165} {0.119} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.045} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.045} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 18
+PATH 19
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[14]} {CK}
+  ENDPT {acc_reg[14]} {D} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[14]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.090}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.120}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.167}
+    {} {Slack Time} {0.048}
+  END_SLK_CLC
+  SLK 0.048
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.048} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.048} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[14]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.120} {0.000} {0.029} {} {0.120} {0.073} {} {3} {(70.91, 82.50) (70.33, 82.22)} 
+    NET {} {} {} {} {} {acc[14]} {} {0.000} {0.000} {0.029} {0.024} {0.120} {0.073} {} {} {} 
+    INST {FE_RC_345_0} {A} {v} {Y} {^} {} {NAND2XL} {0.027} {0.000} {0.025} {} {0.147} {0.099} {} {1} {(68.00, 79.89) (68.59, 79.31)} 
+    NET {} {} {} {} {} {FE_RN_232_0} {} {0.000} {0.000} {0.025} {0.003} {0.147} {0.099} {} {} {} 
+    INST {FE_RC_343_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.020} {0.000} {0.020} {} {0.167} {0.120} {} {1} {(70.33, 79.89) (70.91, 80.48)} 
+    NET {} {} {} {} {} {n_49} {} {0.000} {0.000} {0.020} {0.003} {0.167} {0.120} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.048} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.048} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 19
+PATH 20
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[16]} {CK}
+  ENDPT {acc_reg[16]} {D} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[16]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.085}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.115}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.164}
+    {} {Slack Time} {0.049}
+  END_SLK_CLC
+  SLK 0.049
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.049} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.049} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[16]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.119} {0.000} {0.029} {} {0.119} {0.070} {} {6} {(79.61, 72.06) (79.03, 71.78)} 
+    NET {} {} {} {} {} {acc[16]} {} {0.000} {0.000} {0.029} {0.023} {0.119} {0.070} {} {} {} 
+    INST {g1302__4319} {A0} {v} {Y} {v} {} {AO22XL} {0.045} {0.000} {0.014} {} {0.164} {0.115} {} {1} {(83.95, 74.67) (85.70, 74.09)} 
+    NET {} {} {} {} {} {n_47} {} {0.000} {0.000} {0.014} {0.003} {0.164} {0.115} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.049} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.049} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 20
+PATH 21
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[15]} {CK}
+  ENDPT {acc_reg[15]} {D} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[15]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.089}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.119}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.169}
+    {} {Slack Time} {0.050}
+  END_SLK_CLC
+  SLK 0.050
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.050} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.050} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[15]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.122} {0.000} {0.032} {} {0.122} {0.072} {} {6} {(79.03, 82.50) (78.45, 82.22)} 
+    NET {} {} {} {} {} {acc[15]} {} {0.000} {0.000} {0.032} {0.027} {0.122} {0.072} {} {} {} 
+    INST {FE_RC_97_0} {A} {v} {Y} {^} {} {NAND2XL} {0.027} {0.000} {0.025} {} {0.150} {0.100} {} {1} {(78.16, 79.89) (78.73, 79.31)} 
+    NET {} {} {} {} {} {FE_RN_53_0} {} {0.000} {0.000} {0.025} {0.003} {0.150} {0.100} {} {} {} 
+    INST {FE_RC_93_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.019} {0.000} {0.019} {} {0.169} {0.119} {} {1} {(80.77, 79.89) (81.34, 80.48)} 
+    NET {} {} {} {} {} {n_48} {} {0.000} {0.000} {0.019} {0.003} {0.169} {0.119} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.050} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.050} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 21
+PATH 22
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[25]} {CK}
+  ENDPT {acc_reg[25]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[25]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.091}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.121}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.173}
+    {} {Slack Time} {0.052}
+  END_SLK_CLC
+  SLK 0.052
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.052} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.052} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[25]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.011} {} {0.128} {0.076} {} {6} {(81.64, 33.20) (83.38, 33.20)} 
+    NET {} {} {} {} {} {n_59} {} {0.000} {0.000} {0.011} {0.002} {0.128} {0.076} {} {} {} 
+    INST {FE_RC_230_0} {A} {^} {Y} {^} {} {OR2X1} {0.029} {0.000} {0.015} {} {0.156} {0.105} {} {1} {(83.67, 30.30) (83.09, 30.02)} 
+    NET {} {} {} {} {} {FE_RN_149_0} {} {0.000} {0.000} {0.015} {0.004} {0.156} {0.105} {} {} {} 
+    INST {FE_RC_575_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.016} {0.000} {0.016} {} {0.173} {0.121} {} {1} {(76.70, 30.30) (77.28, 29.73)} 
+    NET {} {} {} {} {} {n_36} {} {0.000} {0.000} {0.016} {0.002} {0.173} {0.121} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.052} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.052} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 22
+PATH 23
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[8]} {CK}
+  ENDPT {acc_reg[8]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[8]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.087}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.117}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.170}
+    {} {Slack Time} {0.053}
+  END_SLK_CLC
+  SLK 0.053
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.053} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.053} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[8]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.123} {0.000} {0.026} {} {0.123} {0.070} {} {6} {(31.18, 77.28) (30.59, 77.28)} 
+    NET {} {} {} {} {} {FE_OCPN5_acc_8} {} {0.000} {0.000} {0.026} {0.043} {0.124} {0.070} {} {} {} 
+    INST {g1325__6417} {A0} {v} {Y} {v} {} {AO22XL} {0.046} {0.000} {0.016} {} {0.170} {0.117} {} {1} {(26.25, 74.67) (27.98, 74.09)} 
+    NET {} {} {} {} {} {n_24} {} {0.000} {0.000} {0.016} {0.003} {0.170} {0.117} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.053} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.053} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 23
+PATH 24
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[10]} {CK}
+  ENDPT {acc_reg[10]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[10]} {Q} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.085}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.115}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.169}
+    {} {Slack Time} {0.054}
+  END_SLK_CLC
+  SLK 0.054
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.054} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.054} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[10]} {CK} {^} {Q} {v} {} {DFFRHQX4} {0.124} {0.000} {0.027} {} {0.124} {0.070} {} {5} {(30.59, 82.50) (30.02, 82.50)} 
+    NET {} {} {} {} {} {acc[10]} {} {0.000} {0.000} {0.027} {0.046} {0.125} {0.071} {} {} {} 
+    INST {g1327__2398} {A0} {v} {Y} {v} {} {AO22XL} {0.045} {0.000} {0.014} {} {0.169} {0.115} {} {1} {(21.03, 82.50) (19.29, 83.09)} 
+    NET {} {} {} {} {} {n_22} {} {0.000} {0.000} {0.014} {0.003} {0.169} {0.115} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.054} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.054} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 24
+PATH 25
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[12]} {CK}
+  ENDPT {acc_reg[12]} {D} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[12]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.087}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.117}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.171}
+    {} {Slack Time} {0.054}
+  END_SLK_CLC
+  SLK 0.054
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.054} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.054} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[12]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.123} {0.000} {0.032} {} {0.123} {0.069} {} {5} {(60.76, 69.45) (61.34, 69.75)} 
+    NET {} {} {} {} {} {acc[12]} {} {0.000} {0.000} {0.032} {0.028} {0.123} {0.069} {} {} {} 
+    INST {g1329__6260} {A0} {v} {Y} {v} {} {AO22XL} {0.048} {0.000} {0.016} {} {0.171} {0.117} {} {1} {(64.53, 69.45) (62.79, 68.88)} 
+    NET {} {} {} {} {} {n_20} {} {0.000} {0.000} {0.016} {0.003} {0.171} {0.117} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.054} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.054} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 25
+PATH 26
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[27]} {CK}
+  ENDPT {acc_reg[27]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[27]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.087}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.117}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.174}
+    {} {Slack Time} {0.057}
+  END_SLK_CLC
+  SLK 0.057
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.057} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.057} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[27]} {CK} {^} {QN} {^} {} {DFFRX2} {0.129} {0.000} {0.013} {} {0.129} {0.072} {} {6} {(71.78, 9.13) (70.03, 9.13)} 
+    NET {} {} {} {} {} {n_61} {} {0.000} {0.000} {0.013} {0.003} {0.129} {0.072} {} {} {} 
+    INST {FE_RC_420_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.014} {} {0.157} {0.100} {} {1} {(77.86, 12.04) (78.45, 12.33)} 
+    NET {} {} {} {} {} {FE_RN_279_0} {} {0.000} {0.000} {0.014} {0.003} {0.157} {0.100} {} {} {} 
+    INST {FE_RC_591_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.017} {0.000} {0.017} {} {0.174} {0.117} {} {1} {(77.86, 14.64) (78.45, 14.06)} 
+    NET {} {} {} {} {} {n_32} {} {0.000} {0.000} {0.017} {0.002} {0.174} {0.117} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.057} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.057} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 26
+PATH 27
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[9]} {CK}
+  ENDPT {acc_reg[9]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {clear} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.086}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.116}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.176}
+    {} {Slack Time} {0.060}
+  END_SLK_CLC
+  SLK 0.060
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.019}
+    {=} {Beginpoint Arrival Time} {0.069}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {clear} {^} {} {} {clear} {} {} {} {0.064} {0.010} {0.069} {0.008} {} {2} {(65.97, 91.93) } 
+    NET {} {} {} {} {} {clear} {} {0.000} {0.000} {0.064} {0.010} {0.069} {0.008} {} {} {} 
+    INST {g2__5526} {B} {^} {Y} {v} {} {NOR2BX2} {0.010} {0.000} {0.019} {} {0.079} {0.018} {} {1} {(64.81, 82.50) (63.66, 82.50)} 
+    NET {} {} {} {} {} {n_0} {} {0.000} {0.000} {0.019} {0.007} {0.079} {0.018} {} {} {} 
+    INST {FE_OFC37_n_0} {A} {v} {Y} {v} {} {CLKBUFX6} {0.055} {0.000} {0.040} {} {0.133} {0.073} {} {33} {(69.17, 82.80) (66.56, 82.80)} 
+    NET {} {} {} {} {} {FE_RN_62_0} {} {0.001} {0.000} {0.040} {0.113} {0.134} {0.074} {} {} {} 
+    INST {g1326__5477} {B0} {v} {Y} {v} {} {AO22XL} {0.042} {0.000} {0.015} {} {0.176} {0.116} {} {1} {(33.79, 77.00) (34.08, 77.86)} 
+    NET {} {} {} {} {} {n_23} {} {0.000} {0.000} {0.015} {0.003} {0.176} {0.116} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.060} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.060} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 27
+PATH 28
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[19]} {CK}
+  ENDPT {acc_reg[19]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[19]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.083}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.113}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.173}
+    {} {Slack Time} {0.060}
+  END_SLK_CLC
+  SLK 0.060
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.060} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.060} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[19]} {CK} {^} {QN} {^} {} {DFFRX2} {0.128} {0.000} {0.012} {} {0.128} {0.068} {} {6} {(71.78, 61.34) (73.52, 61.34)} 
+    NET {} {} {} {} {} {n_53} {} {0.000} {0.000} {0.012} {0.002} {0.128} {0.068} {} {} {} 
+    INST {FE_RC_114_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.014} {} {0.156} {0.095} {} {1} {(70.61, 59.02) (71.20, 59.30)} 
+    NET {} {} {} {} {} {FE_RN_69_0} {} {0.000} {0.000} {0.014} {0.003} {0.156} {0.095} {} {} {} 
+    INST {FE_RC_112_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.017} {0.000} {0.017} {} {0.173} {0.113} {} {1} {(72.64, 59.02) (72.06, 59.59)} 
+    NET {} {} {} {} {} {n_43} {} {0.000} {0.000} {0.017} {0.003} {0.173} {0.113} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.060} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.060} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 28
+PATH 29
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[23]} {CK}
+  ENDPT {acc_reg[23]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.277}
+    {} {Slack Time} {0.062}
+  END_SLK_CLC
+  SLK 0.062
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.213} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.277} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.062} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.062} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 29
+PATH 30
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[18]} {CK}
+  ENDPT {acc_reg[18]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.277}
+    {} {Slack Time} {0.062}
+  END_SLK_CLC
+  SLK 0.062
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.213} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.277} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.062} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.062} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 30
+PATH 31
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[25]} {CK}
+  ENDPT {acc_reg[25]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.277}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.277} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 31
+PATH 32
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[24]} {CK}
+  ENDPT {acc_reg[24]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.277}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.277} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 32
+PATH 33
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[1]} {CK}
+  ENDPT {acc_reg[1]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {clear} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.087}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.117}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.180}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.019}
+    {=} {Beginpoint Arrival Time} {0.069}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {clear} {^} {} {} {clear} {} {} {} {0.064} {0.010} {0.069} {0.006} {} {2} {(65.97, 91.93) } 
+    NET {} {} {} {} {} {clear} {} {0.000} {0.000} {0.064} {0.010} {0.069} {0.006} {} {} {} 
+    INST {g2__5526} {B} {^} {Y} {v} {} {NOR2BX2} {0.010} {0.000} {0.019} {} {0.079} {0.016} {} {1} {(64.81, 82.50) (63.66, 82.50)} 
+    NET {} {} {} {} {} {n_0} {} {0.000} {0.000} {0.019} {0.007} {0.079} {0.016} {} {} {} 
+    INST {FE_OFC37_n_0} {A} {v} {Y} {v} {} {CLKBUFX6} {0.055} {0.000} {0.040} {} {0.133} {0.071} {} {33} {(69.17, 82.80) (66.56, 82.80)} 
+    NET {} {} {} {} {} {FE_RN_62_0} {} {0.003} {0.000} {0.040} {0.113} {0.136} {0.074} {} {} {} 
+    INST {g1305__6783} {B0} {v} {Y} {v} {} {AO22XL} {0.044} {0.000} {0.017} {} {0.180} {0.117} {} {1} {(62.50, 43.65) (62.79, 42.77)} 
+    NET {} {} {} {} {} {n_44} {} {0.000} {0.000} {0.017} {0.003} {0.180} {0.117} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 33
+PATH 34
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[22]} {CK}
+  ENDPT {acc_reg[22]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.277}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.277} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 34
+PATH 35
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[19]} {CK}
+  ENDPT {acc_reg[19]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.277}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.277} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 35
+PATH 36
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[21]} {CK}
+  ENDPT {acc_reg[21]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 36
+PATH 37
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[20]} {CK}
+  ENDPT {acc_reg[20]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 37
+PATH 38
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[17]} {CK}
+  ENDPT {acc_reg[17]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 38
+PATH 39
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[28]} {CK}
+  ENDPT {acc_reg[28]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 39
+PATH 40
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[16]} {CK}
+  ENDPT {acc_reg[16]} {RN} {DFFRHQX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.212} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.003} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 40
+PATH 41
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[4]} {CK}
+  ENDPT {acc_reg[4]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {clear} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.085}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.115}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.179}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.019}
+    {=} {Beginpoint Arrival Time} {0.069}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {clear} {^} {} {} {clear} {} {} {} {0.064} {0.010} {0.069} {0.005} {} {2} {(65.97, 91.93) } 
+    NET {} {} {} {} {} {clear} {} {0.000} {0.000} {0.064} {0.010} {0.069} {0.005} {} {} {} 
+    INST {g2__5526} {B} {^} {Y} {v} {} {NOR2BX2} {0.010} {0.000} {0.019} {} {0.079} {0.015} {} {1} {(64.81, 82.50) (63.66, 82.50)} 
+    NET {} {} {} {} {} {n_0} {} {0.000} {0.000} {0.019} {0.007} {0.079} {0.015} {} {} {} 
+    INST {FE_OFC37_n_0} {A} {v} {Y} {v} {} {CLKBUFX6} {0.055} {0.000} {0.040} {} {0.133} {0.070} {} {33} {(69.17, 82.80) (66.56, 82.80)} 
+    NET {} {} {} {} {} {FE_RN_62_0} {} {0.004} {0.000} {0.040} {0.113} {0.137} {0.074} {} {} {} 
+    INST {g1330__4319} {B0} {v} {Y} {v} {} {AO22XL} {0.041} {0.000} {0.014} {} {0.179} {0.115} {} {1} {(45.68, 12.33) (45.38, 11.46)} 
+    NET {} {} {} {} {} {n_19} {} {0.000} {0.000} {0.014} {0.003} {0.179} {0.115} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 41
+PATH 42
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[5]} {CK}
+  ENDPT {acc_reg[5]} {D} {DFFRHQX4} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {clear} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.085}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.115}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.178}
+    {} {Slack Time} {0.063}
+  END_SLK_CLC
+  SLK 0.063
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.019}
+    {=} {Beginpoint Arrival Time} {0.069}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {clear} {^} {} {} {clear} {} {} {} {0.064} {0.010} {0.069} {0.005} {} {2} {(65.97, 91.93) } 
+    NET {} {} {} {} {} {clear} {} {0.000} {0.000} {0.064} {0.010} {0.069} {0.005} {} {} {} 
+    INST {g2__5526} {B} {^} {Y} {v} {} {NOR2BX2} {0.010} {0.000} {0.019} {} {0.079} {0.015} {} {1} {(64.81, 82.50) (63.66, 82.50)} 
+    NET {} {} {} {} {} {n_0} {} {0.000} {0.000} {0.019} {0.007} {0.079} {0.015} {} {} {} 
+    INST {FE_OFC37_n_0} {A} {v} {Y} {v} {} {CLKBUFX6} {0.055} {0.000} {0.040} {} {0.133} {0.070} {} {33} {(69.17, 82.80) (66.56, 82.80)} 
+    NET {} {} {} {} {} {FE_RN_62_0} {} {0.004} {0.000} {0.040} {0.113} {0.137} {0.074} {} {} {} 
+    INST {g1320__9945} {B0} {v} {Y} {v} {} {AO22XL} {0.041} {0.000} {0.014} {} {0.178} {0.115} {} {1} {(37.84, 12.33) (37.55, 11.46)} 
+    NET {} {} {} {} {} {n_29} {} {0.000} {0.000} {0.014} {0.003} {0.178} {0.115} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.063} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.063} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 42
+PATH 43
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[30]} {CK}
+  ENDPT {acc_reg[30]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.003} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 43
+PATH 44
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[15]} {CK}
+  ENDPT {acc_reg[15]} {RN} {DFFRHQX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.003} {0.000} {0.478} {0.191} {0.278} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 44
+PATH 45
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[14]} {CK}
+  ENDPT {acc_reg[14]} {RN} {DFFRHQX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 45
+PATH 46
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[29]} {CK}
+  ENDPT {acc_reg[29]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 46
+PATH 47
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[31]} {CK}
+  ENDPT {acc_reg[31]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 47
+PATH 48
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[27]} {CK}
+  ENDPT {acc_reg[27]} {RN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 48
+PATH 49
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[26]} {CK}
+  ENDPT {acc_reg[26]} {RN} {DFFRX1} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 49
+PATH 50
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[13]} {CK}
+  ENDPT {acc_reg[13]} {RN} {DFFRHQX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.064}
+  END_SLK_CLC
+  SLK 0.064
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.211} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.064} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.064} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 50
+PATH 51
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[12]} {CK}
+  ENDPT {acc_reg[12]} {RN} {DFFRHQX2} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.184}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.214}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.065}
+  END_SLK_CLC
+  SLK 0.065
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.210} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.214} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.065} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.065} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 51
+PATH 52
+  VIEW  best_case
+  CHECK_TYPE {Hold Check}
+  REF {acc_reg[23]} {CK}
+  ENDPT {acc_reg[23]} {D} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[23]} {QN} {DFFRX2} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Hold} {0.075}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.105}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.173}
+    {} {Slack Time} {0.068}
+  END_SLK_CLC
+  SLK 0.068
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.068} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.068} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[23]} {CK} {^} {QN} {^} {} {DFFRX2} {0.127} {0.000} {0.011} {} {0.127} {0.059} {} {6} {(81.92, 45.68) (83.67, 45.68)} 
+    NET {} {} {} {} {} {n_57} {} {0.000} {0.000} {0.011} {0.002} {0.127} {0.059} {} {} {} 
+    INST {FE_RC_187_0} {A} {^} {Y} {^} {} {OR2X1} {0.028} {0.000} {0.014} {} {0.155} {0.087} {} {1} {(85.41, 45.97) (84.83, 45.68)} 
+    NET {} {} {} {} {} {FE_RN_120_0} {} {0.000} {0.000} {0.014} {0.003} {0.155} {0.087} {} {} {} 
+    INST {FE_RC_493_0} {B0} {^} {Y} {v} {} {OAI211X1} {0.018} {0.000} {0.018} {} {0.173} {0.105} {} {1} {(85.41, 43.36) (85.98, 43.94)} 
+    NET {} {} {} {} {} {n_39} {} {0.000} {0.000} {0.018} {0.003} {0.173} {0.105} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.068} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.068} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 52
+PATH 53
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[31]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[31]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.110}
+    {} {Slack Time} {0.100}
+  END_SLK_CLC
+  SLK 0.100
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.100} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.100} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[31]} {CK} {^} {Q} {v} {} {DFFRX2} {0.110} {0.000} {0.022} {} {0.110} {0.010} {} {3} {(62.20, 12.33) (63.08, 12.33)} 
+    NET {} {} {} {} {} {acc[31]} {} {0.000} {0.000} {0.022} {0.013} {0.110} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 53
+PATH 54
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[29]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[29]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.117}
+    {} {Slack Time} {0.107}
+  END_SLK_CLC
+  SLK 0.107
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.107} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.107} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[29]} {CK} {^} {Q} {v} {} {DFFRX2} {0.117} {0.000} {0.029} {} {0.117} {0.010} {} {6} {(63.08, 9.13) (62.20, 9.13)} 
+    NET {} {} {} {} {} {acc[29]} {} {0.000} {0.000} {0.029} {0.022} {0.117} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 54
+PATH 55
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[30]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[30]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.117}
+    {} {Slack Time} {0.108}
+  END_SLK_CLC
+  SLK 0.108
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.108} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.108} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[30]} {CK} {^} {Q} {v} {} {DFFRX2} {0.117} {0.000} {0.030} {} {0.117} {0.010} {} {5} {(62.79, 27.98) (63.66, 27.98)} 
+    NET {} {} {} {} {} {acc[30]} {} {0.000} {0.000} {0.030} {0.022} {0.117} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 55
+PATH 56
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[18]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[18]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.118}
+    {} {Slack Time} {0.108}
+  END_SLK_CLC
+  SLK 0.108
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.108} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.108} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[18]} {CK} {^} {Q} {v} {} {DFFRX2} {0.118} {0.000} {0.030} {} {0.118} {0.010} {} {6} {(83.67, 48.87) (84.53, 48.87)} 
+    NET {} {} {} {} {} {acc[18]} {} {0.000} {0.000} {0.030} {0.023} {0.118} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 56
+PATH 57
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[17]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[17]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.118}
+    {} {Slack Time} {0.108}
+  END_SLK_CLC
+  SLK 0.108
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.108} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.108} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[17]} {CK} {^} {Q} {v} {} {DFFRX2} {0.118} {0.000} {0.030} {} {0.118} {0.010} {} {6} {(81.06, 61.34) (81.92, 61.34)} 
+    NET {} {} {} {} {} {acc[17]} {} {0.000} {0.000} {0.030} {0.023} {0.118} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 57
+PATH 58
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[22]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[22]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.118}
+    {} {Slack Time} {0.108}
+  END_SLK_CLC
+  SLK 0.108
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.108} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.108} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[22]} {CK} {^} {Q} {v} {} {DFFRX2} {0.118} {0.000} {0.030} {} {0.118} {0.010} {} {6} {(74.97, 35.23) (75.84, 35.23)} 
+    NET {} {} {} {} {} {acc[22]} {} {0.000} {0.000} {0.030} {0.023} {0.118} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 58
+PATH 59
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[24]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[24]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.118}
+    {} {Slack Time} {0.108}
+  END_SLK_CLC
+  SLK 0.108
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.108} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.108} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[24]} {CK} {^} {Q} {v} {} {DFFRX2} {0.118} {0.000} {0.030} {} {0.118} {0.010} {} {6} {(83.67, 35.23) (84.53, 35.23)} 
+    NET {} {} {} {} {} {acc[24]} {} {0.000} {0.000} {0.030} {0.023} {0.118} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 59
+PATH 60
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[27]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[27]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.118}
+    {} {Slack Time} {0.108}
+  END_SLK_CLC
+  SLK 0.108
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.108} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.108} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[27]} {CK} {^} {Q} {v} {} {DFFRX2} {0.118} {0.000} {0.031} {} {0.118} {0.010} {} {6} {(71.78, 9.13) (70.91, 9.13)} 
+    NET {} {} {} {} {} {acc[27]} {} {0.000} {0.000} {0.031} {0.024} {0.118} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 60
+PATH 61
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[19]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[19]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.119}
+    {} {Slack Time} {0.109}
+  END_SLK_CLC
+  SLK 0.109
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.109} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.109} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[19]} {CK} {^} {Q} {v} {} {DFFRX2} {0.118} {0.000} {0.031} {} {0.118} {0.010} {} {6} {(71.78, 61.34) (72.64, 61.34)} 
+    NET {} {} {} {} {} {acc[19]} {} {0.000} {0.000} {0.031} {0.024} {0.119} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 61
+PATH 62
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[13]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[13]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.119}
+    {} {Slack Time} {0.109}
+  END_SLK_CLC
+  SLK 0.109
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.109} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.109} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[13]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.119} {0.000} {0.027} {} {0.119} {0.010} {} {3} {(64.81, 77.28) (64.23, 77.00)} 
+    NET {} {} {} {} {} {acc[13]} {} {0.000} {0.000} {0.027} {0.022} {0.119} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 62
+PATH 63
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[23]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[23]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.119}
+    {} {Slack Time} {0.109}
+  END_SLK_CLC
+  SLK 0.109
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.109} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.109} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[23]} {CK} {^} {Q} {v} {} {DFFRX2} {0.119} {0.000} {0.031} {} {0.119} {0.010} {} {6} {(81.92, 45.68) (82.80, 45.68)} 
+    NET {} {} {} {} {} {acc[23]} {} {0.000} {0.000} {0.031} {0.024} {0.119} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 63
+PATH 64
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[20]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[20]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.119}
+    {} {Slack Time} {0.109}
+  END_SLK_CLC
+  SLK 0.109
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.109} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.109} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[20]} {CK} {^} {Q} {v} {} {DFFRX2} {0.119} {0.000} {0.031} {} {0.119} {0.010} {} {6} {(65.97, 54.09) (66.84, 54.09)} 
+    NET {} {} {} {} {} {acc[20]} {} {0.000} {0.000} {0.031} {0.025} {0.119} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 64
+PATH 65
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[0]} {CK}
+  ENDPT {acc_reg[0]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.109}
+  END_SLK_CLC
+  SLK 0.109
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.166} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.002} {0.000} {0.478} {0.191} {0.278} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.109} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.109} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 65
+PATH 66
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[16]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[16]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.119}
+    {} {Slack Time} {0.109}
+  END_SLK_CLC
+  SLK 0.109
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.109} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.109} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[16]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.119} {0.000} {0.029} {} {0.119} {0.010} {} {6} {(79.61, 72.06) (79.03, 71.78)} 
+    NET {} {} {} {} {} {acc[16]} {} {0.000} {0.000} {0.029} {0.023} {0.119} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 66
+PATH 67
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[1]} {CK}
+  ENDPT {acc_reg[1]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.110}
+  END_SLK_CLC
+  SLK 0.110
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.166} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.003} {0.000} {0.478} {0.191} {0.278} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.110} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.110} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 67
+PATH 68
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[2]} {CK}
+  ENDPT {acc_reg[2]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.278}
+    {} {Slack Time} {0.110}
+  END_SLK_CLC
+  SLK 0.110
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.165} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.003} {0.000} {0.478} {0.191} {0.278} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.110} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.110} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 68
+PATH 69
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[21]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[21]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.120}
+    {} {Slack Time} {0.110}
+  END_SLK_CLC
+  SLK 0.110
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.110} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.110} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[21]} {CK} {^} {Q} {v} {} {DFFRX2} {0.120} {0.000} {0.032} {} {0.120} {0.010} {} {6} {(63.37, 45.68) (64.23, 45.68)} 
+    NET {} {} {} {} {} {acc[21]} {} {0.000} {0.000} {0.032} {0.026} {0.120} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 69
+PATH 70
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[14]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[14]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.120}
+    {} {Slack Time} {0.110}
+  END_SLK_CLC
+  SLK 0.110
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.110} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.110} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[14]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.120} {0.000} {0.029} {} {0.120} {0.010} {} {3} {(70.91, 82.50) (70.33, 82.22)} 
+    NET {} {} {} {} {} {acc[14]} {} {0.000} {0.000} {0.029} {0.024} {0.120} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 70
+PATH 71
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[28]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[28]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.121}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.111} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[28]} {CK} {^} {Q} {v} {} {DFFRX2} {0.121} {0.000} {0.033} {} {0.121} {0.010} {} {6} {(63.08, 35.23) (62.20, 35.23)} 
+    NET {} {} {} {} {} {acc[28]} {} {0.000} {0.000} {0.033} {0.027} {0.121} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 71
+PATH 72
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[3]} {CK}
+  ENDPT {acc_reg[3]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 72
+PATH 73
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[4]} {CK}
+  ENDPT {acc_reg[4]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 73
+PATH 74
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[6]} {CK}
+  ENDPT {acc_reg[6]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 74
+PATH 75
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[5]} {CK}
+  ENDPT {acc_reg[5]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 75
+PATH 76
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[7]} {CK}
+  ENDPT {acc_reg[7]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.279}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.004} {0.000} {0.478} {0.191} {0.279} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 76
+PATH 77
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[8]} {CK}
+  ENDPT {acc_reg[8]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.280}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.005} {0.000} {0.478} {0.191} {0.280} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 77
+PATH 78
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[11]} {CK}
+  ENDPT {acc_reg[11]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.280}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.005} {0.000} {0.478} {0.191} {0.280} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 78
+PATH 79
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[10]} {CK}
+  ENDPT {acc_reg[10]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.280}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.005} {0.000} {0.478} {0.191} {0.280} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 79
+PATH 80
+  VIEW  best_case
+  CHECK_TYPE {Removal Check}
+  REF {acc_reg[9]} {CK}
+  ENDPT {acc_reg[9]} {RN} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {} {rst_n} {} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {+} {Removal} {0.138}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.168}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.280}
+    {} {Slack Time} {0.111}
+  END_SLK_CLC
+  SLK 0.111
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {+} {Input Delay} {0.050}
+    {+} {Drive Adjustment} {0.225}
+    {=} {Beginpoint Arrival Time} {0.275}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    PORT {} {rst_n} {^} {} {} {rst_n} {} {} {} {0.478} {0.191} {0.275} {0.164} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {rst_n} {} {0.005} {0.000} {0.478} {0.191} {0.280} {0.168} {} {} {} 
+  END_DATA_PATH
+  OTHER_ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_OTHER_ARR_CLC
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {0.111} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {0.111} {} {} {} 
+  END_CAP_CLK_PATH
+END_PATH 80
+PATH 81
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[15]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[15]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.122}
+    {} {Slack Time} {0.112}
+  END_SLK_CLC
+  SLK 0.112
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.112} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.112} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[15]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.122} {0.000} {0.032} {} {0.122} {0.010} {} {6} {(79.03, 82.50) (78.45, 82.22)} 
+    NET {} {} {} {} {} {acc[15]} {} {0.000} {0.000} {0.032} {0.027} {0.122} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 81
+PATH 82
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[12]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[12]} {Q} {DFFRHQX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.123}
+    {} {Slack Time} {0.113}
+  END_SLK_CLC
+  SLK 0.113
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.113} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.113} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[12]} {CK} {^} {Q} {v} {} {DFFRHQX2} {0.123} {0.000} {0.032} {} {0.123} {0.010} {} {5} {(60.76, 69.45) (61.34, 69.75)} 
+    NET {} {} {} {} {} {acc[12]} {} {0.000} {0.000} {0.032} {0.028} {0.123} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 82
+PATH 83
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[25]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[25]} {Q} {DFFRX2} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.123}
+    {} {Slack Time} {0.113}
+  END_SLK_CLC
+  SLK 0.113
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.113} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.113} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[25]} {CK} {^} {Q} {v} {} {DFFRX2} {0.123} {0.000} {0.036} {} {0.123} {0.010} {} {6} {(81.64, 33.20) (82.50, 33.20)} 
+    NET {} {} {} {} {} {acc[25]} {} {0.000} {0.000} {0.036} {0.030} {0.123} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 83
+PATH 84
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[10]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[10]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.124}
+    {} {Slack Time} {0.114}
+  END_SLK_CLC
+  SLK 0.114
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.114} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.114} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[10]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.123} {0.000} {0.039} {} {0.123} {0.010} {} {5} {(30.59, 82.50) (30.02, 82.50)} 
+    NET {} {} {} {} {} {acc[10]} {} {0.000} {0.000} {0.039} {0.046} {0.124} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 84
+PATH 85
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[26]} {} {v} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[26]} {Q} {DFFRX1} {v} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.134}
+    {} {Slack Time} {0.124}
+  END_SLK_CLC
+  SLK 0.124
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.124} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.124} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[26]} {CK} {^} {Q} {v} {} {DFFRX1} {0.134} {0.000} {0.050} {} {0.134} {0.010} {} {6} {(79.61, 9.43) (79.03, 8.85)} 
+    NET {} {} {} {} {} {acc[26]} {} {0.000} {0.000} {0.050} {0.024} {0.134} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 85
+PATH 86
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[2]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[2]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.147}
+    {} {Slack Time} {0.137}
+  END_SLK_CLC
+  SLK 0.137
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.137} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.137} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[2]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.108} {0.000} {0.021} {} {0.108} {-0.029} {} {5} {(65.97, 30.30) (65.39, 30.30)} 
+    NET {} {} {} {} {} {FE_OCPN9_acc_2} {} {0.000} {0.000} {0.021} {0.017} {0.108} {-0.029} {} {} {} 
+    INST {FE_OCPC17_acc_2} {A} {^} {Y} {^} {} {BUFX2} {0.039} {0.000} {0.021} {} {0.147} {0.010} {} {1} {(52.63, 12.04) (52.05, 11.75)} 
+    NET {} {} {} {} {} {acc[2]} {} {0.000} {0.000} {0.021} {0.011} {0.147} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 86
+PATH 87
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[0]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[0]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.148}
+    {} {Slack Time} {0.138}
+  END_SLK_CLC
+  SLK 0.138
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.138} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.138} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[0]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.106} {0.000} {0.019} {} {0.106} {-0.032} {} {4} {(54.95, 51.19) (55.54, 51.19)} 
+    NET {} {} {} {} {} {FE_OCPN11_acc_0} {} {0.000} {0.000} {0.019} {0.014} {0.106} {-0.032} {} {} {} 
+    INST {FE_OCPC19_acc_0} {A} {^} {Y} {^} {} {BUFX2} {0.042} {0.000} {0.025} {} {0.148} {0.010} {} {1} {(59.02, 53.80) (58.44, 53.51)} 
+    NET {} {} {} {} {} {acc[0]} {} {0.000} {0.000} {0.025} {0.015} {0.148} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 87
+PATH 88
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[1]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[1]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.150}
+    {} {Slack Time} {0.140}
+  END_SLK_CLC
+  SLK 0.140
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.140} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.140} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[1]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.107} {0.000} {0.020} {} {0.107} {-0.033} {} {4} {(59.30, 38.13) (59.88, 38.13)} 
+    NET {} {} {} {} {} {FE_OCPN10_acc_1} {} {0.000} {0.000} {0.020} {0.016} {0.107} {-0.033} {} {} {} 
+    INST {FE_OCPC18_acc_1} {A} {^} {Y} {^} {} {BUFX2} {0.043} {0.000} {0.027} {} {0.150} {0.010} {} {2} {(64.23, 43.36) (64.81, 43.06)} 
+    NET {} {} {} {} {} {acc[1]} {} {0.000} {0.000} {0.027} {0.016} {0.150} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 88
+PATH 89
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[3]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[3]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.152}
+    {} {Slack Time} {0.141}
+  END_SLK_CLC
+  SLK 0.141
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.141} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.141} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[3]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.112} {0.000} {0.025} {} {0.112} {-0.030} {} {5} {(48.00, 9.43) (48.58, 9.43)} 
+    NET {} {} {} {} {} {FE_OCPN8_acc_3} {} {0.000} {0.000} {0.025} {0.024} {0.112} {-0.030} {} {} {} 
+    INST {FE_OCPC16_acc_3} {A} {^} {Y} {^} {} {BUFX2} {0.040} {0.000} {0.021} {} {0.151} {0.010} {} {1} {(46.26, 9.43) (46.84, 9.71)} 
+    NET {} {} {} {} {} {acc[3]} {} {0.000} {0.000} {0.021} {0.011} {0.152} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 89
+PATH 90
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[7]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[7]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.152}
+    {} {Slack Time} {0.142}
+  END_SLK_CLC
+  SLK 0.142
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.142} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.142} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[7]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.112} {0.000} {0.026} {} {0.112} {-0.030} {} {5} {(23.05, 14.64) (23.64, 14.64)} 
+    NET {} {} {} {} {} {FE_OCPN20_acc_7} {} {0.000} {0.000} {0.026} {0.025} {0.112} {-0.030} {} {} {} 
+    INST {FE_OCPC31_acc_7} {A} {^} {Y} {^} {} {BUFX2} {0.040} {0.000} {0.021} {} {0.152} {0.010} {} {1} {(12.62, 32.91) (12.04, 32.62)} 
+    NET {} {} {} {} {} {acc[7]} {} {0.000} {0.000} {0.021} {0.011} {0.152} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 90
+PATH 91
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[11]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[11]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.153}
+    {} {Slack Time} {0.143}
+  END_SLK_CLC
+  SLK 0.143
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.143} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.143} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[11]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.114} {0.000} {0.027} {} {0.114} {-0.030} {} {5} {(32.05, 82.50) (32.62, 82.50)} 
+    NET {} {} {} {} {} {FE_OCPN22_acc_11} {} {0.000} {0.000} {0.027} {0.027} {0.114} {-0.030} {} {} {} 
+    INST {FE_OCPC33_acc_11} {A} {^} {Y} {^} {} {BUFX2} {0.040} {0.000} {0.021} {} {0.153} {0.010} {} {1} {(42.20, 82.50) (41.62, 82.80)} 
+    NET {} {} {} {} {} {acc[11]} {} {0.000} {0.000} {0.021} {0.011} {0.153} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 91
+PATH 92
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[6]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[6]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.154}
+    {} {Slack Time} {0.144}
+  END_SLK_CLC
+  SLK 0.144
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.144} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.144} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[6]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.114} {0.000} {0.028} {} {0.114} {-0.030} {} {8} {(32.34, 9.43) (31.75, 9.43)} 
+    NET {} {} {} {} {} {FE_OCPN25_acc_6} {} {0.000} {0.000} {0.028} {0.027} {0.114} {-0.030} {} {} {} 
+    INST {FE_OCPC26_acc_6} {A} {^} {Y} {^} {} {CLKBUFX2} {0.040} {0.000} {0.021} {} {0.154} {0.010} {} {1} {(22.18, 9.43) (22.77, 9.71)} 
+    NET {} {} {} {} {} {acc[6]} {} {0.000} {0.000} {0.021} {0.011} {0.154} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 92
+PATH 93
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[5]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[5]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.154}
+    {} {Slack Time} {0.144}
+  END_SLK_CLC
+  SLK 0.144
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.144} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.144} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[5]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.112} {0.000} {0.026} {} {0.112} {-0.032} {} {4} {(27.70, 12.04) (28.28, 12.04)} 
+    NET {} {} {} {} {} {FE_OCPN21_acc_5} {} {0.000} {0.000} {0.026} {0.025} {0.112} {-0.032} {} {} {} 
+    INST {FE_OCPC32_acc_5} {A} {^} {Y} {^} {} {BUFX2} {0.042} {0.000} {0.024} {} {0.154} {0.010} {} {2} {(33.79, 9.43) (34.37, 9.71)} 
+    NET {} {} {} {} {} {acc[5]} {} {0.000} {0.000} {0.024} {0.014} {0.154} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 93
+PATH 94
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[4]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[4]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.155}
+    {} {Slack Time} {0.145}
+  END_SLK_CLC
+  SLK 0.145
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.145} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.145} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[4]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.112} {0.000} {0.026} {} {0.112} {-0.032} {} {5} {(36.40, 9.43) (36.98, 9.43)} 
+    NET {} {} {} {} {} {FE_OCPN7_acc_4} {} {0.000} {0.000} {0.026} {0.025} {0.112} {-0.032} {} {} {} 
+    INST {FE_OCPC15_acc_4} {A} {^} {Y} {^} {} {BUFX2} {0.042} {0.000} {0.024} {} {0.155} {0.010} {} {2} {(43.65, 12.04) (44.23, 11.75)} 
+    NET {} {} {} {} {} {acc[4]} {} {0.000} {0.000} {0.024} {0.014} {0.155} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 94
+PATH 95
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[8]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[8]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.166}
+    {} {Slack Time} {0.156}
+  END_SLK_CLC
+  SLK 0.156
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.156} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.156} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[8]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.122} {0.000} {0.038} {} {0.122} {-0.034} {} {6} {(31.18, 77.28) (30.59, 77.28)} 
+    NET {} {} {} {} {} {FE_OCPN5_acc_8} {} {0.001} {0.000} {0.038} {0.043} {0.123} {-0.034} {} {} {} 
+    INST {FE_OCPC36_acc_8} {A} {^} {Y} {^} {} {CLKBUFX2} {0.044} {0.000} {0.023} {} {0.166} {0.010} {} {1} {(25.09, 64.23) (24.50, 63.95)} 
+    NET {} {} {} {} {} {acc[8]} {} {0.000} {0.000} {0.023} {0.013} {0.166} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 95
+PATH 96
+  VIEW  best_case
+  CHECK_TYPE {Early External Delay Assertion}
+  REF {} {}
+  ENDPT {} {acc[9]} {} {^} {leading} {sys_clk} {sys_clk(C)(P)(best_case)*}
+  BEGINPT {acc_reg[9]} {Q} {DFFRHQX4} {^} {leading} {sys_clk} {sys_clk(D)(P)(best_case)*}
+  REQ_CLC
+    {} {Other End Arrival Time} {0.000}
+    {-} {External Delay} {0.020}
+    {+} {Phase Shift} {0.000}
+    {+} {Uncertainty} {0.030}
+    {=} {Required Time} {0.010}
+  END_REQ_CLC
+  SLK_CLC
+    {} {Arrival Time} {0.186}
+    {} {Slack Time} {0.176}
+  END_SLK_CLC
+  SLK 0.176
+  ARR_CLC
+    {} {Clock Rise Edge} {0.000}
+    {=} {Beginpoint Arrival Time} {0.000}
+  END_ARR_CLC
+  LAUNCH_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+    PORT {} {clk} {^} {} {} {clk} {} {} {} {0.050} {0.090} {0.000} {-0.176} {} {32} {(94.83, 42.20) } 
+    NET {} {} {} {} {} {clk} {} {0.000} {0.000} {0.050} {0.090} {0.000} {-0.176} {} {} {} 
+  END_LAUNCH_CLK_PATH 
+  DATA_PATH 
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location} 
+    INST {acc_reg[9]} {CK} {^} {Q} {^} {} {DFFRHQX4} {0.106} {0.000} {0.019} {} {0.106} {-0.070} {} {4} {(30.30, 79.89) (30.89, 79.89)} 
+    NET {} {} {} {} {} {FE_OCPN12_acc_9} {} {0.000} {0.000} {0.019} {0.014} {0.106} {-0.070} {} {} {} 
+    INST {FE_RC_392_0} {A} {^} {Y} {^} {} {BUFX2} {0.039} {0.000} {0.021} {} {0.145} {-0.031} {} {2} {(27.70, 69.45) (27.12, 69.17)} 
+    NET {} {} {} {} {} {FE_OCPN642_n} {} {0.000} {0.000} {0.021} {0.011} {0.145} {-0.031} {} {} {} 
+    INST {FE_OCPC36_acc_9} {A} {^} {Y} {^} {} {BUFX2} {0.041} {0.000} {0.024} {} {0.186} {0.010} {} {2} {(31.18, 74.67) (31.75, 74.39)} 
+    NET {} {} {} {} {} {acc[9]} {} {0.000} {0.000} {0.024} {0.014} {0.186} {0.010} {} {} {} 
+  END_DATA_PATH
+  CAP_CLK_PATH
+    COLUMNS {instance} {fpin} {fedge} {tpin} {tedge} {net} {cell} {delay} {incr_delay} {slew} {load} {arrival} {required} {stolen} {fanout} {pin_location}
+  END_CAP_CLK_PATH
+END_PATH 96
+

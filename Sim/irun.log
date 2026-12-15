@@ -1,0 +1,91 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Oct 21, 2026 at 11:57:56 IST
+irun
+	mac_unit.v
+	tb_mac_unit.v
+	-access +rwc
+	-gui
+	-coverage all
+file: mac_unit.v
+	module worklib.mac_unit:v
+		errors: 0, warnings: 0
+file: tb_mac_unit.v
+	module worklib.tb_mac_unit:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_mac_unit
+
+	Extracting FSMs for coverage:
+		worklib.mac_unit
+		worklib.tb_mac_unit
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+ncelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.mac_unit:v <0x24894ae1>
+			streams:   2, words:  1241
+		worklib.tb_mac_unit:v <0x1713d8c2>
+			streams:   8, words: 28954
+    integer i;
+            |
+ncelab: *W,COVUTA (./tb_mac_unit.v,12|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory, and array of enum. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:               8       8
+		Scalar wires:            4       -
+		Vectored wires:          3       -
+		Always blocks:           2       2
+		Initial blocks:          1       1
+		Pseudo assignments:      6       6
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_mac_unit:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_mac_unit.acc tb_mac_unit.clear tb_mac_unit.clk tb_mac_unit.en tb_mac_unit.i tb_mac_unit.rst_n tb_mac_unit.w tb_mac_unit.x
+Created probe 1
+ncsim> run
+MAC PASS: acc = 26
+SIGNED MAC PASS: acc = -6
+All Extended Coverage Test Vectors Completed Successfully.
+Simulation complete via $finish(1) at time 3320 NS + 0
+./tb_mac_unit.v:137         $finish;
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_mac_unit(tb_mac_unit)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_12a7b416_00000000.ucm
+  data               :  ./cov_work/scope/test/icc_12a7b416_00000000.ucd
+
+Launching IMC...
+
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_mac_unit(tb_mac_unit)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_12a7b416_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_12a7b416_00000000.ucd
+TOOL:	irun(64)	15.20-s086: Exiting on Oct 21, 2026 at 11:59:55 IST  (total: 00:01:59)

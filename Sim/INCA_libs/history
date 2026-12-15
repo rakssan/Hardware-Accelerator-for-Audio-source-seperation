@@ -1,0 +1,5 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(21Oct2026:11:57:56):( irun mac_unit.v tb_mac_unit.v -access +rwc -gui -coverage all )

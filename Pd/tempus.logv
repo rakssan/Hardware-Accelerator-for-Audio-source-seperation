@@ -1,0 +1,1912 @@
+[10/23 09:32:23      0s] 
+[10/23 09:32:23      0s] Cadence Tempus(TM) Timing Signoff Solution.
+[10/23 09:32:23      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[10/23 09:32:23      0s] 
+[10/23 09:32:23      0s] Version:	v21.18-s100_1, built Mon Jul 24 10:44:52 PDT 2023
+[10/23 09:32:23      0s] Options:	
+[10/23 09:32:23      0s] Date:		Fri Oct 23 09:32:23 2026
+[10/23 09:32:23      0s] Host:		cad08 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+[10/23 09:32:23      0s] OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+[10/23 09:32:24      0s] 
+[10/23 09:32:24      0s] License:
+[10/23 09:32:24      0s] 		[09:32:24.395681] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+[10/23 09:32:24      0s] 		tpsxl	Tempus Timing Signoff Solution XL	21.1	checkout succeeded
+[10/23 09:32:24      0s] 		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[10/23 09:32:45      8s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Tempus Timing Signoff Solution v21.18-s100_1 (64bit) 07/24/2023 10:44 (Linux 3.10.0-693.el7.x86_64)
+[10/23 09:32:53     13s] @(#)CDS: NanoRoute 21.18-s100_1 NR230707-1955/21_18-UB (database version 18.20.605) {superthreading v2.17}
+[10/23 09:32:53     13s] @(#)CDS: AAE 21.18-s017 (64bit) 07/24/2023 (Linux 3.10.0-693.el7.x86_64)
+[10/23 09:32:53     13s] @(#)CDS: CTE 21.18-s023_1 () Jul 22 2023 21:47:22 ( )
+[10/23 09:32:53     13s] @(#)CDS: SYNTECH 21.18-s011_1 () Jul 21 2023 10:04:21 ( )
+[10/23 09:32:53     13s] @(#)CDS: CPE v21.18-s054
+[10/23 09:32:53     13s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[10/23 09:32:53     13s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[10/23 09:32:53     13s] @(#)CDS: RCDB 11.15.0
+[10/23 09:32:53     13s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[10/23 09:32:53     13s] Change the soft stacksize limit to 0.2%RAM (15 mbytes). Set global soft_stack_size_limit to change the value.
+[10/23 09:32:54     13s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_7895_49JBHL'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_7895_49JBHL'.
+[10/23 09:32:58     14s] Has not load the powerDB, will keep enabled
+[10/23 09:32:58     14s] Has not load the powerDB, will keep enabled
+[10/23 09:34:30     27s] <CMD> read_design -physical_data mac_unit.enc.dat/ mac_unit
+[10/23 09:34:31     27s] # Tempus Timing Signoff Solution 21.18-s100_1
+[10/23 09:34:31     27s] # read_design
+[10/23 09:34:31     27s] #  -physical_data 1
+[10/23 09:34:31     27s] #  dir mac_unit.enc.dat/ mac_unit
+[10/23 09:34:31     27s] Set Default Input Pin Transition as 0.1 ps.
+[10/23 09:34:31     28s] Loading design 'mac_unit' saved by 'Innovus' '21.15-s110_1' on 'Wed Oct 21 14:17:05 2026'.
+[10/23 09:34:31     28s] #% Begin Load MMMC data ... (date=10/23 09:34:31, mem=943.5M)
+[10/23 09:34:32     28s] **WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+[10/23 09:34:32     28s] Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+[10/23 09:34:32     28s] #% End Load MMMC data ... (date=10/23 09:34:32, total cpu=0:00:00.0, real=0:00:01.0, peak res=943.6M, current mem=943.6M)
+[10/23 09:34:32     28s] 
+[10/23 09:34:32     28s] Loading LEF file /home/kite/FYP/Pd/mac_unit.enc.dat/libs/lef/gsclib090_translated.lef ...
+[10/23 09:34:32     28s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[10/23 09:34:32     28s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/23 09:34:32     28s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[10/23 09:34:32     28s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[10/23 09:34:32     28s] Set DBUPerIGU to M2 pitch 580.
+[10/23 09:34:32     28s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[10/23 09:34:32     28s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[10/23 09:34:32     28s] Loading view definition file from /home/kite/FYP/Pd/mac_unit.enc.dat/viewDefinition.tcl
+[10/23 09:34:32     28s] Reading slow_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[10/23 09:34:32     28s] Read 479 cells in library 'slow' 
+[10/23 09:34:32     28s] Reading fast_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[10/23 09:34:33     29s] Read 479 cells in library 'fast' 
+[10/23 09:34:33     29s] Ending "PreSetAnalysisView" (total cpu=0:00:00.9, real=0:00:01.0, peak res=1061.4M, current mem=1007.0M)
+[10/23 09:34:33     29s] *** End library_loading (cpu=0.01min, real=0.02min, mem=43.0M, fe_cpu=0.48min, fe_real=2.17min, fe_mem=1041.0M) ***
+[10/23 09:34:33     29s] #% Begin Load netlist data ... (date=10/23 09:34:33, mem=1006.4M)
+[10/23 09:34:33     29s] *** Begin netlist parsing (mem=1041.0M) ***
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[10/23 09:34:33     29s] **WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+[10/23 09:34:33     29s] To avoid this warning, increase the display limit per unique message by
+[10/23 09:34:33     29s] using the set_message -limit <number> command.
+[10/23 09:34:33     29s] The message limit can be removed by using the set_message -no_limit command.
+[10/23 09:34:33     29s] Note that setting a very large number using the set_message -limit command
+[10/23 09:34:33     29s] or removing the message limit using the set_message -no_limit command can
+[10/23 09:34:33     29s] significantly increase the log file size.
+[10/23 09:34:33     29s] To suppress a message, use the set_message -suppress command.
+[10/23 09:34:33     29s] Reading verilogBinary netlist '/home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.v.bin'
+[10/23 09:34:33     29s] 
+[10/23 09:34:33     29s] *** Memory Usage v#1 (Current mem = 1192.992M, initial mem = 481.699M) ***
+[10/23 09:34:33     29s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1193.0M) ***
+[10/23 09:34:33     29s] #% End Load netlist data ... (date=10/23 09:34:33, total cpu=0:00:00.4, real=0:00:00.0, peak res=1114.3M, current mem=1102.3M)
+[10/23 09:34:33     29s] Top level cell is mac_unit.
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1137.5M, current mem=1137.5M)
+[10/23 09:34:33     29s] Building hierarchical netlist for Cell mac_unit ...
+[10/23 09:34:33     29s] ***** UseNewTieNetMode *****.
+[10/23 09:34:33     29s] *** Netlist is unique.
+[10/23 09:34:33     29s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[10/23 09:34:33     29s] ** info: there are 967 modules.
+[10/23 09:34:33     29s] ** info: there are 946 stdCell insts.
+[10/23 09:34:33     29s] 
+[10/23 09:34:33     29s] *** Memory Usage v#1 (Current mem = 1545.438M, initial mem = 481.699M) ***
+[10/23 09:34:33     29s] *info: set bottom ioPad orient R0
+[10/23 09:34:33     29s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/23 09:34:33     29s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/23 09:34:33     29s] Horizontal Layer M1 offset = 290 (derived)
+[10/23 09:34:33     29s] Vertical Layer M2 offset = 290 (derived)
+[10/23 09:34:33     29s] Start create_tracks
+[10/23 09:34:33     29s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[10/23 09:34:33     29s] Set Default Input Pin Transition as 0.1 ps.
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:33     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:34     29s] Loading preference file /home/kite/FYP/Pd/mac_unit.enc.dat/gui.pref.tcl ...
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Signoff Solution.
+[10/23 09:34:34     29s] **WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+[10/23 09:34:34     29s] To increase the message display limit, refer to the product command reference manual.
+[10/23 09:34:34     29s] **WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+[10/23 09:34:34     29s] **WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Signoff Solution. To avoid this message, remove this option from your scripts.
+[10/23 09:34:34     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:34     29s] Has not load the powerDB, will keep enabled
+[10/23 09:34:34     29s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[10/23 09:34:34     29s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[10/23 09:34:34     29s] addRing command will ignore shorts while creating rings.
+[10/23 09:34:34     29s] addRing command will disallow rings to go over rows.
+[10/23 09:34:34     29s] addRing command will consider rows while creating rings.
+[10/23 09:34:34     29s] The ring targets are set to core/block ring wires.
+[10/23 09:34:34     29s] addStripe will allow jog to connect padcore ring and block ring.
+[10/23 09:34:34     29s] 
+[10/23 09:34:34     29s] Stripes will not extend to closest target.
+[10/23 09:34:34     29s] When breaking rings, the power planner will consider the existence of blocks.
+[10/23 09:34:34     29s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[10/23 09:34:34     29s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[10/23 09:34:34     29s] Stripes will not be created over regions without power planning wires.
+[10/23 09:34:34     29s] Offset for stripe breaking is set to 0.
+[10/23 09:34:34     29s] Stripes will stop at the boundary of the specified area.
+[10/23 09:34:34     29s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[10/23 09:34:34     29s] Change floorplan default-technical-site to 'gsclib090site'.
+[10/23 09:34:34     29s] Extraction setup Delayed 
+[10/23 09:34:34     30s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1641.4M, current mem=1344.7M)
+[10/23 09:34:34     30s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[10/23 09:34:34     30s] Summary for sequential cells identification: 
+[10/23 09:34:34     30s]   Identified SBFF number: 112
+[10/23 09:34:34     30s]   Identified MBFF number: 0
+[10/23 09:34:34     30s]   Identified SB Latch number: 0
+[10/23 09:34:34     30s]   Identified MB Latch number: 0
+[10/23 09:34:34     30s]   Not identified SBFF number: 8
+[10/23 09:34:34     30s]   Not identified MBFF number: 0
+[10/23 09:34:34     30s]   Not identified SB Latch number: 0
+[10/23 09:34:34     30s]   Not identified MB Latch number: 0
+[10/23 09:34:34     30s]   Number of sequential cells which are not FFs: 32
+[10/23 09:34:34     30s] Total number of combinational cells: 317
+[10/23 09:34:34     30s] Total number of sequential cells: 152
+[10/23 09:34:34     30s] Total number of tristate cells: 10
+[10/23 09:34:34     30s] Total number of level shifter cells: 0
+[10/23 09:34:34     30s] Total number of power gating cells: 0
+[10/23 09:34:34     30s] Total number of isolation cells: 0
+[10/23 09:34:34     30s] Total number of power switch cells: 0
+[10/23 09:34:34     30s] Total number of pulse generator cells: 0
+[10/23 09:34:34     30s] Total number of always on buffers: 0
+[10/23 09:34:34     30s] Total number of retention cells: 0
+[10/23 09:34:34     30s] Total number of physical cells: 0
+[10/23 09:34:34     30s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[10/23 09:34:34     30s] Total number of usable buffers: 16
+[10/23 09:34:34     30s] List of unusable buffers:
+[10/23 09:34:34     30s] Total number of unusable buffers: 0
+[10/23 09:34:34     30s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[10/23 09:34:34     30s] Total number of usable inverters: 19
+[10/23 09:34:34     30s] List of unusable inverters:
+[10/23 09:34:34     30s] Total number of unusable inverters: 0
+[10/23 09:34:34     30s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[10/23 09:34:34     30s] Total number of identified usable delay cells: 8
+[10/23 09:34:34     30s] List of identified unusable delay cells:
+[10/23 09:34:34     30s] Total number of identified unusable delay cells: 0
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Deleting Cell Server Begin ...
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Deleting Cell Server End ...
+[10/23 09:34:34     30s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1610.3M, current mem=1610.3M)
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[10/23 09:34:34     30s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[10/23 09:34:34     30s] Summary for sequential cells identification: 
+[10/23 09:34:34     30s]   Identified SBFF number: 112
+[10/23 09:34:34     30s]   Identified MBFF number: 0
+[10/23 09:34:34     30s]   Identified SB Latch number: 0
+[10/23 09:34:34     30s]   Identified MB Latch number: 0
+[10/23 09:34:34     30s]   Not identified SBFF number: 8
+[10/23 09:34:34     30s]   Not identified MBFF number: 0
+[10/23 09:34:34     30s]   Not identified SB Latch number: 0
+[10/23 09:34:34     30s]   Not identified MB Latch number: 0
+[10/23 09:34:34     30s]   Number of sequential cells which are not FFs: 32
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] Trim Metal Layers:
+[10/23 09:34:34     30s]  Visiting view : worst_case
+[10/23 09:34:34     30s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[10/23 09:34:34     30s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[10/23 09:34:34     30s]  Visiting view : best_case
+[10/23 09:34:34     30s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[10/23 09:34:34     30s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Deleting Cell Server Begin ...
+[10/23 09:34:34     30s] 
+[10/23 09:34:34     30s] TimeStamp Deleting Cell Server End ...
+[10/23 09:34:34     30s] Reading floorplan file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.gz (mem = 1800.5M).
+[10/23 09:34:34     30s] #% Begin Load floorplan data ... (date=10/23 09:34:34, mem=1611.4M)
+[10/23 09:34:34     30s] *info: reset 991 existing net BottomPreferredLayer and AvoidDetour
+[10/23 09:34:34     30s] Deleting old partition specification.
+[10/23 09:34:34     30s] Set FPlanBox to (0 0 189660 183860)
+[10/23 09:34:34     30s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/23 09:34:34     30s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[10/23 09:34:34     30s] Horizontal Layer M1 offset = 290 (derived)
+[10/23 09:34:34     30s] Vertical Layer M2 offset = 290 (derived)
+[10/23 09:34:34     30s] Start create_tracks
+[10/23 09:34:34     30s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[10/23 09:34:34     30s]  ... processed partition successfully.
+[10/23 09:34:34     30s] Reading binary special route file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.spr.gz (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version: 1)
+[10/23 09:34:34     30s] Convert 0 swires and 0 svias from compressed groups
+[10/23 09:34:34     30s] 28 swires and 86 svias were compressed
+[10/23 09:34:34     30s] 28 swires and 62 svias were decompressed from small or sparse groups
+[10/23 09:34:34     30s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1613.4M, current mem=1613.4M)
+[10/23 09:34:34     30s] There are 10 nets with avoidDetour being set
+[10/23 09:34:34     30s] Extracting standard cell pins and blockage ...... 
+[10/23 09:34:34     30s] Pin and blockage extraction finished
+[10/23 09:34:34     30s] #% End Load floorplan data ... (date=10/23 09:34:34, total cpu=0:00:00.1, real=0:00:00.0, peak res=1626.7M, current mem=1626.7M)
+[10/23 09:34:34     30s] #% Begin Load SymbolTable ... (date=10/23 09:34:34, mem=1626.7M)
+[10/23 09:34:35     30s] #% End Load SymbolTable ... (date=10/23 09:34:35, total cpu=0:00:00.0, real=0:00:01.0, peak res=1627.0M, current mem=1627.0M)
+[10/23 09:34:35     30s] Loading place ...
+[10/23 09:34:35     30s] #% Begin Load placement data ... (date=10/23 09:34:35, mem=1627.0M)
+[10/23 09:34:35     30s] Reading placement file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.place.gz.
+[10/23 09:34:35     30s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version# 2) ...
+[10/23 09:34:35     30s] Read Views for adaptive view pruning ...
+[10/23 09:34:35     30s] Read 0 views from Binary DB for adaptive view pruning
+[10/23 09:34:35     30s] *** Checked 2 GNC rules.
+[10/23 09:34:35     30s] *** applyConnectGlobalNets disabled.
+[10/23 09:34:35     30s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1817.5M) ***
+[10/23 09:34:35     30s] Has not load the powerDB, will keep enabled
+[10/23 09:34:35     30s] Has not load the powerDB, will keep enabled
+[10/23 09:34:35     30s] Total net length = 9.924e+03 (5.030e+03 4.894e+03) (ext = 2.400e+03)
+[10/23 09:34:35     30s] #% End Load placement data ... (date=10/23 09:34:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=1628.9M, current mem=1628.9M)
+[10/23 09:34:35     30s] Reading PG file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Wed Oct 21 14:17:04 2026)
+[10/23 09:34:35     30s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1814.5M) ***
+[10/23 09:34:35     30s] #% Begin Load routing data ... (date=10/23 09:34:35, mem=1629.3M)
+[10/23 09:34:35     30s] Reading routing file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.route.gz.
+[10/23 09:34:35     30s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026 Format: 20.1) ...
+[10/23 09:34:35     30s] *** Total 991 nets are successfully restored.
+[10/23 09:34:35     30s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1815.5M) ***
+[10/23 09:34:35     30s] Has not load the powerDB, will keep enabled
+[10/23 09:34:35     30s] Has not load the powerDB, will keep enabled
+[10/23 09:34:35     30s] #% End Load routing data ... (date=10/23 09:34:35, total cpu=0:00:00.0, real=0:00:00.0, peak res=1631.1M, current mem=1631.1M)
+[10/23 09:34:35     30s] Reading property file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.prop
+[10/23 09:34:35     30s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1819.5M) ***
+[10/23 09:34:35     30s] Set Default Input Pin Transition as 0.1 ps.
+[10/23 09:34:36     30s] eee: readRCCornerMetaData, file read unsuccessful: /home/kite/FYP/Pd/mac_unit.enc.dat/extraction/extractionMetaData.gz
+[10/23 09:34:36     30s] Extraction setup Started 
+[10/23 09:34:36     30s] 
+[10/23 09:34:36     30s] Trim Metal Layers:
+[10/23 09:34:36     30s] Summary of Active RC-Corners : 
+[10/23 09:34:36     30s]  
+[10/23 09:34:36     30s]  Analysis View: worst_case
+[10/23 09:34:36     30s]     RC-Corner Name        : rc_corner
+[10/23 09:34:36     30s]     RC-Corner Index       : 0
+[10/23 09:34:36     30s]     RC-Corner Temperature : 25 Celsius
+[10/23 09:34:36     30s]     RC-Corner Cap Table   : ''
+[10/23 09:34:36     30s]     RC-Corner PostRoute Res Factor        : 1
+[10/23 09:34:36     30s]     RC-Corner PostRoute Cap Factor        : 1
+[10/23 09:34:36     30s]     RC-Corner PostRoute XCap Factor       : 1
+[10/23 09:34:36     30s]     RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[10/23 09:34:36     30s]  
+[10/23 09:34:36     30s]  Analysis View: best_case
+[10/23 09:34:36     30s]     RC-Corner Name        : rc_corner
+[10/23 09:34:36     30s]     RC-Corner Index       : 0
+[10/23 09:34:36     30s]     RC-Corner Temperature : 25 Celsius
+[10/23 09:34:36     30s]     RC-Corner Cap Table   : ''
+[10/23 09:34:36     30s]     RC-Corner PostRoute Res Factor        : 1
+[10/23 09:34:36     30s]     RC-Corner PostRoute Cap Factor        : 1
+[10/23 09:34:36     30s]     RC-Corner PostRoute XCap Factor       : 1
+[10/23 09:34:36     30s]     RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[10/23 09:34:36     30s] 
+[10/23 09:34:36     30s] Trim Metal Layers:
+[10/23 09:34:36     30s] LayerId::1 widthSet size::1
+[10/23 09:34:36     30s] LayerId::2 widthSet size::1
+[10/23 09:34:36     30s] LayerId::3 widthSet size::1
+[10/23 09:34:36     30s] LayerId::4 widthSet size::1
+[10/23 09:34:36     30s] LayerId::5 widthSet size::1
+[10/23 09:34:36     30s] LayerId::6 widthSet size::1
+[10/23 09:34:36     30s] LayerId::7 widthSet size::1
+[10/23 09:34:36     30s] LayerId::8 widthSet size::1
+[10/23 09:34:36     30s] LayerId::9 widthSet size::1
+[10/23 09:34:36     30s] eee: pegSigSF::1.070000
+[10/23 09:34:36     30s] Initializing multi-corner resistance tables ...
+[10/23 09:34:36     30s] eee: l::1 avDens::0.090523 usedTrk::130.353659 availTrk::1440.000000 sigTrk::130.353659
+[10/23 09:34:36     30s] eee: l::2 avDens::0.143400 usedTrk::206.496113 availTrk::1440.000000 sigTrk::206.496113
+[10/23 09:34:36     30s] eee: l::3 avDens::0.145434 usedTrk::209.424922 availTrk::1440.000000 sigTrk::209.424922
+[10/23 09:34:36     30s] eee: l::4 avDens::0.047184 usedTrk::67.945250 availTrk::1440.000000 sigTrk::67.945250
+[10/23 09:34:36     30s] eee: l::5 avDens::0.009747 usedTrk::6.140671 availTrk::630.000000 sigTrk::6.140671
+[10/23 09:34:36     30s] eee: l::6 avDens::0.005646 usedTrk::2.032739 availTrk::360.000000 sigTrk::2.032739
+[10/23 09:34:36     30s] eee: l::7 avDens::0.009811 usedTrk::1.765958 availTrk::180.000000 sigTrk::1.765958
+[10/23 09:34:36     30s] eee: l::8 avDens::0.096514 usedTrk::46.326629 availTrk::480.000000 sigTrk::46.326629
+[10/23 09:34:36     30s] eee: l::9 avDens::0.102499 usedTrk::49.199693 availTrk::480.000000 sigTrk::49.199693
+[10/23 09:34:36     30s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.232923 uaWl=1.000000 uaWlH=0.150335 aWlH=0.000000 lMod=0 pMax=0.814200 pMod=83 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[10/23 09:34:36     30s] #% Begin Load power constraints ... (date=10/23 09:34:36, mem=1635.1M)
+[10/23 09:34:36     30s] #% End Load power constraints ... (date=10/23 09:34:36, total cpu=0:00:00.0, real=0:00:00.0, peak res=1642.6M, current mem=1642.6M)
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[10/23 09:34:36     30s] **WARN: (EMS-62):	Message <IMPCTE-290> has exceeded the default message display limit of 20.
+[10/23 09:34:36     30s] To avoid this warning, increase the display limit per unique message by
+[10/23 09:34:36     30s] using the set_message -limit <number> command.
+[10/23 09:34:36     30s] The message limit can be removed by using the set_message -no_limit command.
+[10/23 09:34:36     30s] Note that setting a very large number using the set_message -limit command
+[10/23 09:34:36     30s] or removing the message limit using the set_message -no_limit command can
+[10/23 09:34:36     30s] significantly increase the log file size.
+[10/23 09:34:36     30s] To suppress a message, use the set_message -suppress command.
+[10/23 09:34:36     30s] **WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+[10/23 09:34:36     30s] #% Begin load AAE data ... (date=10/23 09:34:36, mem=1665.5M)
+[10/23 09:34:36     31s] AAE DB initialization (MEM=1875.51 CPU=0:00:00.0 REAL=0:00:00.0) 
+[10/23 09:34:36     31s] #% End load AAE data ... (date=10/23 09:34:36, total cpu=0:00:00.6, real=0:00:00.0, peak res=1671.7M, current mem=1671.7M)
+[10/23 09:34:36     31s] Restoring CCOpt config...
+[10/23 09:34:36     31s] 
+[10/23 09:34:36     31s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[10/23 09:34:36     31s] SBFF Setting to complicate: SEDFFTRXL complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: SEDFFTRX4 complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: SEDFFTRX2 complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: SEDFFTRX1 complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: EDFFTRXL complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: EDFFTRX4 complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: EDFFTRX2 complicate code: 30.05
+[10/23 09:34:36     31s] SBFF Setting to complicate: EDFFTRX1 complicate code: 30.05
+[10/23 09:34:36     31s] Summary for sequential cells identification: 
+[10/23 09:34:36     31s]   Identified SBFF number: 112
+[10/23 09:34:36     31s]   Identified MBFF number: 0
+[10/23 09:34:36     31s]   Identified SB Latch number: 0
+[10/23 09:34:36     31s]   Identified MB Latch number: 0
+[10/23 09:34:36     31s]   Not identified SBFF number: 8
+[10/23 09:34:36     31s]   Not identified MBFF number: 0
+[10/23 09:34:36     31s]   Not identified SB Latch number: 0
+[10/23 09:34:36     31s]   Not identified MB Latch number: 0
+[10/23 09:34:36     31s]   Number of sequential cells which are not FFs: 32
+[10/23 09:34:36     31s]  Visiting view : worst_case
+[10/23 09:34:36     31s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[10/23 09:34:36     31s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[10/23 09:34:36     31s]  Visiting view : best_case
+[10/23 09:34:36     31s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[10/23 09:34:36     31s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[10/23 09:34:36     31s] 
+[10/23 09:34:36     31s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[10/23 09:34:36     31s]   Extracting original clock gating for sys_clk...
+[10/23 09:34:36     31s]     clock_tree sys_clk contains 32 sinks and 0 clock gates.
+[10/23 09:34:36     31s]   Extracting original clock gating for sys_clk done.
+[10/23 09:34:36     31s]   The skew group sys_clk/sdc was created. It contains 32 sinks and 1 sources.
+[10/23 09:34:36     31s] Restoring CCOpt config done.
+[10/23 09:34:36     31s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[10/23 09:34:36     31s] timing_enable_separate_device_slew_effect_sensitivities
+[10/23 09:34:36     31s] Ending "read_design" (total cpu=0:00:04.3, real=0:00:05.0, peak res=1696.0M, current mem=1678.7M)
+[10/23 09:34:37     31s] Loading  (mac_unit)
+[10/23 09:34:37     31s] Traverse HInst (mac_unit)
+[10/23 09:35:08     36s] <CMD> all_setup_analysis_views
+[10/23 09:35:08     36s] <CMD> all_hold_analysis_views
+[10/23 09:35:08     36s] <CMD> all_setup_analysis_views
+[10/23 09:35:08     36s] <CMD> all_hold_analysis_views
+[10/23 09:35:08     36s] **WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+[10/23 09:35:08     36s]           To modify the active set of constraints you can use one of the following means:
+[10/23 09:35:08     36s]           - Use the set_analysis_view command to change the set of active views.
+[10/23 09:35:08     36s]           - Use the update_analysis_view command to change the constraint mode associated with an active view.
+[10/23 09:35:08     36s]           - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+[10/23 09:35:08     36s] <CMD> all_setup_analysis_views
+[10/23 09:35:08     36s] <CMD> all_hold_analysis_views
+[10/23 09:35:08     36s] <CMD> all_setup_analysis_views
+[10/23 09:35:08     36s] <CMD> all_hold_analysis_views
+[10/23 09:35:08     36s] **WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+[10/23 09:35:08     36s]           To modify the active set of constraints you can use one of the following means:
+[10/23 09:35:08     36s]           - Use the set_analysis_view command to change the set of active views.
+[10/23 09:35:08     36s]           - Use the update_analysis_view command to change the constraint mode associated with an active view.
+[10/23 09:35:08     36s]           - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+[10/23 09:35:16     37s] <CMD> read_spef mac_unit.spef
+[10/23 09:35:16     37s] Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+[10/23 09:35:16     37s] read_spef Option :  mac_unit.spef -noStarN 
+[10/23 09:35:16     37s] 
+[10/23 09:35:16     37s] SPEF files for RC Corner rc_corner:
+[10/23 09:35:16     37s] Top-level spef file 'mac_unit.spef'.
+[10/23 09:35:16     37s] Start spef parsing (MEM=1903.51).
+[10/23 09:35:16     37s] Number of corners: 1
+[10/23 09:35:16     37s] Number of parallel threads processing the nets is: 1
+[10/23 09:35:16     37s] Maximum backlog used in parser: 50.
+[10/23 09:35:16     37s] Reading multiple SPEF files in parallel.
+[10/23 09:35:16     37s] RCDB /tmp/ssv_tmpdir_7895_49JBHL/mac_unit_7895_IMYOdX.rcdb.d/mac_unit.rcdb.d Creation Started (CPU Time= 0:00:00.0  MEM= 1911.5M)
+[10/23 09:35:16     37s] Creating parasitic data file '/tmp/ssv_tmpdir_7895_49JBHL/mac_unit_7895_IMYOdX.rcdb.d/mac_unit.rcdb.d' for storing RC.
+[10/23 09:35:16     37s] SPEF file mac_unit.spef.
+[10/23 09:35:16     37s] Number of Resistors     : 12293
+[10/23 09:35:16     37s] Number of Ground Caps   : 9556
+[10/23 09:35:16     37s] Number of Coupling Caps : 0
+[10/23 09:35:16     37s] 
+[10/23 09:35:16     37s] RCDB /tmp/ssv_tmpdir_7895_49JBHL/mac_unit_7895_IMYOdX.rcdb.d/mac_unit.rcdb.d Creation Completed (CPU Time= 0:00:00.1  MEM= 1972.5M)
+[10/23 09:35:16     37s] End spef parsing (MEM=1940.51 CPU=0:00:00.1 REAL=0:00:00.0).
+[10/23 09:35:16     37s] Spef for RC Corner 'rc_corner' was previously specified. Dropping the previous specification.
+[10/23 09:35:16     37s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=1932.508M)
+[10/23 09:35:16     37s] Opening parasitic data file '/tmp/ssv_tmpdir_7895_49JBHL/mac_unit_7895_IMYOdX.rcdb.d/mac_unit.rcdb.d' for reading (mem: 1932.508M)
+[10/23 09:35:16     38s] Closing parasitic data file '/tmp/ssv_tmpdir_7895_49JBHL/mac_unit_7895_IMYOdX.rcdb.d/mac_unit.rcdb.d': 0 access done (mem: 1932.508M)
+[10/23 09:35:16     38s] Lumped Parasitic Loading Completed (total cpu=0:00:00.3, real=0:00:00.0, current mem=1932.508M)
+[10/23 09:35:16     38s] Has not load the powerDB, will keep enabled
+[10/23 09:35:16     38s] Has not load the powerDB, will keep enabled
+[10/23 09:35:23     39s] <CMD> read_sdf mac_unit.sdf
+[10/23 09:35:23     39s] **WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+[10/23 09:35:36     41s] <CMD> get_time_unit
+[10/23 09:35:36     41s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+[10/23 09:35:36     41s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[10/23 09:35:36     41s] #################################################################################
+[10/23 09:35:36     41s] # Design Name: mac_unit
+[10/23 09:35:36     41s] # Design Mode: 65nm
+[10/23 09:35:36     41s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:35:36     41s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:35:36     41s] # Signoff Settings: SI Off 
+[10/23 09:35:36     41s] #################################################################################
+[10/23 09:35:36     41s] Topological Sorting (REAL = 0:00:00.0, MEM = 2075.0M, InitMEM = 2075.0M)
+[10/23 09:35:36     41s] Start delay calculation (fullDC) (1 T). (MEM=2074.98)
+[10/23 09:35:36     41s] Start AAE Lib Loading. (MEM=2074.98)
+[10/23 09:35:36     41s] End AAE Lib Loading. (MEM=2094.05 CPU=0:00:00.0 Real=0:00:00.0)
+[10/23 09:35:36     41s] End AAE Lib Interpolated Model. (MEM=2094.05 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/23 09:35:36     41s] Opening parasitic data file '/tmp/ssv_tmpdir_7895_49JBHL/mac_unit_7895_IMYOdX.rcdb.d/mac_unit.rcdb.d' for reading (mem: 2132.211M)
+[10/23 09:35:36     41s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2134.2M)
+[10/23 09:35:37     41s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/23 09:35:37     41s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[10/23 09:35:37     41s] End delay calculation. (MEM=2197.57 CPU=0:00:00.3 REAL=0:00:01.0)
+[10/23 09:35:37     41s] End delay calculation (fullDC). (MEM=2197.57 CPU=0:00:00.3 REAL=0:00:01.0)
+[10/23 09:35:37     41s] *** CDM Built up (cpu=0:00:00.6  real=0:00:01.0  mem= 2197.6M) ***
+[10/23 09:35:37     41s] Has not load the powerDB, will keep enabled
+[10/23 09:35:37     41s] Has not load the powerDB, will keep enabled
+[10/23 09:35:37     41s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:35:37     41s] Parsing file top.mtarpt...
+[10/23 09:35:45     43s] <CMD> get_time_unit
+[10/23 09:35:45     43s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:35:45     43s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:35:45     43s] Parsing file top.mtarpt...
+[10/23 09:36:12     47s] <CMD_INTERNAL> zoomSelected
+[10/23 09:36:12     47s] <CMD_INTERNAL> zoomSelected
+[10/23 09:36:12     47s] <CMD_INTERNAL> zoomSelected
+[10/23 09:36:13     47s] <CMD> all_analysis_views
+[10/23 09:36:13     47s] <CMD> all_setup_analysis_views
+[10/23 09:36:13     47s] <CMD> all_hold_analysis_views
+[10/23 09:36:13     47s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:36:13     47s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:36:43     52s] <CMD_INTERNAL> zoomSelected
+[10/23 09:36:43     52s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:41     60s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:41     60s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:41     60s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:42     60s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:42     60s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:42     60s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:49     61s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:49     61s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:49     61s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:49     61s] <CMD> all_analysis_views
+[10/23 09:37:49     61s] <CMD> all_setup_analysis_views
+[10/23 09:37:49     61s] <CMD> all_hold_analysis_views
+[10/23 09:37:49     61s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:37:49     61s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:37:55     62s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:55     62s] <CMD_INTERNAL> zoomSelected
+[10/23 09:37:55     62s] <CMD_INTERNAL> zoomSelected
+[10/23 09:38:07     64s] <CMD_INTERNAL> fit
+[10/23 09:40:14     81s] <CMD> gui_select -next -point {30.159 117.4935}
+[10/23 09:40:14     81s] <CMD> gui_select -next -point {173.5865 123.6165}
+[10/23 09:40:51     87s] <CMD_INTERNAL> zoomSelected
+[10/23 09:40:51     87s] <CMD_INTERNAL> zoomSelected
+[10/23 09:40:51     87s] <CMD_INTERNAL> zoomSelected
+[10/23 09:40:52     87s] <CMD> all_analysis_views
+[10/23 09:40:52     87s] <CMD> all_setup_analysis_views
+[10/23 09:40:52     87s] <CMD> all_hold_analysis_views
+[10/23 09:40:52     87s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:40:52     87s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:41:00     88s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+[10/23 09:41:00     88s] #################################################################################
+[10/23 09:41:00     88s] # Design Name: mac_unit
+[10/23 09:41:00     88s] # Design Mode: 65nm
+[10/23 09:41:00     88s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:41:00     88s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:41:00     88s] # Signoff Settings: SI Off 
+[10/23 09:41:00     88s] #################################################################################
+[10/23 09:41:00     88s] #################################################################################
+[10/23 09:41:00     88s] # Design Name: mac_unit
+[10/23 09:41:00     88s] # Design Mode: 65nm
+[10/23 09:41:00     88s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:41:00     88s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:41:00     88s] # Signoff Settings: SI Off 
+[10/23 09:41:00     88s] #################################################################################
+[10/23 09:41:00     88s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2189.6M, EPOCH TIME: 1792728660.654234
+[10/23 09:41:00     88s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2189.6M, EPOCH TIME: 1792728660.654331
+[10/23 09:41:00     88s] # Init pin-track-align, new floorplan.
+[10/23 09:41:00     88s] Processing tracks to init pin-track alignment.
+[10/23 09:41:00     88s] z: 2, totalTracks: 1
+[10/23 09:41:00     88s] z: 4, totalTracks: 1
+[10/23 09:41:00     88s] z: 6, totalTracks: 1
+[10/23 09:41:00     88s] z: 8, totalTracks: 1
+[10/23 09:41:00     88s] #spOpts: hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:41:00     88s] All LLGs are deleted
+[10/23 09:41:00     88s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     88s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     88s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2189.6M, EPOCH TIME: 1792728660.712574
+[10/23 09:41:00     88s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2189.6M, EPOCH TIME: 1792728660.712795
+[10/23 09:41:00     88s] # Building mac_unit llgBox search-tree.
+[10/23 09:41:00     88s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2189.6M, EPOCH TIME: 1792728660.713050
+[10/23 09:41:00     88s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     88s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     88s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2189.6M, EPOCH TIME: 1792728660.713266
+[10/23 09:41:00     88s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:41:00     88s] Core basic site is gsclib090site
+[10/23 09:41:00     88s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2189.6M, EPOCH TIME: 1792728660.722374
+[10/23 09:41:00     88s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x3c94f9c0): Create thread pool 0x7fee7fb4fd20.
+[10/23 09:41:00     88s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x3c94f9c0): 0 out of 1 thread pools are available.
+[10/23 09:41:00     88s] After signature check, allow fast init is false, keep pre-filter is false.
+[10/23 09:41:00     88s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[10/23 09:41:00     88s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.004, REAL:0.003, MEM:2317.6M, EPOCH TIME: 1792728660.725409
+[10/23 09:41:00     88s] Use non-trimmed site array because memory saving is not enough.
+[10/23 09:41:00     88s] SiteArray: non-trimmed site array dimensions = 29 x 271
+[10/23 09:41:00     88s] SiteArray: use 77,824 bytes
+[10/23 09:41:00     88s] SiteArray: current memory after site array memory allocation 2317.6M
+[10/23 09:41:00     88s] SiteArray: FP blocked sites are writable
+[10/23 09:41:00     88s] Estimated cell power/ground rail width = 0.408 um
+[10/23 09:41:00     88s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:41:00     88s] OPERPROF:         Starting RoutingBlockageFromWireViaStBox at level 5, MEM:2317.6M, EPOCH TIME: 1792728660.726228
+[10/23 09:41:00     88s] OPERPROF:         Finished RoutingBlockageFromWireViaStBox at level 5, CPU:0.000, REAL:0.000, MEM:2317.6M, EPOCH TIME: 1792728660.726365
+[10/23 09:41:00     88s] SiteArray: number of non floorplan blocked sites for llg default is 7859
+[10/23 09:41:00     88s] Atter site array init, number of instance map data is 0.
+[10/23 09:41:00     88s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.014, REAL:0.013, MEM:2317.6M, EPOCH TIME: 1792728660.726706
+[10/23 09:41:00     88s] 
+[10/23 09:41:00     88s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:41:00     88s] 
+[10/23 09:41:00     88s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:41:00     88s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.015, REAL:0.015, MEM:2317.6M, EPOCH TIME: 1792728660.727585
+[10/23 09:41:00     88s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2317.6M, EPOCH TIME: 1792728660.727636
+[10/23 09:41:00     88s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2333.6M, EPOCH TIME: 1792728660.728110
+[10/23 09:41:00     88s] [CPU] DPlace-Init (cpu=0:00:00.1, real=0:00:00.0, mem=2333.6MB).
+[10/23 09:41:00     88s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.074, REAL:0.074, MEM:2333.6M, EPOCH TIME: 1792728660.728338
+[10/23 09:41:00     88s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.074, REAL:0.074, MEM:2333.6M, EPOCH TIME: 1792728660.728384
+[10/23 09:41:00     89s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X2) to NAND2X1.
+[10/23 09:41:00     89s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2396.4M, EPOCH TIME: 1792728660.764791
+[10/23 09:41:00     89s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:41:00     89s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     89s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     89s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:00     89s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2396.4M, EPOCH TIME: 1792728660.766570
+[10/23 09:41:00     89s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2396.4M, EPOCH TIME: 1792728660.766690
+[10/23 09:41:00     89s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2335.4M, EPOCH TIME: 1792728660.767626
+[10/23 09:41:00     89s] <CMD_INTERNAL> redraw
+[10/23 09:41:12     90s] <CMD> get_time_unit
+[10/23 09:41:12     90s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:41:12     90s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:41:12     90s] Parsing file top.mtarpt...
+[10/23 09:41:21     92s] <CMD_INTERNAL> zoomSelected
+[10/23 09:41:21     92s] <CMD_INTERNAL> zoomSelected
+[10/23 09:41:21     92s] <CMD_INTERNAL> zoomSelected
+[10/23 09:41:21     92s] <CMD> all_analysis_views
+[10/23 09:41:21     92s] <CMD> all_setup_analysis_views
+[10/23 09:41:21     92s] <CMD> all_hold_analysis_views
+[10/23 09:41:21     92s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:41:21     92s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:41:30     93s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2XL
+[10/23 09:41:30     93s] #################################################################################
+[10/23 09:41:30     93s] # Design Name: mac_unit
+[10/23 09:41:30     93s] # Design Mode: 65nm
+[10/23 09:41:30     93s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:41:30     93s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:41:30     93s] # Signoff Settings: SI Off 
+[10/23 09:41:30     93s] #################################################################################
+[10/23 09:41:30     93s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2348.2M, EPOCH TIME: 1792728690.427045
+[10/23 09:41:30     93s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2348.2M, EPOCH TIME: 1792728690.427148
+[10/23 09:41:30     93s] Processing tracks to init pin-track alignment.
+[10/23 09:41:30     93s] z: 2, totalTracks: 1
+[10/23 09:41:30     93s] z: 4, totalTracks: 1
+[10/23 09:41:30     93s] z: 6, totalTracks: 1
+[10/23 09:41:30     93s] z: 8, totalTracks: 1
+[10/23 09:41:30     93s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:41:30     93s] All LLGs are deleted
+[10/23 09:41:30     93s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     93s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     93s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2348.2M, EPOCH TIME: 1792728690.430014
+[10/23 09:41:30     93s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2348.2M, EPOCH TIME: 1792728690.430171
+[10/23 09:41:30     93s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2348.2M, EPOCH TIME: 1792728690.430411
+[10/23 09:41:30     93s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     93s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     93s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2348.2M, EPOCH TIME: 1792728690.430614
+[10/23 09:41:30     93s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:41:30     93s] Core basic site is gsclib090site
+[10/23 09:41:30     93s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2348.2M, EPOCH TIME: 1792728690.440294
+[10/23 09:41:30     93s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:41:30     93s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:41:30     93s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2348.2M, EPOCH TIME: 1792728690.440638
+[10/23 09:41:30     93s] Fast DP-INIT is on for default
+[10/23 09:41:30     93s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:41:30     93s] Atter site array init, number of instance map data is 0.
+[10/23 09:41:30     93s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2348.2M, EPOCH TIME: 1792728690.441287
+[10/23 09:41:30     93s] 
+[10/23 09:41:30     93s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:41:30     93s] 
+[10/23 09:41:30     93s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:41:30     93s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2348.2M, EPOCH TIME: 1792728690.442050
+[10/23 09:41:30     93s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2348.2M, EPOCH TIME: 1792728690.442096
+[10/23 09:41:30     93s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2348.2M, EPOCH TIME: 1792728690.442335
+[10/23 09:41:30     93s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2348.2MB).
+[10/23 09:41:30     93s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2348.2M, EPOCH TIME: 1792728690.442537
+[10/23 09:41:30     93s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.016, MEM:2348.2M, EPOCH TIME: 1792728690.442572
+[10/23 09:41:30     94s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2XL.
+[10/23 09:41:30     94s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2405.4M, EPOCH TIME: 1792728690.474357
+[10/23 09:41:30     94s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:41:30     94s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     94s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     94s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:30     94s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2405.4M, EPOCH TIME: 1792728690.476228
+[10/23 09:41:30     94s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2405.4M, EPOCH TIME: 1792728690.476339
+[10/23 09:41:30     94s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2338.4M, EPOCH TIME: 1792728690.477284
+[10/23 09:41:30     94s] <CMD_INTERNAL> redraw
+[10/23 09:41:39     95s] <CMD> get_time_unit
+[10/23 09:41:39     95s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:41:39     95s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:41:39     95s] Parsing file top.mtarpt...
+[10/23 09:41:46     96s] <CMD_INTERNAL> zoomSelected
+[10/23 09:41:46     96s] <CMD_INTERNAL> zoomSelected
+[10/23 09:41:46     96s] <CMD_INTERNAL> zoomSelected
+[10/23 09:41:46     96s] <CMD> all_analysis_views
+[10/23 09:41:46     96s] <CMD> all_setup_analysis_views
+[10/23 09:41:46     96s] <CMD> all_hold_analysis_views
+[10/23 09:41:46     96s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:41:46     96s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:41:54     98s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+[10/23 09:41:54     98s] #################################################################################
+[10/23 09:41:54     98s] # Design Name: mac_unit
+[10/23 09:41:54     98s] # Design Mode: 65nm
+[10/23 09:41:54     98s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:41:54     98s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:41:54     98s] # Signoff Settings: SI Off 
+[10/23 09:41:54     98s] #################################################################################
+[10/23 09:41:54     98s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2351.2M, EPOCH TIME: 1792728714.123484
+[10/23 09:41:54     98s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2351.2M, EPOCH TIME: 1792728714.123576
+[10/23 09:41:54     98s] Processing tracks to init pin-track alignment.
+[10/23 09:41:54     98s] z: 2, totalTracks: 1
+[10/23 09:41:54     98s] z: 4, totalTracks: 1
+[10/23 09:41:54     98s] z: 6, totalTracks: 1
+[10/23 09:41:54     98s] z: 8, totalTracks: 1
+[10/23 09:41:54     98s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:41:54     98s] All LLGs are deleted
+[10/23 09:41:54     98s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2351.2M, EPOCH TIME: 1792728714.126071
+[10/23 09:41:54     98s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2351.2M, EPOCH TIME: 1792728714.126212
+[10/23 09:41:54     98s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2351.2M, EPOCH TIME: 1792728714.126447
+[10/23 09:41:54     98s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2351.2M, EPOCH TIME: 1792728714.126654
+[10/23 09:41:54     98s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:41:54     98s] Core basic site is gsclib090site
+[10/23 09:41:54     98s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2351.2M, EPOCH TIME: 1792728714.136480
+[10/23 09:41:54     98s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:41:54     98s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:41:54     98s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2351.2M, EPOCH TIME: 1792728714.136793
+[10/23 09:41:54     98s] Fast DP-INIT is on for default
+[10/23 09:41:54     98s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:41:54     98s] Atter site array init, number of instance map data is 0.
+[10/23 09:41:54     98s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2351.2M, EPOCH TIME: 1792728714.137367
+[10/23 09:41:54     98s] 
+[10/23 09:41:54     98s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:41:54     98s] 
+[10/23 09:41:54     98s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:41:54     98s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2351.2M, EPOCH TIME: 1792728714.138075
+[10/23 09:41:54     98s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2351.2M, EPOCH TIME: 1792728714.138121
+[10/23 09:41:54     98s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2351.2M, EPOCH TIME: 1792728714.138336
+[10/23 09:41:54     98s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2351.2MB).
+[10/23 09:41:54     98s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2351.2M, EPOCH TIME: 1792728714.138543
+[10/23 09:41:54     98s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2351.2M, EPOCH TIME: 1792728714.138576
+[10/23 09:41:54     98s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2XL) to NAND2X1.
+[10/23 09:41:54     98s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2408.5M, EPOCH TIME: 1792728714.170086
+[10/23 09:41:54     98s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:41:54     98s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:41:54     98s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2408.5M, EPOCH TIME: 1792728714.171891
+[10/23 09:41:54     98s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2408.5M, EPOCH TIME: 1792728714.171994
+[10/23 09:41:54     98s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2341.5M, EPOCH TIME: 1792728714.172919
+[10/23 09:41:54     98s] <CMD_INTERNAL> redraw
+[10/23 09:42:00     99s] <CMD> get_time_unit
+[10/23 09:42:00     99s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:42:00     99s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:42:00     99s] Parsing file top.mtarpt...
+[10/23 09:42:54    106s] <CMD_INTERNAL> zoomSelected
+[10/23 09:42:54    106s] <CMD_INTERNAL> zoomSelected
+[10/23 09:42:54    106s] <CMD_INTERNAL> zoomSelected
+[10/23 09:42:55    107s] <CMD> all_analysis_views
+[10/23 09:42:55    107s] <CMD> all_setup_analysis_views
+[10/23 09:42:55    107s] <CMD> all_hold_analysis_views
+[10/23 09:42:55    107s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:42:55    107s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:43:02    108s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+[10/23 09:43:02    108s] #################################################################################
+[10/23 09:43:02    108s] # Design Name: mac_unit
+[10/23 09:43:02    108s] # Design Mode: 65nm
+[10/23 09:43:02    108s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:43:02    108s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:43:02    108s] # Signoff Settings: SI Off 
+[10/23 09:43:02    108s] #################################################################################
+[10/23 09:43:02    108s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2354.3M, EPOCH TIME: 1792728782.203521
+[10/23 09:43:02    108s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2354.3M, EPOCH TIME: 1792728782.203612
+[10/23 09:43:02    108s] Processing tracks to init pin-track alignment.
+[10/23 09:43:02    108s] z: 2, totalTracks: 1
+[10/23 09:43:02    108s] z: 4, totalTracks: 1
+[10/23 09:43:02    108s] z: 6, totalTracks: 1
+[10/23 09:43:02    108s] z: 8, totalTracks: 1
+[10/23 09:43:02    108s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:43:02    108s] All LLGs are deleted
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2354.3M, EPOCH TIME: 1792728782.205742
+[10/23 09:43:02    108s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2354.3M, EPOCH TIME: 1792728782.205879
+[10/23 09:43:02    108s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2354.3M, EPOCH TIME: 1792728782.206107
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2354.3M, EPOCH TIME: 1792728782.206309
+[10/23 09:43:02    108s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:43:02    108s] Core basic site is gsclib090site
+[10/23 09:43:02    108s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2354.3M, EPOCH TIME: 1792728782.215647
+[10/23 09:43:02    108s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:02    108s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:02    108s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.001, REAL:0.000, MEM:2354.3M, EPOCH TIME: 1792728782.216147
+[10/23 09:43:02    108s] Fast DP-INIT is on for default
+[10/23 09:43:02    108s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:43:02    108s] Atter site array init, number of instance map data is 0.
+[10/23 09:43:02    108s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.010, REAL:0.010, MEM:2354.3M, EPOCH TIME: 1792728782.216759
+[10/23 09:43:02    108s] 
+[10/23 09:43:02    108s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:43:02    108s] 
+[10/23 09:43:02    108s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:43:02    108s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2354.3M, EPOCH TIME: 1792728782.217742
+[10/23 09:43:02    108s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2354.3M, EPOCH TIME: 1792728782.217821
+[10/23 09:43:02    108s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2354.3M, EPOCH TIME: 1792728782.218134
+[10/23 09:43:02    108s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2354.3MB).
+[10/23 09:43:02    108s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2354.3M, EPOCH TIME: 1792728782.218376
+[10/23 09:43:02    108s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2354.3M, EPOCH TIME: 1792728782.218412
+[10/23 09:43:02    108s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2X1.
+[10/23 09:43:02    108s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2354.3M, EPOCH TIME: 1792728782.218530
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2354.3M, EPOCH TIME: 1792728782.220352
+[10/23 09:43:02    108s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2354.3M, EPOCH TIME: 1792728782.220452
+[10/23 09:43:02    108s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2342.3M, EPOCH TIME: 1792728782.221425
+[10/23 09:43:02    108s] <CMD_INTERNAL> redraw
+[10/23 09:43:02    108s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+[10/23 09:43:02    108s] #################################################################################
+[10/23 09:43:02    108s] # Design Name: mac_unit
+[10/23 09:43:02    108s] # Design Mode: 65nm
+[10/23 09:43:02    108s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:43:02    108s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:43:02    108s] # Signoff Settings: SI Off 
+[10/23 09:43:02    108s] #################################################################################
+[10/23 09:43:02    108s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2347.1M, EPOCH TIME: 1792728782.868092
+[10/23 09:43:02    108s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2347.1M, EPOCH TIME: 1792728782.868186
+[10/23 09:43:02    108s] Processing tracks to init pin-track alignment.
+[10/23 09:43:02    108s] z: 2, totalTracks: 1
+[10/23 09:43:02    108s] z: 4, totalTracks: 1
+[10/23 09:43:02    108s] z: 6, totalTracks: 1
+[10/23 09:43:02    108s] z: 8, totalTracks: 1
+[10/23 09:43:02    108s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:43:02    108s] All LLGs are deleted
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2347.1M, EPOCH TIME: 1792728782.870445
+[10/23 09:43:02    108s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2347.1M, EPOCH TIME: 1792728782.870586
+[10/23 09:43:02    108s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2347.1M, EPOCH TIME: 1792728782.870855
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2347.1M, EPOCH TIME: 1792728782.871044
+[10/23 09:43:02    108s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:43:02    108s] Core basic site is gsclib090site
+[10/23 09:43:02    108s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2347.1M, EPOCH TIME: 1792728782.880419
+[10/23 09:43:02    108s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:02    108s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:02    108s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2347.1M, EPOCH TIME: 1792728782.880830
+[10/23 09:43:02    108s] Fast DP-INIT is on for default
+[10/23 09:43:02    108s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:43:02    108s] Atter site array init, number of instance map data is 0.
+[10/23 09:43:02    108s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.010, REAL:0.010, MEM:2347.1M, EPOCH TIME: 1792728782.881419
+[10/23 09:43:02    108s] 
+[10/23 09:43:02    108s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:43:02    108s] 
+[10/23 09:43:02    108s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:43:02    108s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.011, REAL:0.011, MEM:2347.1M, EPOCH TIME: 1792728782.882166
+[10/23 09:43:02    108s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2347.1M, EPOCH TIME: 1792728782.882210
+[10/23 09:43:02    108s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2347.1M, EPOCH TIME: 1792728782.882500
+[10/23 09:43:02    108s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2347.1MB).
+[10/23 09:43:02    108s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2347.1M, EPOCH TIME: 1792728782.882746
+[10/23 09:43:02    108s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2347.1M, EPOCH TIME: 1792728782.882780
+[10/23 09:43:02    108s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2X1.
+[10/23 09:43:02    108s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2347.1M, EPOCH TIME: 1792728782.882891
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:02    108s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2347.1M, EPOCH TIME: 1792728782.884548
+[10/23 09:43:02    108s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2347.1M, EPOCH TIME: 1792728782.884677
+[10/23 09:43:02    108s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2343.1M, EPOCH TIME: 1792728782.885474
+[10/23 09:43:02    108s] <CMD_INTERNAL> redraw
+[10/23 09:43:09    109s] <CMD> get_time_unit
+[10/23 09:43:09    109s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:43:09    109s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:43:09    109s] Parsing file top.mtarpt...
+[10/23 09:43:14    110s] <CMD_INTERNAL> zoomSelected
+[10/23 09:43:14    110s] <CMD_INTERNAL> zoomSelected
+[10/23 09:43:14    110s] <CMD_INTERNAL> zoomSelected
+[10/23 09:43:15    110s] <CMD> all_analysis_views
+[10/23 09:43:15    110s] <CMD> all_setup_analysis_views
+[10/23 09:43:15    110s] <CMD> all_hold_analysis_views
+[10/23 09:43:15    110s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:43:15    110s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:43:23    111s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2XL
+[10/23 09:43:23    111s] #################################################################################
+[10/23 09:43:23    111s] # Design Name: mac_unit
+[10/23 09:43:23    111s] # Design Mode: 65nm
+[10/23 09:43:23    111s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:43:23    111s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:43:23    111s] # Signoff Settings: SI Off 
+[10/23 09:43:23    111s] #################################################################################
+[10/23 09:43:23    111s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2355.9M, EPOCH TIME: 1792728803.739554
+[10/23 09:43:23    111s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2355.9M, EPOCH TIME: 1792728803.739669
+[10/23 09:43:23    111s] Processing tracks to init pin-track alignment.
+[10/23 09:43:23    111s] z: 2, totalTracks: 1
+[10/23 09:43:23    111s] z: 4, totalTracks: 1
+[10/23 09:43:23    111s] z: 6, totalTracks: 1
+[10/23 09:43:23    111s] z: 8, totalTracks: 1
+[10/23 09:43:23    111s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:43:23    111s] All LLGs are deleted
+[10/23 09:43:23    111s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2355.9M, EPOCH TIME: 1792728803.742109
+[10/23 09:43:23    111s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2355.9M, EPOCH TIME: 1792728803.742260
+[10/23 09:43:23    111s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2355.9M, EPOCH TIME: 1792728803.742500
+[10/23 09:43:23    111s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2355.9M, EPOCH TIME: 1792728803.742718
+[10/23 09:43:23    111s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:43:23    111s] Core basic site is gsclib090site
+[10/23 09:43:23    111s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2355.9M, EPOCH TIME: 1792728803.752494
+[10/23 09:43:23    111s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:23    111s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:23    111s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2355.9M, EPOCH TIME: 1792728803.752903
+[10/23 09:43:23    111s] Fast DP-INIT is on for default
+[10/23 09:43:23    111s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:43:23    111s] Atter site array init, number of instance map data is 0.
+[10/23 09:43:23    111s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2355.9M, EPOCH TIME: 1792728803.753413
+[10/23 09:43:23    111s] 
+[10/23 09:43:23    111s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:43:23    111s] 
+[10/23 09:43:23    111s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:43:23    111s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2355.9M, EPOCH TIME: 1792728803.754144
+[10/23 09:43:23    111s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2355.9M, EPOCH TIME: 1792728803.754189
+[10/23 09:43:23    111s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2355.9M, EPOCH TIME: 1792728803.754435
+[10/23 09:43:23    111s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2355.9MB).
+[10/23 09:43:23    111s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2355.9M, EPOCH TIME: 1792728803.754636
+[10/23 09:43:23    111s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2355.9M, EPOCH TIME: 1792728803.754678
+[10/23 09:43:23    111s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2X1) to NAND2XL.
+[10/23 09:43:23    111s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2413.1M, EPOCH TIME: 1792728803.786269
+[10/23 09:43:23    111s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:43:23    111s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:23    111s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2413.1M, EPOCH TIME: 1792728803.788054
+[10/23 09:43:23    111s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2413.1M, EPOCH TIME: 1792728803.788161
+[10/23 09:43:23    111s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2346.1M, EPOCH TIME: 1792728803.789005
+[10/23 09:43:23    111s] <CMD_INTERNAL> redraw
+[10/23 09:43:31    113s] <CMD> get_time_unit
+[10/23 09:43:31    113s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:43:32    113s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:43:32    113s] Parsing file top.mtarpt...
+[10/23 09:43:45    115s] <CMD_INTERNAL> zoomSelected
+[10/23 09:43:45    115s] <CMD_INTERNAL> zoomSelected
+[10/23 09:43:45    115s] <CMD_INTERNAL> zoomSelected
+[10/23 09:43:45    115s] <CMD> all_analysis_views
+[10/23 09:43:45    115s] <CMD> all_setup_analysis_views
+[10/23 09:43:45    115s] <CMD> all_hold_analysis_views
+[10/23 09:43:45    115s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:43:45    115s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:43:52    116s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g8011__9315 -cell NAND2X1
+[10/23 09:43:52    116s] #################################################################################
+[10/23 09:43:52    116s] # Design Name: mac_unit
+[10/23 09:43:52    116s] # Design Mode: 65nm
+[10/23 09:43:52    116s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:43:52    116s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:43:52    116s] # Signoff Settings: SI Off 
+[10/23 09:43:52    116s] #################################################################################
+[10/23 09:43:52    116s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2358.9M, EPOCH TIME: 1792728832.539469
+[10/23 09:43:52    116s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2358.9M, EPOCH TIME: 1792728832.539560
+[10/23 09:43:52    116s] Processing tracks to init pin-track alignment.
+[10/23 09:43:52    116s] z: 2, totalTracks: 1
+[10/23 09:43:52    116s] z: 4, totalTracks: 1
+[10/23 09:43:52    116s] z: 6, totalTracks: 1
+[10/23 09:43:52    116s] z: 8, totalTracks: 1
+[10/23 09:43:52    116s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:43:52    116s] All LLGs are deleted
+[10/23 09:43:52    116s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2358.9M, EPOCH TIME: 1792728832.541831
+[10/23 09:43:52    116s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2358.9M, EPOCH TIME: 1792728832.541969
+[10/23 09:43:52    116s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2358.9M, EPOCH TIME: 1792728832.542202
+[10/23 09:43:52    116s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2358.9M, EPOCH TIME: 1792728832.542401
+[10/23 09:43:52    116s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:43:52    116s] Core basic site is gsclib090site
+[10/23 09:43:52    116s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2358.9M, EPOCH TIME: 1792728832.552317
+[10/23 09:43:52    116s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:52    116s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:43:52    116s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2358.9M, EPOCH TIME: 1792728832.552606
+[10/23 09:43:52    116s] Fast DP-INIT is on for default
+[10/23 09:43:52    116s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:43:52    116s] Atter site array init, number of instance map data is 0.
+[10/23 09:43:52    116s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2358.9M, EPOCH TIME: 1792728832.553214
+[10/23 09:43:52    116s] 
+[10/23 09:43:52    116s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:43:52    116s] 
+[10/23 09:43:52    116s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:43:52    116s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2358.9M, EPOCH TIME: 1792728832.553979
+[10/23 09:43:52    116s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2358.9M, EPOCH TIME: 1792728832.554026
+[10/23 09:43:52    116s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2358.9M, EPOCH TIME: 1792728832.554483
+[10/23 09:43:52    116s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2358.9MB).
+[10/23 09:43:52    116s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2358.9M, EPOCH TIME: 1792728832.554721
+[10/23 09:43:52    116s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2358.9M, EPOCH TIME: 1792728832.554756
+[10/23 09:43:52    116s] Resize csa_tree_ADD_TC_OP_groupi_g8011__9315 (NAND2XL) to NAND2X1.
+[10/23 09:43:52    116s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2416.2M, EPOCH TIME: 1792728832.586310
+[10/23 09:43:52    116s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:43:52    116s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:43:52    116s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2416.2M, EPOCH TIME: 1792728832.588122
+[10/23 09:43:52    116s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2416.2M, EPOCH TIME: 1792728832.588225
+[10/23 09:43:52    116s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2349.2M, EPOCH TIME: 1792728832.589163
+[10/23 09:43:52    116s] <CMD_INTERNAL> redraw
+[10/23 09:43:57    117s] <CMD> get_time_unit
+[10/23 09:43:57    117s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:43:58    117s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:43:58    117s] Parsing file top.mtarpt...
+[10/23 09:44:28    122s] <CMD_INTERNAL> zoomSelected
+[10/23 09:44:28    122s] <CMD_INTERNAL> zoomSelected
+[10/23 09:44:28    122s] <CMD_INTERNAL> zoomSelected
+[10/23 09:44:29    122s] <CMD> all_analysis_views
+[10/23 09:44:29    122s] <CMD> all_setup_analysis_views
+[10/23 09:44:29    122s] <CMD> all_hold_analysis_views
+[10/23 09:44:29    122s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:44:29    122s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:44:39    123s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7879__7098 -cell OAI21X1
+[10/23 09:44:39    123s] #################################################################################
+[10/23 09:44:39    123s] # Design Name: mac_unit
+[10/23 09:44:39    123s] # Design Mode: 65nm
+[10/23 09:44:39    123s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:44:39    123s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:44:39    123s] # Signoff Settings: SI Off 
+[10/23 09:44:39    123s] #################################################################################
+[10/23 09:44:39    123s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2362.0M, EPOCH TIME: 1792728879.404094
+[10/23 09:44:39    123s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2362.0M, EPOCH TIME: 1792728879.404201
+[10/23 09:44:39    123s] Processing tracks to init pin-track alignment.
+[10/23 09:44:39    123s] z: 2, totalTracks: 1
+[10/23 09:44:39    123s] z: 4, totalTracks: 1
+[10/23 09:44:39    123s] z: 6, totalTracks: 1
+[10/23 09:44:39    123s] z: 8, totalTracks: 1
+[10/23 09:44:39    123s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:44:39    123s] All LLGs are deleted
+[10/23 09:44:39    123s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2362.0M, EPOCH TIME: 1792728879.406457
+[10/23 09:44:39    123s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2362.0M, EPOCH TIME: 1792728879.406595
+[10/23 09:44:39    123s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2362.0M, EPOCH TIME: 1792728879.406856
+[10/23 09:44:39    123s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2362.0M, EPOCH TIME: 1792728879.407102
+[10/23 09:44:39    123s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:44:39    123s] Core basic site is gsclib090site
+[10/23 09:44:39    123s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2362.0M, EPOCH TIME: 1792728879.417074
+[10/23 09:44:39    123s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:44:39    123s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:44:39    123s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2362.0M, EPOCH TIME: 1792728879.417511
+[10/23 09:44:39    123s] Fast DP-INIT is on for default
+[10/23 09:44:39    123s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:44:39    123s] Atter site array init, number of instance map data is 0.
+[10/23 09:44:39    123s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2362.0M, EPOCH TIME: 1792728879.418271
+[10/23 09:44:39    123s] 
+[10/23 09:44:39    123s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:44:39    123s] 
+[10/23 09:44:39    123s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:44:39    123s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2362.0M, EPOCH TIME: 1792728879.419066
+[10/23 09:44:39    123s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2362.0M, EPOCH TIME: 1792728879.419112
+[10/23 09:44:39    123s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2362.0M, EPOCH TIME: 1792728879.419444
+[10/23 09:44:39    123s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2362.0MB).
+[10/23 09:44:39    123s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2362.0M, EPOCH TIME: 1792728879.419657
+[10/23 09:44:39    123s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.016, REAL:0.016, MEM:2362.0M, EPOCH TIME: 1792728879.419733
+[10/23 09:44:39    123s] Resize csa_tree_ADD_TC_OP_groupi_g7879__7098 (OAI21X2) to OAI21X1.
+[10/23 09:44:39    123s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2419.2M, EPOCH TIME: 1792728879.439725
+[10/23 09:44:39    123s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:44:39    123s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:44:39    123s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2419.2M, EPOCH TIME: 1792728879.441499
+[10/23 09:44:39    123s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2419.2M, EPOCH TIME: 1792728879.441602
+[10/23 09:44:39    123s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2351.2M, EPOCH TIME: 1792728879.442536
+[10/23 09:44:39    123s] <CMD_INTERNAL> redraw
+[10/23 09:44:49    125s] <CMD> get_time_unit
+[10/23 09:44:49    125s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:44:49    125s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:44:49    125s] Parsing file top.mtarpt...
+[10/23 09:45:00    127s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:00    127s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:00    127s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:01    127s] <CMD> all_analysis_views
+[10/23 09:45:01    127s] <CMD> all_setup_analysis_views
+[10/23 09:45:01    127s] <CMD> all_hold_analysis_views
+[10/23 09:45:01    127s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:45:01    127s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:45:09    128s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7879__7098 -cell OAI21XL
+[10/23 09:45:09    128s] #################################################################################
+[10/23 09:45:09    128s] # Design Name: mac_unit
+[10/23 09:45:09    128s] # Design Mode: 65nm
+[10/23 09:45:09    128s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:45:09    128s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:45:09    128s] # Signoff Settings: SI Off 
+[10/23 09:45:09    128s] #################################################################################
+[10/23 09:45:09    128s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2364.0M, EPOCH TIME: 1792728909.788028
+[10/23 09:45:09    128s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2364.0M, EPOCH TIME: 1792728909.788120
+[10/23 09:45:09    128s] Processing tracks to init pin-track alignment.
+[10/23 09:45:09    128s] z: 2, totalTracks: 1
+[10/23 09:45:09    128s] z: 4, totalTracks: 1
+[10/23 09:45:09    128s] z: 6, totalTracks: 1
+[10/23 09:45:09    128s] z: 8, totalTracks: 1
+[10/23 09:45:09    128s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:45:09    128s] All LLGs are deleted
+[10/23 09:45:09    128s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2364.0M, EPOCH TIME: 1792728909.790420
+[10/23 09:45:09    128s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2364.0M, EPOCH TIME: 1792728909.790558
+[10/23 09:45:09    128s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2364.0M, EPOCH TIME: 1792728909.790848
+[10/23 09:45:09    128s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2364.0M, EPOCH TIME: 1792728909.791054
+[10/23 09:45:09    128s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:45:09    128s] Core basic site is gsclib090site
+[10/23 09:45:09    128s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2364.0M, EPOCH TIME: 1792728909.800948
+[10/23 09:45:09    128s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:45:09    128s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:45:09    128s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.001, REAL:0.000, MEM:2364.0M, EPOCH TIME: 1792728909.801421
+[10/23 09:45:09    128s] Fast DP-INIT is on for default
+[10/23 09:45:09    128s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:45:09    128s] Atter site array init, number of instance map data is 0.
+[10/23 09:45:09    128s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2364.0M, EPOCH TIME: 1792728909.802133
+[10/23 09:45:09    128s] 
+[10/23 09:45:09    128s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:45:09    128s] 
+[10/23 09:45:09    128s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:45:09    128s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2364.0M, EPOCH TIME: 1792728909.802892
+[10/23 09:45:09    128s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2364.0M, EPOCH TIME: 1792728909.802938
+[10/23 09:45:09    128s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2364.0M, EPOCH TIME: 1792728909.803293
+[10/23 09:45:09    128s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2364.0MB).
+[10/23 09:45:09    128s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2364.0M, EPOCH TIME: 1792728909.803503
+[10/23 09:45:09    128s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.016, REAL:0.016, MEM:2364.0M, EPOCH TIME: 1792728909.803537
+[10/23 09:45:09    128s] Resize csa_tree_ADD_TC_OP_groupi_g7879__7098 (OAI21X1) to OAI21XL.
+[10/23 09:45:09    128s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2421.2M, EPOCH TIME: 1792728909.821899
+[10/23 09:45:09    128s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:45:09    128s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:09    128s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2421.2M, EPOCH TIME: 1792728909.823736
+[10/23 09:45:09    128s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2421.2M, EPOCH TIME: 1792728909.823839
+[10/23 09:45:09    128s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2354.2M, EPOCH TIME: 1792728909.824731
+[10/23 09:45:09    128s] <CMD_INTERNAL> redraw
+[10/23 09:45:17    130s] <CMD> get_time_unit
+[10/23 09:45:17    130s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:45:17    130s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:45:17    130s] Parsing file top.mtarpt...
+[10/23 09:45:27    132s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:27    132s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:27    132s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:27    132s] <CMD> all_analysis_views
+[10/23 09:45:27    132s] <CMD> all_setup_analysis_views
+[10/23 09:45:27    132s] <CMD> all_hold_analysis_views
+[10/23 09:45:27    132s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:45:27    132s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:45:35    133s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7879__7098 -cell OAI21X1
+[10/23 09:45:35    133s] #################################################################################
+[10/23 09:45:35    133s] # Design Name: mac_unit
+[10/23 09:45:35    133s] # Design Mode: 65nm
+[10/23 09:45:35    133s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:45:35    133s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:45:35    133s] # Signoff Settings: SI Off 
+[10/23 09:45:35    133s] #################################################################################
+[10/23 09:45:35    133s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2367.0M, EPOCH TIME: 1792728935.059913
+[10/23 09:45:35    133s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2367.0M, EPOCH TIME: 1792728935.060019
+[10/23 09:45:35    133s] Processing tracks to init pin-track alignment.
+[10/23 09:45:35    133s] z: 2, totalTracks: 1
+[10/23 09:45:35    133s] z: 4, totalTracks: 1
+[10/23 09:45:35    133s] z: 6, totalTracks: 1
+[10/23 09:45:35    133s] z: 8, totalTracks: 1
+[10/23 09:45:35    133s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:45:35    133s] All LLGs are deleted
+[10/23 09:45:35    133s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2367.0M, EPOCH TIME: 1792728935.062320
+[10/23 09:45:35    133s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2367.0M, EPOCH TIME: 1792728935.062455
+[10/23 09:45:35    133s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2367.0M, EPOCH TIME: 1792728935.062729
+[10/23 09:45:35    133s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2367.0M, EPOCH TIME: 1792728935.062990
+[10/23 09:45:35    133s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:45:35    133s] Core basic site is gsclib090site
+[10/23 09:45:35    133s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2367.0M, EPOCH TIME: 1792728935.072657
+[10/23 09:45:35    133s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:45:35    133s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:45:35    133s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.001, REAL:0.001, MEM:2367.0M, EPOCH TIME: 1792728935.073214
+[10/23 09:45:35    133s] Fast DP-INIT is on for default
+[10/23 09:45:35    133s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:45:35    133s] Atter site array init, number of instance map data is 0.
+[10/23 09:45:35    133s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2367.0M, EPOCH TIME: 1792728935.073813
+[10/23 09:45:35    133s] 
+[10/23 09:45:35    133s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:45:35    133s] 
+[10/23 09:45:35    133s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:45:35    133s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2367.0M, EPOCH TIME: 1792728935.074736
+[10/23 09:45:35    133s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2367.0M, EPOCH TIME: 1792728935.074788
+[10/23 09:45:35    133s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.001, REAL:0.001, MEM:2367.0M, EPOCH TIME: 1792728935.075338
+[10/23 09:45:35    133s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2367.0MB).
+[10/23 09:45:35    133s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.016, REAL:0.016, MEM:2367.0M, EPOCH TIME: 1792728935.075563
+[10/23 09:45:35    133s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.016, REAL:0.016, MEM:2367.0M, EPOCH TIME: 1792728935.075600
+[10/23 09:45:35    133s] Resize csa_tree_ADD_TC_OP_groupi_g7879__7098 (OAI21XL) to OAI21X1.
+[10/23 09:45:35    133s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2424.3M, EPOCH TIME: 1792728935.094494
+[10/23 09:45:35    133s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:45:35    133s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:45:35    133s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2424.3M, EPOCH TIME: 1792728935.096310
+[10/23 09:45:35    133s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2424.3M, EPOCH TIME: 1792728935.096413
+[10/23 09:45:35    133s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2357.3M, EPOCH TIME: 1792728935.097443
+[10/23 09:45:35    133s] <CMD_INTERNAL> redraw
+[10/23 09:45:39    133s] <CMD> get_time_unit
+[10/23 09:45:39    133s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:45:39    133s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:45:39    133s] Parsing file top.mtarpt...
+[10/23 09:45:51    136s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:51    136s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:51    136s] <CMD_INTERNAL> zoomSelected
+[10/23 09:45:51    136s] <CMD> all_analysis_views
+[10/23 09:45:51    136s] <CMD> all_setup_analysis_views
+[10/23 09:45:51    136s] <CMD> all_hold_analysis_views
+[10/23 09:45:51    136s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:45:51    136s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:46:08    138s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7708__5122 -cell ADDFX1
+[10/23 09:46:08    138s] #################################################################################
+[10/23 09:46:08    138s] # Design Name: mac_unit
+[10/23 09:46:08    138s] # Design Mode: 65nm
+[10/23 09:46:08    138s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:46:08    138s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:46:08    138s] # Signoff Settings: SI Off 
+[10/23 09:46:08    138s] #################################################################################
+[10/23 09:46:08    138s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2370.1M, EPOCH TIME: 1792728968.347301
+[10/23 09:46:08    138s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2370.1M, EPOCH TIME: 1792728968.347406
+[10/23 09:46:08    138s] Processing tracks to init pin-track alignment.
+[10/23 09:46:08    138s] z: 2, totalTracks: 1
+[10/23 09:46:08    138s] z: 4, totalTracks: 1
+[10/23 09:46:08    138s] z: 6, totalTracks: 1
+[10/23 09:46:08    138s] z: 8, totalTracks: 1
+[10/23 09:46:08    138s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:46:08    138s] All LLGs are deleted
+[10/23 09:46:08    138s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2370.1M, EPOCH TIME: 1792728968.349724
+[10/23 09:46:08    138s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2370.1M, EPOCH TIME: 1792728968.349862
+[10/23 09:46:08    138s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2370.1M, EPOCH TIME: 1792728968.350106
+[10/23 09:46:08    138s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2370.1M, EPOCH TIME: 1792728968.350311
+[10/23 09:46:08    138s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:46:08    138s] Core basic site is gsclib090site
+[10/23 09:46:08    138s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2370.1M, EPOCH TIME: 1792728968.360204
+[10/23 09:46:08    138s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:46:08    138s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:46:08    138s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2370.1M, EPOCH TIME: 1792728968.360533
+[10/23 09:46:08    138s] Fast DP-INIT is on for default
+[10/23 09:46:08    138s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:46:08    138s] Atter site array init, number of instance map data is 0.
+[10/23 09:46:08    138s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2370.1M, EPOCH TIME: 1792728968.361109
+[10/23 09:46:08    138s] 
+[10/23 09:46:08    138s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:46:08    138s] 
+[10/23 09:46:08    138s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:46:08    138s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2370.1M, EPOCH TIME: 1792728968.361823
+[10/23 09:46:08    138s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2370.1M, EPOCH TIME: 1792728968.361869
+[10/23 09:46:08    138s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2370.1M, EPOCH TIME: 1792728968.362185
+[10/23 09:46:08    138s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2370.1MB).
+[10/23 09:46:08    138s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2370.1M, EPOCH TIME: 1792728968.362386
+[10/23 09:46:08    138s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2370.1M, EPOCH TIME: 1792728968.362421
+[10/23 09:46:08    138s] Resize csa_tree_ADD_TC_OP_groupi_g7708__5122 (ADDFHX2) to ADDFX1.
+[10/23 09:46:08    138s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2435.3M, EPOCH TIME: 1792728968.386214
+[10/23 09:46:08    138s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:46:08    138s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:08    138s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2435.3M, EPOCH TIME: 1792728968.388092
+[10/23 09:46:08    138s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2435.3M, EPOCH TIME: 1792728968.388197
+[10/23 09:46:08    138s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2366.3M, EPOCH TIME: 1792728968.389317
+[10/23 09:46:08    138s] <CMD_INTERNAL> redraw
+[10/23 09:46:12    139s] <CMD> all_analysis_views
+[10/23 09:46:12    139s] <CMD> all_setup_analysis_views
+[10/23 09:46:12    139s] <CMD> all_hold_analysis_views
+[10/23 09:46:12    139s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:46:12    139s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:46:20    140s] <CMD> change_cell -inst {} -cell ADDFX1
+[10/23 09:46:20    140s] **ERROR: (UI-310):	Empty instance-list specified with option '-inst' in 'change_cell' command.
+[10/23 09:46:20    140s] **ERROR: (IMPSYT-7004):	Failed to execute change_cell command.
+[10/23 09:46:22    140s] <CMD_INTERNAL> redraw
+[10/23 09:46:34    142s] <CMD_INTERNAL> zoomSelected
+[10/23 09:46:34    142s] <CMD_INTERNAL> zoomSelected
+[10/23 09:46:34    142s] <CMD_INTERNAL> zoomSelected
+[10/23 09:46:34    142s] <CMD> all_analysis_views
+[10/23 09:46:34    142s] <CMD> all_setup_analysis_views
+[10/23 09:46:34    142s] <CMD> all_hold_analysis_views
+[10/23 09:46:34    142s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:46:34    142s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:46:41    143s] <CMD> change_cell -inst csa_tree_ADD_TC_OP_groupi_g7708__5122 -cell ADDFX1
+[10/23 09:46:41    143s] #################################################################################
+[10/23 09:46:41    143s] # Design Name: mac_unit
+[10/23 09:46:41    143s] # Design Mode: 65nm
+[10/23 09:46:41    143s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:46:41    143s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:46:41    143s] # Signoff Settings: SI Off 
+[10/23 09:46:41    143s] #################################################################################
+[10/23 09:46:41    143s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2371.1M, EPOCH TIME: 1792729001.182656
+[10/23 09:46:41    143s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2371.1M, EPOCH TIME: 1792729001.182767
+[10/23 09:46:41    143s] Processing tracks to init pin-track alignment.
+[10/23 09:46:41    143s] z: 2, totalTracks: 1
+[10/23 09:46:41    143s] z: 4, totalTracks: 1
+[10/23 09:46:41    143s] z: 6, totalTracks: 1
+[10/23 09:46:41    143s] z: 8, totalTracks: 1
+[10/23 09:46:41    143s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:46:41    143s] All LLGs are deleted
+[10/23 09:46:41    143s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2371.1M, EPOCH TIME: 1792729001.184867
+[10/23 09:46:41    143s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2371.1M, EPOCH TIME: 1792729001.185002
+[10/23 09:46:41    143s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2371.1M, EPOCH TIME: 1792729001.185232
+[10/23 09:46:41    143s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2371.1M, EPOCH TIME: 1792729001.185523
+[10/23 09:46:41    143s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:46:41    143s] Core basic site is gsclib090site
+[10/23 09:46:41    143s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2371.1M, EPOCH TIME: 1792729001.195268
+[10/23 09:46:41    143s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:46:41    143s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:46:41    143s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2371.1M, EPOCH TIME: 1792729001.195594
+[10/23 09:46:41    143s] Fast DP-INIT is on for default
+[10/23 09:46:41    143s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:46:41    143s] Atter site array init, number of instance map data is 0.
+[10/23 09:46:41    143s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2371.1M, EPOCH TIME: 1792729001.196314
+[10/23 09:46:41    143s] 
+[10/23 09:46:41    143s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:46:41    143s] 
+[10/23 09:46:41    143s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:46:41    143s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2371.1M, EPOCH TIME: 1792729001.197134
+[10/23 09:46:41    143s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2371.1M, EPOCH TIME: 1792729001.197178
+[10/23 09:46:41    143s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2371.1M, EPOCH TIME: 1792729001.197411
+[10/23 09:46:41    143s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2371.1MB).
+[10/23 09:46:41    143s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2371.1M, EPOCH TIME: 1792729001.197625
+[10/23 09:46:41    143s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2371.1M, EPOCH TIME: 1792729001.197684
+[10/23 09:46:41    143s] Resize csa_tree_ADD_TC_OP_groupi_g7708__5122 (ADDFX1) to ADDFX1.
+[10/23 09:46:41    143s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2371.1M, EPOCH TIME: 1792729001.197831
+[10/23 09:46:41    143s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:46:41    143s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:46:41    143s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2371.1M, EPOCH TIME: 1792729001.199534
+[10/23 09:46:41    143s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2371.1M, EPOCH TIME: 1792729001.199630
+[10/23 09:46:41    143s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2366.1M, EPOCH TIME: 1792729001.200417
+[10/23 09:46:41    143s] <CMD_INTERNAL> redraw
+[10/23 09:46:48    144s] <CMD> get_time_unit
+[10/23 09:46:48    144s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:46:49    144s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:46:49    144s] Parsing file top.mtarpt...
+[10/23 09:53:16    199s] <CMD_INTERNAL> zoomSelected
+[10/23 09:53:16    199s] <CMD_INTERNAL> zoomSelected
+[10/23 09:53:16    199s] <CMD_INTERNAL> zoomSelected
+[10/23 09:53:17    199s] <CMD> all_analysis_views
+[10/23 09:53:17    199s] <CMD> all_setup_analysis_views
+[10/23 09:53:17    199s] <CMD> all_hold_analysis_views
+[10/23 09:53:17    199s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:53:17    199s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:53:18    199s] <CMD> all_analysis_views
+[10/23 09:53:18    199s] <CMD> all_setup_analysis_views
+[10/23 09:53:18    199s] <CMD> all_hold_analysis_views
+[10/23 09:53:18    199s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:53:18    199s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:53:19    200s] <CMD> all_analysis_views
+[10/23 09:53:19    200s] <CMD> all_setup_analysis_views
+[10/23 09:53:19    200s] <CMD> all_hold_analysis_views
+[10/23 09:53:19    200s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:53:19    200s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:53:28    201s] <CMD> change_cell -inst g1305__6783 -cell AO22X1
+[10/23 09:53:28    201s] #################################################################################
+[10/23 09:53:28    201s] # Design Name: mac_unit
+[10/23 09:53:28    201s] # Design Mode: 65nm
+[10/23 09:53:28    201s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:53:28    201s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:53:28    201s] # Signoff Settings: SI Off 
+[10/23 09:53:28    201s] #################################################################################
+[10/23 09:53:28    201s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2378.9M, EPOCH TIME: 1792729408.511411
+[10/23 09:53:28    201s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2378.9M, EPOCH TIME: 1792729408.511488
+[10/23 09:53:28    201s] Processing tracks to init pin-track alignment.
+[10/23 09:53:28    201s] z: 2, totalTracks: 1
+[10/23 09:53:28    201s] z: 4, totalTracks: 1
+[10/23 09:53:28    201s] z: 6, totalTracks: 1
+[10/23 09:53:28    201s] z: 8, totalTracks: 1
+[10/23 09:53:28    201s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:53:28    201s] All LLGs are deleted
+[10/23 09:53:28    201s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2378.9M, EPOCH TIME: 1792729408.513783
+[10/23 09:53:28    201s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2378.9M, EPOCH TIME: 1792729408.513917
+[10/23 09:53:28    201s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2378.9M, EPOCH TIME: 1792729408.514163
+[10/23 09:53:28    201s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2378.9M, EPOCH TIME: 1792729408.514455
+[10/23 09:53:28    201s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:53:28    201s] Core basic site is gsclib090site
+[10/23 09:53:28    201s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2378.9M, EPOCH TIME: 1792729408.524198
+[10/23 09:53:28    201s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:53:28    201s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:53:28    201s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2378.9M, EPOCH TIME: 1792729408.524557
+[10/23 09:53:28    201s] Fast DP-INIT is on for default
+[10/23 09:53:28    201s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:53:28    201s] Atter site array init, number of instance map data is 0.
+[10/23 09:53:28    201s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2378.9M, EPOCH TIME: 1792729408.525267
+[10/23 09:53:28    201s] 
+[10/23 09:53:28    201s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:53:28    201s] 
+[10/23 09:53:28    201s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:53:28    201s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2378.9M, EPOCH TIME: 1792729408.526063
+[10/23 09:53:28    201s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2378.9M, EPOCH TIME: 1792729408.526108
+[10/23 09:53:28    201s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2378.9M, EPOCH TIME: 1792729408.526338
+[10/23 09:53:28    201s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2378.9MB).
+[10/23 09:53:28    201s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2378.9M, EPOCH TIME: 1792729408.526550
+[10/23 09:53:28    201s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2378.9M, EPOCH TIME: 1792729408.526585
+[10/23 09:53:28    201s] Resize g1305__6783 (AO22XL) to AO22X1.
+[10/23 09:53:28    201s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2436.2M, EPOCH TIME: 1792729408.543319
+[10/23 09:53:28    201s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:53:28    201s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:28    201s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2436.2M, EPOCH TIME: 1792729408.545176
+[10/23 09:53:28    201s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2436.2M, EPOCH TIME: 1792729408.545278
+[10/23 09:53:28    201s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2370.2M, EPOCH TIME: 1792729408.546245
+[10/23 09:53:28    201s] <CMD_INTERNAL> redraw
+[10/23 09:53:35    202s] <CMD> get_time_unit
+[10/23 09:53:35    202s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:53:35    202s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:53:35    202s] Parsing file top.mtarpt...
+[10/23 09:53:46    204s] <CMD_INTERNAL> zoomSelected
+[10/23 09:53:46    204s] <CMD_INTERNAL> zoomSelected
+[10/23 09:53:46    204s] <CMD_INTERNAL> zoomSelected
+[10/23 09:53:46    204s] <CMD> all_analysis_views
+[10/23 09:53:46    204s] <CMD> all_setup_analysis_views
+[10/23 09:53:46    204s] <CMD> all_hold_analysis_views
+[10/23 09:53:46    204s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:53:46    204s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:53:47    204s] <CMD> all_analysis_views
+[10/23 09:53:47    204s] <CMD> all_setup_analysis_views
+[10/23 09:53:47    204s] <CMD> all_hold_analysis_views
+[10/23 09:53:47    204s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:53:47    204s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:53:54    205s] <CMD> change_cell -inst g1305__6783 -cell AO22XL
+[10/23 09:53:54    205s] #################################################################################
+[10/23 09:53:54    205s] # Design Name: mac_unit
+[10/23 09:53:54    205s] # Design Mode: 65nm
+[10/23 09:53:54    205s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:53:54    205s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:53:54    205s] # Signoff Settings: SI Off 
+[10/23 09:53:54    205s] #################################################################################
+[10/23 09:53:54    205s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2383.0M, EPOCH TIME: 1792729434.551358
+[10/23 09:53:54    205s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2383.0M, EPOCH TIME: 1792729434.551450
+[10/23 09:53:54    205s] Processing tracks to init pin-track alignment.
+[10/23 09:53:54    205s] z: 2, totalTracks: 1
+[10/23 09:53:54    205s] z: 4, totalTracks: 1
+[10/23 09:53:54    205s] z: 6, totalTracks: 1
+[10/23 09:53:54    205s] z: 8, totalTracks: 1
+[10/23 09:53:54    205s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:53:54    205s] All LLGs are deleted
+[10/23 09:53:54    205s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2383.0M, EPOCH TIME: 1792729434.553733
+[10/23 09:53:54    205s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2383.0M, EPOCH TIME: 1792729434.553872
+[10/23 09:53:54    205s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2383.0M, EPOCH TIME: 1792729434.554126
+[10/23 09:53:54    205s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2383.0M, EPOCH TIME: 1792729434.554323
+[10/23 09:53:54    205s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:53:54    205s] Core basic site is gsclib090site
+[10/23 09:53:54    205s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2383.0M, EPOCH TIME: 1792729434.563882
+[10/23 09:53:54    205s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:53:54    205s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:53:54    205s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2383.0M, EPOCH TIME: 1792729434.564178
+[10/23 09:53:54    205s] Fast DP-INIT is on for default
+[10/23 09:53:54    205s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:53:54    205s] Atter site array init, number of instance map data is 0.
+[10/23 09:53:54    205s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.010, REAL:0.010, MEM:2383.0M, EPOCH TIME: 1792729434.564723
+[10/23 09:53:54    205s] 
+[10/23 09:53:54    205s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:53:54    205s] 
+[10/23 09:53:54    205s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:53:54    205s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.011, REAL:0.011, MEM:2383.0M, EPOCH TIME: 1792729434.565455
+[10/23 09:53:54    205s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2383.0M, EPOCH TIME: 1792729434.565499
+[10/23 09:53:54    205s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2383.0M, EPOCH TIME: 1792729434.565738
+[10/23 09:53:54    205s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2383.0MB).
+[10/23 09:53:54    205s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.014, REAL:0.015, MEM:2383.0M, EPOCH TIME: 1792729434.565952
+[10/23 09:53:54    205s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2383.0M, EPOCH TIME: 1792729434.565986
+[10/23 09:53:54    205s] Resize g1305__6783 (AO22X1) to AO22XL.
+[10/23 09:53:54    205s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2440.2M, EPOCH TIME: 1792729434.582155
+[10/23 09:53:54    205s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:53:54    205s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:53:54    205s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2440.2M, EPOCH TIME: 1792729434.584030
+[10/23 09:53:54    205s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2440.2M, EPOCH TIME: 1792729434.584134
+[10/23 09:53:54    205s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2373.2M, EPOCH TIME: 1792729434.585295
+[10/23 09:53:54    205s] <CMD_INTERNAL> redraw
+[10/23 09:53:59    206s] <CMD> get_time_unit
+[10/23 09:53:59    206s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:53:59    206s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:53:59    206s] Parsing file top.mtarpt...
+[10/23 09:54:10    208s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:10    208s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:10    208s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:14    209s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:14    209s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:14    209s] <CMD> all_analysis_views
+[10/23 09:54:14    209s] <CMD> all_setup_analysis_views
+[10/23 09:54:14    209s] <CMD> all_hold_analysis_views
+[10/23 09:54:14    209s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:54:14    209s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:54:15    209s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:15    209s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:15    209s] <CMD> all_analysis_views
+[10/23 09:54:15    209s] <CMD> all_setup_analysis_views
+[10/23 09:54:15    209s] <CMD> all_hold_analysis_views
+[10/23 09:54:15    209s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:54:15    209s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:54:24    210s] <CMD> change_cell -inst {acc_reg[1]} -cell DFFRHQX1
+[10/23 09:54:24    210s] #################################################################################
+[10/23 09:54:24    210s] # Design Name: mac_unit
+[10/23 09:54:24    210s] # Design Mode: 65nm
+[10/23 09:54:24    210s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:54:24    210s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:54:24    210s] # Signoff Settings: SI Off 
+[10/23 09:54:24    210s] #################################################################################
+[10/23 09:54:24    210s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2386.0M, EPOCH TIME: 1792729464.103133
+[10/23 09:54:24    210s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2386.0M, EPOCH TIME: 1792729464.103229
+[10/23 09:54:24    210s] Processing tracks to init pin-track alignment.
+[10/23 09:54:24    210s] z: 2, totalTracks: 1
+[10/23 09:54:24    210s] z: 4, totalTracks: 1
+[10/23 09:54:24    210s] z: 6, totalTracks: 1
+[10/23 09:54:24    210s] z: 8, totalTracks: 1
+[10/23 09:54:24    210s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:54:24    210s] All LLGs are deleted
+[10/23 09:54:24    210s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2386.0M, EPOCH TIME: 1792729464.105679
+[10/23 09:54:24    210s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2386.0M, EPOCH TIME: 1792729464.105819
+[10/23 09:54:24    210s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2386.0M, EPOCH TIME: 1792729464.106071
+[10/23 09:54:24    210s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2386.0M, EPOCH TIME: 1792729464.106315
+[10/23 09:54:24    210s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:54:24    210s] Core basic site is gsclib090site
+[10/23 09:54:24    210s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2386.0M, EPOCH TIME: 1792729464.115683
+[10/23 09:54:24    210s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:54:24    210s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:54:24    210s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2386.0M, EPOCH TIME: 1792729464.116107
+[10/23 09:54:24    210s] Fast DP-INIT is on for default
+[10/23 09:54:24    210s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:54:24    210s] Atter site array init, number of instance map data is 0.
+[10/23 09:54:24    210s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.010, REAL:0.010, MEM:2386.0M, EPOCH TIME: 1792729464.116787
+[10/23 09:54:24    210s] 
+[10/23 09:54:24    210s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:54:24    210s] 
+[10/23 09:54:24    210s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:54:24    210s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2386.0M, EPOCH TIME: 1792729464.117708
+[10/23 09:54:24    210s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2386.0M, EPOCH TIME: 1792729464.117789
+[10/23 09:54:24    210s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2386.0M, EPOCH TIME: 1792729464.118121
+[10/23 09:54:24    210s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2386.0MB).
+[10/23 09:54:24    210s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2386.0M, EPOCH TIME: 1792729464.118340
+[10/23 09:54:24    210s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2386.0M, EPOCH TIME: 1792729464.118374
+[10/23 09:54:24    210s] Resize acc_reg[1] (DFFRHQX4) to DFFRHQX1.
+[10/23 09:54:24    210s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2443.2M, EPOCH TIME: 1792729464.163901
+[10/23 09:54:24    210s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:54:24    210s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:24    210s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2443.2M, EPOCH TIME: 1792729464.165722
+[10/23 09:54:24    210s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2443.2M, EPOCH TIME: 1792729464.165827
+[10/23 09:54:24    210s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2378.2M, EPOCH TIME: 1792729464.166637
+[10/23 09:54:24    210s] <CMD_INTERNAL> redraw
+[10/23 09:54:32    211s] <CMD> get_time_unit
+[10/23 09:54:32    211s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:54:32    211s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:54:32    211s] Parsing file top.mtarpt...
+[10/23 09:54:41    213s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:41    213s] <CMD_INTERNAL> zoomSelected
+[10/23 09:54:41    213s] <CMD> all_analysis_views
+[10/23 09:54:41    213s] <CMD> all_setup_analysis_views
+[10/23 09:54:41    213s] <CMD> all_hold_analysis_views
+[10/23 09:54:41    213s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:54:41    213s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:54:49    214s] <CMD> change_cell -inst {acc_reg[1]} -cell DFFRHQX2
+[10/23 09:54:49    214s] #################################################################################
+[10/23 09:54:49    214s] # Design Name: mac_unit
+[10/23 09:54:49    214s] # Design Mode: 65nm
+[10/23 09:54:49    214s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:54:49    214s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:54:49    214s] # Signoff Settings: SI Off 
+[10/23 09:54:49    214s] #################################################################################
+[10/23 09:54:49    214s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2391.0M, EPOCH TIME: 1792729489.671001
+[10/23 09:54:49    214s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2391.0M, EPOCH TIME: 1792729489.671109
+[10/23 09:54:49    214s] Processing tracks to init pin-track alignment.
+[10/23 09:54:49    214s] z: 2, totalTracks: 1
+[10/23 09:54:49    214s] z: 4, totalTracks: 1
+[10/23 09:54:49    214s] z: 6, totalTracks: 1
+[10/23 09:54:49    214s] z: 8, totalTracks: 1
+[10/23 09:54:49    214s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:54:49    214s] All LLGs are deleted
+[10/23 09:54:49    214s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2391.0M, EPOCH TIME: 1792729489.673696
+[10/23 09:54:49    214s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2391.0M, EPOCH TIME: 1792729489.673891
+[10/23 09:54:49    214s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2391.0M, EPOCH TIME: 1792729489.674210
+[10/23 09:54:49    214s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2391.0M, EPOCH TIME: 1792729489.674523
+[10/23 09:54:49    214s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:54:49    214s] Core basic site is gsclib090site
+[10/23 09:54:49    214s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2391.0M, EPOCH TIME: 1792729489.684214
+[10/23 09:54:49    214s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:54:49    214s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:54:49    214s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2391.0M, EPOCH TIME: 1792729489.684538
+[10/23 09:54:49    214s] Fast DP-INIT is on for default
+[10/23 09:54:49    214s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:54:49    214s] Atter site array init, number of instance map data is 0.
+[10/23 09:54:49    214s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.011, REAL:0.011, MEM:2391.0M, EPOCH TIME: 1792729489.685166
+[10/23 09:54:49    214s] 
+[10/23 09:54:49    214s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:54:49    214s] 
+[10/23 09:54:49    214s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:54:49    214s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.012, REAL:0.012, MEM:2391.0M, EPOCH TIME: 1792729489.685878
+[10/23 09:54:49    214s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2391.0M, EPOCH TIME: 1792729489.685925
+[10/23 09:54:49    214s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.000, REAL:0.000, MEM:2391.0M, EPOCH TIME: 1792729489.686163
+[10/23 09:54:49    214s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2391.0MB).
+[10/23 09:54:49    214s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2391.0M, EPOCH TIME: 1792729489.686368
+[10/23 09:54:49    214s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2391.0M, EPOCH TIME: 1792729489.686417
+[10/23 09:54:49    214s] Resize acc_reg[1] (DFFRHQX1) to DFFRHQX2.
+[10/23 09:54:49    214s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2448.3M, EPOCH TIME: 1792729489.715760
+[10/23 09:54:49    214s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:54:49    214s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:54:49    214s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2448.3M, EPOCH TIME: 1792729489.717560
+[10/23 09:54:49    214s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2448.3M, EPOCH TIME: 1792729489.717666
+[10/23 09:54:49    214s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2381.3M, EPOCH TIME: 1792729489.718618
+[10/23 09:54:49    214s] <CMD_INTERNAL> redraw
+[10/23 09:54:55    215s] <CMD> get_time_unit
+[10/23 09:54:55    215s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:54:55    215s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:54:55    215s] Parsing file top.mtarpt...
+[10/23 09:55:06    217s] <CMD_INTERNAL> zoomSelected
+[10/23 09:55:06    217s] <CMD_INTERNAL> zoomSelected
+[10/23 09:55:06    218s] <CMD> all_analysis_views
+[10/23 09:55:06    218s] <CMD> all_setup_analysis_views
+[10/23 09:55:06    218s] <CMD> all_hold_analysis_views
+[10/23 09:55:06    218s] <CMD> get_analysis_view $view -delay_corner
+[10/23 09:55:06    218s] <CMD> get_delay_corner $dc -rc_corner
+[10/23 09:55:13    219s] <CMD> change_cell -inst {acc_reg[1]} -cell DFFRHQX4
+[10/23 09:55:13    219s] #################################################################################
+[10/23 09:55:13    219s] # Design Name: mac_unit
+[10/23 09:55:13    219s] # Design Mode: 65nm
+[10/23 09:55:13    219s] # Analysis Mode: MMMC Non-OCV 
+[10/23 09:55:13    219s] # Parasitics Mode: SPEF/RCDB 
+[10/23 09:55:13    219s] # Signoff Settings: SI Off 
+[10/23 09:55:13    219s] #################################################################################
+[10/23 09:55:13    219s] OPERPROF: Starting RefinePlaceInit at level 1, MEM:2394.1M, EPOCH TIME: 1792729513.927309
+[10/23 09:55:13    219s] OPERPROF:   Starting DPlace-Init at level 2, MEM:2394.1M, EPOCH TIME: 1792729513.927467
+[10/23 09:55:13    219s] Processing tracks to init pin-track alignment.
+[10/23 09:55:13    219s] z: 2, totalTracks: 1
+[10/23 09:55:13    219s] z: 4, totalTracks: 1
+[10/23 09:55:13    219s] z: 6, totalTracks: 1
+[10/23 09:55:13    219s] z: 8, totalTracks: 1
+[10/23 09:55:13    219s] #spOpts: mergeVia=F hrOri=1 hrSnap=1 rpCkHalo=4 
+[10/23 09:55:13    219s] All LLGs are deleted
+[10/23 09:55:13    219s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] OPERPROF:     Starting spSiteCleanup(true) at level 3, MEM:2394.1M, EPOCH TIME: 1792729513.929763
+[10/23 09:55:13    219s] OPERPROF:     Finished spSiteCleanup(true) at level 3, CPU:0.000, REAL:0.000, MEM:2394.1M, EPOCH TIME: 1792729513.929899
+[10/23 09:55:13    219s] OPERPROF:     Starting spInitSiteArr at level 3, MEM:2394.1M, EPOCH TIME: 1792729513.930152
+[10/23 09:55:13    219s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] OPERPROF:       Starting spiInitFpSiteArr at level 4, MEM:2394.1M, EPOCH TIME: 1792729513.930444
+[10/23 09:55:13    219s] Max number of tech site patterns supported in site array is 256.
+[10/23 09:55:13    219s] Core basic site is gsclib090site
+[10/23 09:55:13    219s] OPERPROF:         Starting spiCheckSiteIfFastDPInitAvailable at level 5, MEM:2394.1M, EPOCH TIME: 1792729513.939861
+[10/23 09:55:13    219s] After signature check, allow fast init is true, keep pre-filter is true.
+[10/23 09:55:13    219s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[10/23 09:55:13    219s] OPERPROF:         Finished spiCheckSiteIfFastDPInitAvailable at level 5, CPU:0.000, REAL:0.000, MEM:2394.1M, EPOCH TIME: 1792729513.940300
+[10/23 09:55:13    219s] Fast DP-INIT is on for default
+[10/23 09:55:13    219s] Layer info - lib-1st H=1, V=2.  Cell-FPin=1. Top-pin=2
+[10/23 09:55:13    219s] Atter site array init, number of instance map data is 0.
+[10/23 09:55:13    219s] OPERPROF:       Finished spiInitFpSiteArr at level 4, CPU:0.010, REAL:0.010, MEM:2394.1M, EPOCH TIME: 1792729513.940836
+[10/23 09:55:13    219s] 
+[10/23 09:55:13    219s]  Pre_CCE_Colorizing is not ON! (0:0:487:0)
+[10/23 09:55:13    219s] 
+[10/23 09:55:13    219s]  Skipping Bad Lib Cell Checking (CMU) !
+[10/23 09:55:13    219s] OPERPROF:     Finished spInitSiteArr at level 3, CPU:0.011, REAL:0.011, MEM:2394.1M, EPOCH TIME: 1792729513.941574
+[10/23 09:55:13    219s] OPERPROF:     Starting PlacementInitSBTree at level 3, MEM:2394.1M, EPOCH TIME: 1792729513.941626
+[10/23 09:55:13    219s] OPERPROF:     Finished PlacementInitSBTree at level 3, CPU:0.001, REAL:0.001, MEM:2394.1M, EPOCH TIME: 1792729513.942142
+[10/23 09:55:13    219s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2394.1MB).
+[10/23 09:55:13    219s] OPERPROF:   Finished DPlace-Init at level 2, CPU:0.015, REAL:0.015, MEM:2394.1M, EPOCH TIME: 1792729513.942394
+[10/23 09:55:13    219s] OPERPROF: Finished RefinePlaceInit at level 1, CPU:0.015, REAL:0.015, MEM:2394.1M, EPOCH TIME: 1792729513.942431
+[10/23 09:55:13    219s] Resize acc_reg[1] (DFFRHQX2) to DFFRHQX4.
+[10/23 09:55:13    219s] OPERPROF: Starting spDPlaceCleanup(partial) at level 1, MEM:2451.3M, EPOCH TIME: 1792729513.986717
+[10/23 09:55:13    219s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:58).
+[10/23 09:55:13    219s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[10/23 09:55:13    219s] OPERPROF:   Starting spSiteCleanup(false) at level 2, MEM:2451.3M, EPOCH TIME: 1792729513.988530
+[10/23 09:55:13    219s] OPERPROF:   Finished spSiteCleanup(false) at level 2, CPU:0.000, REAL:0.000, MEM:2451.3M, EPOCH TIME: 1792729513.988631
+[10/23 09:55:13    219s] OPERPROF: Finished spDPlaceCleanup(partial) at level 1, CPU:0.003, REAL:0.003, MEM:2384.3M, EPOCH TIME: 1792729513.989540
+[10/23 09:55:13    219s] <CMD_INTERNAL> redraw
+[10/23 09:55:18    219s] <CMD> get_time_unit
+[10/23 09:55:18    219s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 09:55:18    219s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:55:18    219s] Parsing file top.mtarpt...
+[10/23 09:56:23    229s] <CMD> get_time_unit
+[10/23 09:56:23    229s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+[10/23 09:56:23    229s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 09:56:23    229s] Parsing file top.mtarpt...
+[10/23 09:56:31    230s] <CMD_INTERNAL> fit
+[10/23 09:58:43    249s] <CMD> deselectAll
+[10/23 09:58:43    249s] <CMD> selectWire 35.1650 36.6150 35.3050 38.4950 2 csa_tree_ADD_TC_OP_groupi_n_161
+[10/23 09:58:44    249s] <CMD> deselectAll
+[10/23 09:58:44    249s] <CMD> selectInst {acc_reg[0]}
+[10/23 09:58:45    249s] <CMD> deselectAll
+[10/23 09:58:45    249s] <CMD> selectInst FE_RC_514_0
+[10/23 09:58:46    249s] <CMD> deselectAll
+[10/23 09:58:46    249s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8032__8246
+[10/23 09:58:46    249s] <CMD> deselectAll
+[10/23 09:58:46    249s] <CMD> selectWire 61.2650 68.5150 61.4050 69.8150 2 {acc[12]}
+[10/23 09:58:47    249s] <CMD> deselectAll
+[10/23 09:58:47    249s] <CMD> selectWire 43.8650 43.8650 44.0050 46.0350 2 csa_tree_ADD_TC_OP_groupi_n_275
+[10/23 09:58:48    250s] <CMD> deselectAll
+[10/23 09:58:48    250s] <CMD> selectWire 86.2750 46.1950 86.9150 46.3150 1 FE_OFN2_n_17
+[10/23 09:58:49    250s] <CMD> deselectAll
+[10/23 09:58:49    250s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7936__5107
+[10/23 09:58:49    250s] <CMD> deselectAll
+[10/23 09:58:49    250s] <CMD> selectWire 40.0950 1.2350 40.2350 21.6750 4 {w[1]}
+[10/23 09:58:50    250s] <CMD> deselectAll
+[10/23 09:58:50    250s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7537__6783
+[10/23 09:58:51    250s] <CMD> deselectAll
+[10/23 09:58:51    250s] <CMD> selectWire 4.3100 55.8400 90.5200 57.6400 9 VDD
+[10/23 09:58:51    250s] <CMD> deselectAll
+[10/23 09:58:51    250s] <CMD> selectInst FE_RC_454_0
+[10/23 09:58:52    250s] <CMD> deselectAll
+[10/23 09:58:52    250s] <CMD> selectInst FE_DBTC2_csa_tree_ADD_TC_OP_groupi_n_439
+[10/23 09:58:52    251s] <CMD> deselectAll
+[10/23 09:58:52    251s] <CMD> selectInst FE_RC_605_0
+[10/23 09:58:53    251s] <CMD> deselectAll
+[10/23 09:58:53    251s] <CMD> selectInst {acc_reg[19]}
+[10/23 09:58:54    251s] <CMD> deselectAll
+[10/23 09:58:54    251s] <CMD> selectInst FE_RC_253_0
+[10/23 09:58:54    251s] <CMD> deselectAll
+[10/23 09:58:54    251s] <CMD> selectWire 36.9050 27.6250 43.4250 27.7650 3 FE_OCPN7_acc_4
+[10/23 09:58:55    251s] <CMD> deselectAll
+[10/23 09:58:55    251s] <CMD> selectInst {acc_reg[21]}
+[10/23 09:58:56    251s] <CMD> deselectAll
+[10/23 09:58:56    251s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7879__7098
+[10/23 09:58:56    251s] <CMD> deselectAll
+[10/23 09:58:56    251s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8206__2883
+[10/23 09:58:57    251s] <CMD> deselectAll
+[10/23 09:58:57    251s] <CMD> selectWire 18.3450 42.9950 26.8950 43.1350 3 {x[3]}
+[10/23 09:58:57    252s] <CMD> deselectAll
+[10/23 09:58:57    252s] <CMD> selectWire 25.3050 65.0350 41.3950 65.1750 3 csa_tree_ADD_TC_OP_groupi_n_607
+[10/23 09:58:58    252s] <CMD> deselectAll
+[10/23 09:58:58    252s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8032__8246
+[10/23 09:58:59    252s] <CMD> deselectAll
+[10/23 09:58:59    252s] <CMD> selectInst FE_RC_400_0
+[10/23 09:59:00    252s] <CMD> deselectAll
+[10/23 10:04:10    295s] <CMD_INTERNAL> zoomBox -108.11850 -31.18500 187.21600 108.77800
+[10/23 10:04:11    295s] <CMD_INTERNAL> zoomBox -59.80150 -3.03550 153.57850 98.08800
+[10/23 10:04:59    302s] <CMD_INTERNAL> fit
+[10/23 10:08:58    336s] <CMD> selectInst g8284
+[10/23 10:08:58    336s] <CMD> deselectAll
+[10/23 10:08:58    336s] <CMD> selectInst FE_RC_609_0
+[10/23 10:08:59    336s] <CMD> deselectAll
+[10/23 10:08:59    336s] <CMD> selectWire 36.0350 51.0300 36.1750 51.4750 2 csa_tree_ADD_TC_OP_groupi_n_128
+[10/23 10:09:00    336s] <CMD> deselectAll
+[10/23 10:09:00    336s] <CMD> selectWire 51.1150 30.2350 53.2850 30.3750 3 csa_tree_ADD_TC_OP_groupi_n_152
+[10/23 10:09:00    336s] <CMD> gui_select -rect {104.56350 40.49150 102.15100 40.67700}
+[10/23 10:09:00    336s] <CMD> deselectAll
+[10/23 10:09:01    336s] <CMD> selectWire 62.4250 54.8850 68.3650 55.0250 3 rst_n
+[10/23 10:09:01    336s] <CMD> deselectAll
+[10/23 10:09:01    336s] <CMD> selectWire 30.5250 45.8950 30.6650 52.4150 4 {x[3]}
+[10/23 10:09:03    336s] <CMD> deselectAll
+[10/23 10:09:03    336s] <CMD> selectInst {acc_reg[20]}
+[10/23 10:09:03    337s] <CMD> deselectAll
+[10/23 10:09:03    337s] <CMD> selectInst FE_RC_105_0
+[10/23 10:09:04    337s] <CMD> deselectAll
+[10/23 10:09:04    337s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8029__2802
+[10/23 10:09:05    337s] <CMD> deselectAll
+[10/23 10:09:05    337s] <CMD> selectInst fopt8262
+[10/23 10:09:06    337s] <CMD> deselectAll
+[10/23 10:09:06    337s] <CMD_INTERNAL> zoomBox 0.41300 23.96150 111.79900 76.74900
+[10/23 10:09:07    337s] <CMD_INTERNAL> zoomBox 10.19000 28.63950 104.86900 73.50900
+[10/23 10:09:09    338s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7919__1881
+[10/23 10:09:10    338s] <CMD> deselectAll
+[10/23 10:09:10    338s] <CMD> selectInst FE_RC_404_0
+[10/23 10:09:10    338s] <CMD> deselectAll
+[10/23 10:09:10    338s] <CMD> selectInst g8282
+[10/23 10:09:11    338s] <CMD> deselectAll
+[10/23 10:09:11    338s] <CMD> selectInst FE_RC_387_0
+[10/23 10:09:11    338s] <CMD> deselectAll
+[10/23 10:09:11    338s] <CMD> selectVia 55.9850 63.5250 56.2450 63.7850 3 FE_RN_334_0
+[10/23 10:09:12    338s] <CMD> deselectAll
+[10/23 10:09:12    338s] <CMD> selectInst FE_OFC50_csa_tree_ADD_TC_OP_groupi_n_257
+[10/23 10:09:13    338s] <CMD> deselectAll
+[10/23 10:09:13    338s] <CMD> selectWire 40.3850 49.6650 40.5250 51.8350 2 csa_tree_ADD_TC_OP_groupi_n_137
+[10/23 10:09:13    338s] <CMD> deselectAll
+[10/23 10:09:13    338s] <CMD> selectWire 51.4050 55.4650 54.7350 55.6050 3 csa_tree_ADD_TC_OP_groupi_n_311
+[10/23 10:09:13    338s] <CMD> deselectAll
+[10/23 10:09:13    338s] <CMD> selectInst FE_RC_237_0
+[10/23 10:09:14    339s] <CMD> deselectAll
+[10/23 10:09:14    339s] <CMD> selectVia 42.0650 46.9950 42.3250 47.2550 3 csa_tree_ADD_TC_OP_groupi_n_105
+[10/23 10:09:15    339s] <CMD> deselectAll
+[10/23 10:09:15    339s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8023__8428
+[10/23 10:09:15    339s] <CMD> deselectAll
+[10/23 10:09:15    339s] <CMD> selectInst FE_RC_602_0
+[10/23 10:09:16    339s] <CMD> deselectAll
+[10/23 10:09:16    339s] <CMD> selectWire 40.3850 56.3350 40.5250 60.8250 2 csa_tree_ADD_TC_OP_groupi_n_47
+[10/23 10:09:16    339s] <CMD> deselectAll
+[10/23 10:09:16    339s] <CMD> selectWire 40.0950 57.4950 46.0350 57.6350 3 FE_RN_257_0
+[10/23 10:09:20    340s] <CMD> deselectAll
+[10/23 10:09:20    340s] <CMD> selectInst FE_RC_390_0
+[10/23 10:09:20    340s] <CMD> deselectAll
+[10/23 10:09:20    340s] <CMD> selectInst FE_RC_390_0
+[10/23 10:09:21    340s] <CMD> deselectAll
+[10/23 10:09:21    340s] <CMD> selectInst FE_RC_390_0
+[10/23 10:09:21    340s] <CMD> deselectAll
+[10/23 10:09:21    340s] <CMD> selectWire 40.0950 57.4950 46.0350 57.6350 3 FE_RN_257_0
+[10/23 10:09:21    340s] <CMD> deselectAll
+[10/23 10:09:21    340s] <CMD> selectInst FE_RC_390_0
+[10/23 10:09:22    340s] <CMD> deselectAll
+[10/23 10:09:22    340s] <CMD> selectInst FE_RC_387_0
+[10/23 10:09:22    340s] <CMD> deselectAll
+[10/23 10:09:22    340s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7936__5107_dup
+[10/23 10:09:23    340s] <CMD> deselectAll
+[10/23 10:09:23    340s] <CMD> selectWire 26.1750 50.5350 41.1050 50.6750 5 {x[6]}
+[10/23 10:09:23    340s] <CMD> deselectAll
+[10/23 10:09:23    340s] <CMD> selectVia 53.1400 64.1050 53.2900 64.3650 2 csa_tree_ADD_TC_OP_groupi_n_366
+[10/23 10:09:24    341s] <CMD> deselectAll
+[10/23 10:09:24    341s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8027__3680
+[10/23 10:09:25    341s] <CMD> deselectAll
+[10/23 10:09:25    341s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7904__6260
+[10/23 10:09:25    341s] <CMD> deselectAll
+[10/23 10:09:25    341s] <CMD> selectInst FE_RC_552_0
+[10/23 10:09:26    341s] <CMD> deselectAll
+[10/23 10:09:26    341s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8057
+[10/23 10:09:26    341s] <CMD_INTERNAL> zoomBox 26.59850 43.15150 62.30750 60.07450
+[10/23 10:09:27    341s] <CMD_INTERNAL> zoomBox 32.78750 48.62500 46.25500 55.00750
+[10/23 10:09:29    341s] <CMD> deselectAll
+[10/23 10:09:29    341s] <CMD> selectWire 37.4850 51.1150 40.5250 51.2550 3 {w[5]}
+[10/23 10:09:31    342s] <CMD_INTERNAL> zoomBox 35.77600 50.02500 40.85700 52.43300
+[10/23 10:09:33    342s] <CMD> deselectAll
+[10/23 10:09:33    342s] <CMD> selectWire 37.4950 51.1250 37.6150 51.4750 1 {w[5]}
+[10/23 10:09:34    342s] <CMD> deselectAll
+[10/23 10:09:34    342s] <CMD> selectObject Pin csa_tree_ADD_TC_OP_groupi_g8030__1705/B
+[10/23 10:09:35    342s] <CMD_INTERNAL> zoomBox 29.44000 46.98100 48.08900 55.81900
+[10/23 10:09:36    343s] <CMD_INTERNAL> zoomBox 10.98050 38.11300 69.15800 65.68400
+[10/23 10:09:36    343s] <CMD_INTERNAL> zoomBox -61.55150 3.26500 151.95400 104.44800
+[10/23 10:09:37    343s] <CMD_INTERNAL> zoomBox -327.73300 -125.11700 455.80550 246.21200
+[10/23 10:09:37    343s] <CMD_INTERNAL> zoomBox -1532.48750 -715.06250 1850.42550 888.14400
+[10/23 10:09:38    343s] <CMD_INTERNAL> zoomBox -7880.57950 -3895.10800 9302.53100 4248.19200
+[10/23 10:09:38    343s] <CMD_INTERNAL> zoomBox -24632.60800 -12286.95600 28967.95400 13115.04950
+[10/23 10:09:39    343s] <CMD_INTERNAL> zoomBox -90461.18000 -45263.46200 106244.97250 47958.14950
+[10/23 10:09:39    343s] <CMD_INTERNAL> zoomBox -282232.42500 -141330.34200 331367.73650 149462.77800
+[10/23 10:09:39    343s] <CMD_INTERNAL> zoomBox 526893.97200 -518833.63750 -546847.85200 548334.18450
+[10/23 10:09:41    343s] <CMD_INTERNAL> fit
+[10/23 10:18:14    414s] <CMD> deselectAll
+[10/23 10:18:14    414s] <CMD> selectWire 85.0450 43.5750 94.3950 43.7150 3 {acc[21]}
+[10/23 10:18:15    414s] <CMD> deselectAll
+[10/23 10:18:23    415s] <CMD> selectInst FE_RC_284_0
+[10/23 10:18:40    417s] <CMD> deselectAll
+[10/23 10:18:40    417s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7959__2883
+[10/23 10:18:41    417s] <CMD> deselectAll
+[10/23 10:18:41    417s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7805__5122
+[10/23 10:19:02    420s] <CMD_INTERNAL> zoomBox -78.75700 -14.35450 172.27700 104.61400
+[10/23 10:19:03    420s] <CMD_INTERNAL> zoomBox 508663.90500 -421288.03000 -565077.91900 349281.11100
+[10/23 10:19:06    421s] <CMD_INTERNAL> zoomBox -174428.99500 -59053.99050 145683.19300 92651.35100
+[10/23 10:19:06    421s] <CMD_INTERNAL> zoomBox -13002.30250 29730.69150 -12960.29250 29750.60050
+[10/23 10:19:06    421s] <CMD_INTERNAL> zoomBox -12982.69100 29741.47850 -12979.57000 29742.95750
+[10/23 10:19:08    421s] <CMD_INTERNAL> zoomBox -12981.07300 29741.94950 -12980.96950 29741.99850
+[10/23 10:19:08    421s] <CMD_INTERNAL> zoomBox -12981.19300 29741.91400 -12980.86700 29742.06850
+[10/23 10:19:08    421s] <CMD_INTERNAL> zoomBox -12981.22450 29741.90500 -12980.84050 29742.08700
+[10/23 10:19:09    421s] <CMD_INTERNAL> zoomBox -12995.14050 29737.84400 -12968.82150 29750.31700
+[10/23 10:19:09    421s] <CMD_INTERNAL> zoomBox -12997.63250 29737.11700 -12966.66900 29751.79100
+[10/23 10:19:10    421s] <CMD_INTERNAL> zoomBox -255499.82250 -41009.06700 196520.63000 173209.32150
+[10/23 10:19:11    421s] <CMD_INTERNAL> zoomBox -255499.82300 -126696.42300 196520.63000 87521.96550
+[10/23 10:19:12    421s] <CMD_INTERNAL> zoomBox -255499.82300 -148118.26200 196520.63000 66100.12650
+[10/23 10:19:14    422s] <CMD_INTERNAL> zoomBox -255499.82300 -105274.58400 196520.63000 108943.80450
+[10/23 10:19:14    422s] <CMD_INTERNAL> zoomBox -255499.82300 -83852.74500 196520.63000 130365.64350
+[10/23 10:19:14    422s] <CMD_INTERNAL> zoomBox -255499.82300 -62430.90600 196520.63000 151787.48250
+[10/23 10:19:15    422s] <CMD_INTERNAL> zoomBox -255499.82300 -19587.22800 196520.63000 194631.16050
+[10/23 10:19:15    422s] <CMD_INTERNAL> zoomBox -255499.82300 23256.45000 196520.63000 237474.83850
+[10/23 10:19:15    422s] <CMD_INTERNAL> zoomBox -255499.82300 1834.61100 196520.63000 216052.99950
+[10/23 10:19:16    422s] <CMD_INTERNAL> zoomBox -255499.82300 -41009.06700 196520.63000 173209.32150
+[10/23 10:19:16    422s] <CMD_INTERNAL> zoomBox -255499.82300 -62430.90600 196520.63000 151787.48250
+[10/23 10:19:16    422s] <CMD_INTERNAL> zoomBox -255499.82300 -169540.10100 196520.63000 44678.28750
+[10/23 10:19:17    422s] <CMD_INTERNAL> zoomBox -255499.82300 -190961.94000 196520.63000 23256.44850
+[10/23 10:19:18    422s] <CMD_INTERNAL> zoomBox -156154.32700 -121647.60100 121442.73500 9909.26750
+[10/23 10:19:19    422s] <CMD_INTERNAL> zoomBox 1717.77350 -11498.66950 2134.80900 -11301.03100
+[10/23 10:19:19    423s] <CMD_INTERNAL> zoomBox 1930.89050 -11349.97600 1973.75000 -11329.66450
+[10/23 10:19:19    423s] <CMD_INTERNAL> zoomBox 1940.31000 -11343.40400 1966.63150 -11330.93000
+[10/23 10:19:19    423s] <CMD_INTERNAL> zoomBox 1946.09450 -11339.36850 1962.25950 -11331.70750
+[10/23 10:19:21    423s] <CMD> gui_select -rect {1955.30150 -11332.94450 1955.39950 -11337.55500}
+[10/23 10:19:21    423s] <CMD> deselectAll
+[10/23 10:19:22    423s] <CMD_INTERNAL> fit
+[10/23 10:19:54    427s] <CMD_INTERNAL> zoomBox -92.28000 -18.12000 158.75400 100.84850
+[10/23 10:19:54    427s] <CMD_INTERNAL> zoomBox -3358.62950 -1356.41550 618.89350 528.58450
+[10/23 10:19:55    427s] <CMD_INTERNAL> zoomBox -59.27700 -4.59750 154.10500 96.52700
+[10/23 10:19:58    428s] <CMD> selectInst FE_RC_409_0
+[10/23 10:19:59    428s] <CMD> deselectAll
+[10/23 10:19:59    428s] <CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7904__6260
+[10/23 10:20:01    428s] <CMD> deselectAll
+[10/23 10:20:01    428s] <CMD> selectWire 15.7350 66.7750 52.9950 66.9150 5 FE_RN_83_0
+[10/23 10:20:02    428s] <CMD> deselectAll
+[10/23 10:28:32    495s] <CMD> get_time_unit
+[10/23 10:28:32    495s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+[10/23 10:28:32    495s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 10:28:32    495s] Parsing file top.mtarpt...
+[10/23 10:28:42    497s] <CMD> get_time_unit
+[10/23 10:28:42    497s] <CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+[10/23 10:28:42    497s] <CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+[10/23 10:28:42    497s] Parsing file top.mtarpt...

@@ -1,0 +1,451 @@
+
+Cadence Tempus(TM) Timing Signoff Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.18-s100_1, built Mon Jul 24 10:44:52 PDT 2023
+Options:	
+Date:		Tue Nov 24 10:16:28 2026
+Host:		cad08 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+OS:		Red Hat Enterprise Linux 8.7 (Ootpa)
+
+License:
+		[10:16:28.395665] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+		tpsxl	Tempus Timing Signoff Solution XL	21.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (15 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_201220_QIUCwD'.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+<CMD> read_design -physical_data mac_unit.enc.dat/ mac_unit
+# Tempus Timing Signoff Solution 21.18-s100_1
+# read_design
+#  -physical_data 1
+#  dir mac_unit.enc.dat/ mac_unit
+Set Default Input Pin Transition as 0.1 ps.
+Loading design 'mac_unit' saved by 'Innovus' '21.15-s110_1' on 'Wed Oct 21 14:17:05 2026'.
+#% Begin Load MMMC data ... (date=11/24 10:18:16, mem=930.0M)
+**WARN: (UI-638):	The option '-cap_table' to the command 'create_rc_corner' is ignored since it is related to the RC extraction mode which Tempus does not support. Tempus only supports the signoff QRC extraction.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+#% End Load MMMC data ... (date=11/24 10:18:16, total cpu=0:00:00.0, real=0:00:00.0, peak res=930.0M, current mem=929.9M)
+rc_corner
+
+Loading LEF file /home/kite/FYP/Pd/mac_unit.enc.dat/libs/lef/gsclib090_translated.lef ...
+**WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+**WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+rule is neither a routing layer nor a cut layer. The rule is ignored.
+Set DBUPerIGU to M2 pitch 580.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+Loading view definition file from /home/kite/FYP/Pd/mac_unit.enc.dat/viewDefinition.tcl
+Reading slow_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+Read 479 cells in library 'slow' 
+Reading fast_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+Read 479 cells in library 'fast' 
+*** End library_loading (cpu=0.01min, real=0.02min, mem=45.0M, fe_cpu=0.47min, fe_real=1.82min, fe_mem=1039.2M) ***
+#% Begin Load netlist data ... (date=11/24 10:18:17, mem=992.7M)
+*** Begin netlist parsing (mem=1039.2M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+**WARN: (EMS-62):	Message <IMPVL-159> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+Reading verilogBinary netlist '/home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1191.234M, initial mem = 481.699M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1191.2M) ***
+#% End Load netlist data ... (date=11/24 10:18:17, total cpu=0:00:00.4, real=0:00:00.0, peak res=1095.4M, current mem=1084.7M)
+Top level cell is mac_unit.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Building hierarchical netlist for Cell mac_unit ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 967 modules.
+** info: there are 946 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 1541.680M, initial mem = 481.699M) ***
+*info: set bottom ioPad orient R0
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Loading preference file /home/kite/FYP/Pd/mac_unit.enc.dat/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Tempus Timing Signoff Solution.
+**WARN: (UI-156):	preference name 'OnlyBundleNetFlight' is not supported in Tempus Timing Signoff Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for setExtractRCMode is ignored because only Quantus QRC extraction mode, that is, '-engine postRoute -effortLevel signoff' is supported in Tempus Timing Signoff Solution. To avoid this message, remove this option from your scripts.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+#WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+#WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+addRing command will ignore shorts while creating rings.
+addRing command will disallow rings to go over rows.
+addRing command will consider rows while creating rings.
+The ring targets are set to core/block ring wires.
+addStripe will allow jog to connect padcore ring and block ring.
+
+Stripes will not extend to closest target.
+When breaking rings, the power planner will consider the existence of blocks.
+addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+The entire stripe set will break at the domain if one of the nets is not in the domain.
+Stripes will not be created over regions without power planning wires.
+Offset for stripe breaking is set to 0.
+Stripes will stop at the boundary of the specified area.
+The power planner will set stripe antenna targets to none (no trimming allowed).
+Change floorplan default-technical-site to 'gsclib090site'.
+/home/kite/FYP/Pd/mac_unit.enc.dat/mmmc/modes/sdc/sdc.sdc
+Total number of combinational cells: 317
+Total number of sequential cells: 152
+Total number of tristate cells: 10
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 0
+List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+Total number of usable buffers: 16
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+Total number of usable inverters: 19
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+Total number of identified usable delay cells: 8
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+Reading floorplan file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.gz (mem = 1795.5M).
+#% Begin Load floorplan data ... (date=11/24 10:18:18, mem=1596.7M)
+*info: reset 991 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 189660 183860)
+**WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+**WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+Horizontal Layer M1 offset = 290 (derived)
+Vertical Layer M2 offset = 290 (derived)
+Start create_tracks
+Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.spr.gz (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version: 1)
+Convert 0 swires and 0 svias from compressed groups
+28 swires and 86 svias were compressed
+28 swires and 62 svias were decompressed from small or sparse groups
+Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1598.6M, current mem=1598.6M)
+There are 10 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+#% End Load floorplan data ... (date=11/24 10:18:19, total cpu=0:00:00.1, real=0:00:01.0, peak res=1612.0M, current mem=1612.0M)
+#% Begin Load SymbolTable ... (date=11/24 10:18:19, mem=1612.0M)
+#% End Load SymbolTable ... (date=11/24 10:18:19, total cpu=0:00:00.0, real=0:00:00.0, peak res=1612.5M, current mem=1612.5M)
+Loading place ...
+#% Begin Load placement data ... (date=11/24 10:18:19, mem=1612.5M)
+Reading placement file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** Checked 2 GNC rules.
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1813.5M) ***
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+Total net length = 9.924e+03 (5.030e+03 4.894e+03) (ext = 2.400e+03)
+#% End Load placement data ... (date=11/24 10:18:19, total cpu=0:00:00.0, real=0:00:00.0, peak res=1614.4M, current mem=1614.4M)
+Reading PG file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Wed Oct 21 14:17:04 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1809.5M) ***
+#% Begin Load routing data ... (date=11/24 10:18:19, mem=1614.8M)
+Reading routing file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.route.gz.
+Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026 Format: 20.1) ...
+*** Total 991 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1811.5M) ***
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+#% End Load routing data ... (date=11/24 10:18:19, total cpu=0:00:00.0, real=0:00:00.0, peak res=1616.6M, current mem=1616.6M)
+Reading property file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1814.5M) ***
+Set Default Input Pin Transition as 0.1 ps.
+Extraction setup Started 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: worst_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+ 
+ Analysis View: best_case
+    RC-Corner Name        : rc_corner
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+    RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+Initializing multi-corner resistance tables ...
+#% Begin Load power constraints ... (date=11/24 10:18:20, mem=1620.3M)
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=11/24 10:18:20, total cpu=0:00:00.0, real=0:00:00.0, peak res=1628.0M, current mem=1628.0M)
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+**WARN: (EMS-62):	Message <IMPCTE-290> has exceeded the default message display limit of 20.
+To avoid this warning, increase the display limit per unique message by
+using the set_message -limit <number> command.
+The message limit can be removed by using the set_message -no_limit command.
+Note that setting a very large number using the set_message -limit command
+or removing the message limit using the set_message -no_limit command can
+significantly increase the log file size.
+To suppress a message, use the set_message -suppress command.
+**WARN: (TCLCMD-1263):	The -frame parameter is obsolete and will be removed from the software in a future release. To ensure compatibility with future releases, remove this parameter from your scripts.
+max_delay min_delay
+#% Begin load AAE data ... (date=11/24 10:18:20, mem=1650.8M)
+AAE DB initialization (MEM=1871.51 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=11/24 10:18:20, total cpu=0:00:00.6, real=0:00:00.0, peak res=1657.0M, current mem=1657.0M)
+Restoring CCOpt config...
+  Extracting original clock gating for sys_clk...
+    clock_tree sys_clk contains 32 sinks and 0 clock gates.
+  Extracting original clock gating for sys_clk done.
+  The skew group sys_clk/sdc was created. It contains 32 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:04.2, real=0:00:06.0, peak res=1681.4M, current mem=1664.0M)
+Loading  (mac_unit)
+Traverse HInst (mac_unit)
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+**WARN: (IMPSYC-3133):	The unloadTimingCon command is not supported in the MMMC environment.
+          To modify the active set of constraints you can use one of the following means:
+          - Use the set_analysis_view command to change the set of active views.
+          - Use the update_analysis_view command to change the constraint mode associated with an active view.
+          - Use the update_constraint_mode command to change the set of SDC files pointed to be active modes.
+<CMD> read_spef mac_unit.spef
+Used active corner rc_corner for reading SPEF file as option '-rc_corner <cornerName>' is not specified in MMMC mode.
+
+SPEF files for RC Corner rc_corner:
+Top-level spef file 'mac_unit.spef'.
+Start spef parsing (MEM=1873.51).
+SPEF file mac_unit.spef.
+Number of Resistors     : 12293
+Number of Ground Caps   : 9556
+Number of Coupling Caps : 0
+
+End spef parsing (MEM=1887.51 CPU=0:00:00.1 REAL=0:00:00.0).
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+<CMD> read_sdf mac_unit.sdf
+**WARN: (TCLCMD-1234):	In multi-mode, multi-corner analysis mode, you should include the -view option with the read_sdf command to annotate the SDF file to specific view(s). Without the -view option, the SDF file will only be annotated to the current default view.
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Start delay calculation (fullDC) (1 T). (MEM=2053.48)
+/home/kite/FYP/Pd/mac_unit.enc.dat/mmmc/modes/sdc/sdc.sdc
+End delay calculation. (MEM=2208.1 CPU=0:00:00.3 REAL=0:00:00.0)
+End delay calculation (fullDC). (MEM=2208.1 CPU=0:00:00.3 REAL=0:00:00.0)
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {acc_reg[26]} -cell DFFRX1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Estimated cell power/ground rail width = 0.408 um
+Resize acc_reg[26] (DFFRX2) to DFFRX1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {acc_reg[26]} -cell DFFRXL
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize acc_reg[26] (DFFRX1) to DFFRXL.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD> deselectAll
+<CMD> selectInst {acc_reg[26]}
+<CMD_INTERNAL> zoomBox 75.78700 7.26050 85.30250 11.77000
+<CMD_INTERNAL> zoomBox 78.22900 8.54900 81.81850 10.25000
+<CMD_INTERNAL> zoomBox 79.15050 9.03450 80.50450 9.67600
+<CMD_INTERNAL> zoomBox 79.49700 9.21700 80.01000 9.46000
+<CMD> deselectAll
+<CMD> selectObject Pin {acc_reg[26]/CK}
+<CMD> deselectAll
+<CMD> selectObject Pin {acc_reg[26]/CK}
+<CMD_INTERNAL> zoomBox 78.89650 8.20950 81.96650 9.66450
+<CMD_INTERNAL> fit
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7805__5122
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7584__5526_dup
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g8101__2398
+<CMD> deselectAll
+<CMD> selectInst csa_tree_ADD_TC_OP_groupi_g7818__2346
+<CMD> write_eco -format innovus -output setup.tcl
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD_INTERNAL> zoomSelected
+<CMD_INTERNAL> zoomSelected
+<CMD> all_analysis_views
+best_case worst_case
+<CMD> all_setup_analysis_views
+<CMD> all_hold_analysis_views
+<CMD> get_analysis_view $view -delay_corner
+<CMD> get_delay_corner $dc -rc_corner
+<CMD> change_cell -inst {acc_reg[26]} -cell DFFRX1
+#################################################################################
+# Design Name: mac_unit
+# Design Mode: 65nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Resize acc_reg[26] (DFFRXL) to DFFRX1.
+<CMD_INTERNAL> redraw
+<CMD> get_time_unit
+<CMD> report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+<CMD> load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+Parsing file top.mtarpt...
+<CMD> write_eco -format innovus -output hold.tcl

@@ -1,0 +1,43 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Nov 23 10:15:45 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+#@(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+#@(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+#@(#)CDS: CPE v21.15-s076
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+
+set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+suppressMessage ENCEXT-2799
+getVersion
+win
+encMessage warning 0
+encMessage debug 0
+is_common_ui_mode
+restoreDesign /home/kite/FYP/Pd/mac_unit.enc.dat mac_unit
+setDrawView fplan
+encMessage warning 1
+encMessage debug 0
+setLayerPreference stdCell -isVisible 0
+setLayerPreference stdCell -isVisible 1
+setDrawView place
+zoomBox -6.27850 24.90700 133.70450 87.00950
+zoomBox 8.41400 31.66650 127.39950 84.45350
+zoomBox 50.63900 48.79500 112.75100 76.35050
+zoomBox 76.31100 59.20100 103.87150 71.42800
+zoomBox 79.09550 60.75900 102.52200 71.15200
+zoomBox 85.24950 63.89750 99.63650 70.28000
+zoomBox 89.94300 66.27850 97.45400 69.61050
+zoomBox 92.79900 67.71750 96.13200 69.19600
+zoomBox 94.06650 68.35600 95.54550 69.01200
+fit
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix mac_unit_preCTS -outDir timingReports
+redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+timeDesign -preCTS -pathReports -drvReports -slackReports -numPaths 50 -prefix mac_unit_preCTS -outDir timingReports

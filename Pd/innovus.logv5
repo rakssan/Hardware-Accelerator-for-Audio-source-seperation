@@ -1,0 +1,508 @@
+[11/25 11:39:50      0s] 
+[11/25 11:39:50      0s] Cadence Innovus(TM) Implementation System.
+[11/25 11:39:50      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/25 11:39:50      0s] 
+[11/25 11:39:50      0s] Version:	v21.15-s110_1, built Fri Sep 23 13:08:12 PDT 2022
+[11/25 11:39:50      0s] Options:	
+[11/25 11:39:50      0s] Date:		Wed Nov 25 11:39:50 2026
+[11/25 11:39:50      0s] Host:		cad08 (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (4cores*4cpus*Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz 6144KB)
+[11/25 11:39:50      0s] OS:		Red Hat Enterprise Linux release 8.7 (Ootpa)
+[11/25 11:39:50      0s] 
+[11/25 11:39:50      0s] License:
+[11/25 11:39:50      0s] 		[11:39:50.395673] Configured Lic search path (21.01-s002): 5280@CadenceServer
+
+[11/25 11:39:50      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[11/25 11:39:50      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[11/25 11:40:06     13s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.15-s110_1 (64bit) 09/23/2022 13:08 (Linux 3.10.0-693.el7.x86_64)
+[11/25 11:40:10     16s] @(#)CDS: NanoRoute 21.15-s110_1 NR220912-2004/21_15-UB (database version 18.20.592) {superthreading v2.17}
+[11/25 11:40:10     16s] @(#)CDS: AAE 21.15-s039 (64bit) 09/23/2022 (Linux 3.10.0-693.el7.x86_64)
+[11/25 11:40:10     16s] @(#)CDS: CTE 21.15-s038_1 () Sep 20 2022 11:42:13 ( )
+[11/25 11:40:10     16s] @(#)CDS: SYNTECH 21.15-s012_1 () Sep  5 2022 10:25:51 ( )
+[11/25 11:40:10     16s] @(#)CDS: CPE v21.15-s076
+[11/25 11:40:10     16s] @(#)CDS: IQuantus/TQuantus 21.1.1-s867 (64bit) Sun Jun 26 22:12:54 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[11/25 11:40:10     16s] @(#)CDS: OA 22.60-p076 Wed May 18 13:45:29 2022
+[11/25 11:40:10     16s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[11/25 11:40:10     16s] @(#)CDS: RCDB 11.15.0
+[11/25 11:40:10     16s] @(#)CDS: STYLUS 21.12-s013_1 (08/15/2022 08:25 PDT)
+[11/25 11:40:10     16s] @(#)CDS: SystemPlanner-21.15Rel-8720 (21.15) (2022-08-22 18:31:54+0800)
+[11/25 11:40:10     16s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_69829_cad08_kite_NPud8D.
+
+[11/25 11:40:10     16s] Change the soft stacksize limit to 0.2%RAM (15 mbytes). Set global soft_stack_size_limit to change the value.
+[11/25 11:40:13     18s] 
+[11/25 11:40:13     18s] **INFO:  MMMC transition support version v31-84 
+[11/25 11:40:13     18s] 
+[11/25 11:40:13     18s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[11/25 11:40:13     18s] <CMD> suppressMessage ENCEXT-2799
+[11/25 11:40:13     18s] <CMD> getVersion
+[11/25 11:40:13     18s] [INFO] Loading PVS 22.20 fill procedures
+[11/25 11:40:14     18s] <CMD> win
+[11/25 11:40:25     20s] <CMD> encMessage warning 0
+[11/25 11:40:25     20s] Suppress "**WARN ..." messages.
+[11/25 11:40:25     20s] <CMD> encMessage debug 0
+[11/25 11:40:25     20s] <CMD> is_common_ui_mode
+[11/25 11:40:25     20s] <CMD> restoreDesign /home/kite/FYP/Pd/mac_unit.enc.dat mac_unit
+[11/25 11:40:25     20s] #% Begin load design ... (date=11/25 11:40:25, mem=1007.7M)
+[11/25 11:40:25     20s] Set Default Input Pin Transition as 0.1 ps.
+[11/25 11:40:26     20s] Loading design 'mac_unit' saved by 'Innovus' '21.15-s110_1' on 'Wed Oct 21 14:17:05 2026'.
+[11/25 11:40:26     20s] % Begin Load MMMC data ... (date=11/25 11:40:26, mem=1010.1M)
+[11/25 11:40:26     20s] % End Load MMMC data ... (date=11/25 11:40:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=1010.6M, current mem=1010.6M)
+[11/25 11:40:26     20s] 
+[11/25 11:40:26     20s] Loading LEF file /home/kite/FYP/Pd/mac_unit.enc.dat/libs/lef/gsclib090_translated.lef ...
+[11/25 11:40:26     20s] **WARN: (IMPLF-105):	The layer 'Oxide' specified in SAMENET spacing
+[11/25 11:40:26     20s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[11/25 11:40:26     20s] **WARN: (IMPLF-105):	The layer 'Poly' specified in SAMENET spacing
+[11/25 11:40:26     20s] rule is neither a routing layer nor a cut layer. The rule is ignored.
+[11/25 11:40:26     20s] Set DBUPerIGU to M2 pitch 580.
+[11/25 11:40:26     21s] **WARN: (IMPLF-200):	Pin 'A' in macro 'ANTENNA' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[11/25 11:40:26     21s] Type 'man IMPLF-200' for more detail.
+[11/25 11:40:26     21s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[11/25 11:40:26     21s] Loading view definition file from /home/kite/FYP/Pd/mac_unit.enc.dat/viewDefinition.tcl
+[11/25 11:40:26     21s] Reading slow_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib' ...
+[11/25 11:40:27     21s] Read 479 cells in library 'slow' 
+[11/25 11:40:27     21s] Reading fast_lib timing library '/home/install/FOUNDRY/digital/90nm/dig/lib/fast.lib' ...
+[11/25 11:40:27     21s] Read 479 cells in library 'fast' 
+[11/25 11:40:27     21s] Ending "PreSetAnalysisView" (total cpu=0:00:00.9, real=0:00:01.0, peak res=1089.7M, current mem=1030.5M)
+[11/25 11:40:27     21s] *** End library_loading (cpu=0.01min, real=0.02min, mem=31.0M, fe_cpu=0.36min, fe_real=0.62min, fe_mem=1054.4M) ***
+[11/25 11:40:27     21s] % Begin Load netlist data ... (date=11/25 11:40:27, mem=1030.5M)
+[11/25 11:40:27     21s] *** Begin netlist parsing (mem=1054.4M) ***
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR3X1' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X4' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X2' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XOR2X1' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR3X1' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2XL' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'XNOR2X4' is defined in LEF but not in the timing library.
+[11/25 11:40:27     21s] Type 'man IMPVL-159' for more detail.
+[11/25 11:40:27     21s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[11/25 11:40:27     21s] To increase the message display limit, refer to the product command reference manual.
+[11/25 11:40:27     21s] Created 479 new cells from 2 timing libraries.
+[11/25 11:40:27     21s] Reading netlist ...
+[11/25 11:40:27     21s] Backslashed names will retain backslash and a trailing blank character.
+[11/25 11:40:27     21s] Reading verilogBinary netlist '/home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.v.bin'
+[11/25 11:40:27     21s] 
+[11/25 11:40:27     21s] *** Memory Usage v#1 (Current mem = 1061.387M, initial mem = 483.863M) ***
+[11/25 11:40:27     21s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1061.4M) ***
+[11/25 11:40:27     21s] % End Load netlist data ... (date=11/25 11:40:27, total cpu=0:00:00.0, real=0:00:00.0, peak res=1044.9M, current mem=1044.9M)
+[11/25 11:40:27     21s] Top level cell is mac_unit.
+[11/25 11:40:27     22s] Hooked 958 DB cells to tlib cells.
+[11/25 11:40:27     22s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1054.5M, current mem=1054.5M)
+[11/25 11:40:27     22s] Starting recursive module instantiation check.
+[11/25 11:40:27     22s] No recursion found.
+[11/25 11:40:27     22s] Building hierarchical netlist for Cell mac_unit ...
+[11/25 11:40:27     22s] *** Netlist is unique.
+[11/25 11:40:27     22s] Setting Std. cell height to 5220 DBU (smallest netlist inst).
+[11/25 11:40:27     22s] ** info: there are 967 modules.
+[11/25 11:40:27     22s] ** info: there are 946 stdCell insts.
+[11/25 11:40:27     22s] 
+[11/25 11:40:27     22s] *** Memory Usage v#1 (Current mem = 1107.801M, initial mem = 483.863M) ***
+[11/25 11:40:27     22s] *info: set bottom ioPad orient R0
+[11/25 11:40:27     22s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/25 11:40:27     22s] Type 'man IMPFP-3961' for more detail.
+[11/25 11:40:27     22s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/25 11:40:27     22s] Type 'man IMPFP-3961' for more detail.
+[11/25 11:40:27     22s] Horizontal Layer M1 offset = 290 (derived)
+[11/25 11:40:27     22s] Vertical Layer M2 offset = 290 (derived)
+[11/25 11:40:27     22s] Start create_tracks
+[11/25 11:40:27     22s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[11/25 11:40:27     22s] Loading preference file /home/kite/FYP/Pd/mac_unit.enc.dat/gui.pref.tcl ...
+[11/25 11:40:27     22s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[11/25 11:40:27     22s] Type 'man IMPOPT-3602' for more detail.
+[11/25 11:40:27     22s] Effort level <high> specified for reg2reg path_group
+[11/25 11:40:27     22s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[11/25 11:40:27     22s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[11/25 11:40:28     22s] addRing command will ignore shorts while creating rings.
+[11/25 11:40:28     22s] addRing command will disallow rings to go over rows.
+[11/25 11:40:28     22s] addRing command will consider rows while creating rings.
+[11/25 11:40:28     22s] The ring targets are set to core/block ring wires.
+[11/25 11:40:28     22s] addStripe will allow jog to connect padcore ring and block ring.
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] Stripes will not extend to closest target.
+[11/25 11:40:28     22s] When breaking rings, the power planner will consider the existence of blocks.
+[11/25 11:40:28     22s] addStripe will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[11/25 11:40:28     22s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[11/25 11:40:28     22s] Stripes will not be created over regions without power planning wires.
+[11/25 11:40:28     22s] Offset for stripe breaking is set to 0.
+[11/25 11:40:28     22s] Stripes will stop at the boundary of the specified area.
+[11/25 11:40:28     22s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[11/25 11:40:28     22s] Change floorplan default-technical-site to 'gsclib090site'.
+[11/25 11:40:28     22s] Extraction setup Delayed 
+[11/25 11:40:28     22s] *Info: initialize multi-corner CTS.
+[11/25 11:40:28     22s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1322.2M, current mem=1080.2M)
+[11/25 11:40:28     22s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/25 11:40:28     22s] Summary for sequential cells identification: 
+[11/25 11:40:28     22s]   Identified SBFF number: 112
+[11/25 11:40:28     22s]   Identified MBFF number: 0
+[11/25 11:40:28     22s]   Identified SB Latch number: 0
+[11/25 11:40:28     22s]   Identified MB Latch number: 0
+[11/25 11:40:28     22s]   Not identified SBFF number: 8
+[11/25 11:40:28     22s]   Not identified MBFF number: 0
+[11/25 11:40:28     22s]   Not identified SB Latch number: 0
+[11/25 11:40:28     22s]   Not identified MB Latch number: 0
+[11/25 11:40:28     22s]   Number of sequential cells which are not FFs: 32
+[11/25 11:40:28     22s] Total number of combinational cells: 317
+[11/25 11:40:28     22s] Total number of sequential cells: 152
+[11/25 11:40:28     22s] Total number of tristate cells: 10
+[11/25 11:40:28     22s] Total number of level shifter cells: 0
+[11/25 11:40:28     22s] Total number of power gating cells: 0
+[11/25 11:40:28     22s] Total number of isolation cells: 0
+[11/25 11:40:28     22s] Total number of power switch cells: 0
+[11/25 11:40:28     22s] Total number of pulse generator cells: 0
+[11/25 11:40:28     22s] Total number of always on buffers: 0
+[11/25 11:40:28     22s] Total number of retention cells: 0
+[11/25 11:40:28     22s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[11/25 11:40:28     22s] Total number of usable buffers: 16
+[11/25 11:40:28     22s] List of unusable buffers:
+[11/25 11:40:28     22s] Total number of unusable buffers: 0
+[11/25 11:40:28     22s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[11/25 11:40:28     22s] Total number of usable inverters: 19
+[11/25 11:40:28     22s] List of unusable inverters:
+[11/25 11:40:28     22s] Total number of unusable inverters: 0
+[11/25 11:40:28     22s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[11/25 11:40:28     22s] Total number of identified usable delay cells: 8
+[11/25 11:40:28     22s] List of identified unusable delay cells:
+[11/25 11:40:28     22s] Total number of identified unusable delay cells: 0
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Deleting Cell Server Begin ...
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Deleting Cell Server End ...
+[11/25 11:40:28     22s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1330.7M, current mem=1330.7M)
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/25 11:40:28     22s] Summary for sequential cells identification: 
+[11/25 11:40:28     22s]   Identified SBFF number: 112
+[11/25 11:40:28     22s]   Identified MBFF number: 0
+[11/25 11:40:28     22s]   Identified SB Latch number: 0
+[11/25 11:40:28     22s]   Identified MB Latch number: 0
+[11/25 11:40:28     22s]   Not identified SBFF number: 8
+[11/25 11:40:28     22s]   Not identified MBFF number: 0
+[11/25 11:40:28     22s]   Not identified SB Latch number: 0
+[11/25 11:40:28     22s]   Not identified MB Latch number: 0
+[11/25 11:40:28     22s]   Number of sequential cells which are not FFs: 32
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] Trim Metal Layers:
+[11/25 11:40:28     22s]  Visiting view : worst_case
+[11/25 11:40:28     22s]    : PowerDomain = none : Weighted F : unweighted  = 35.90 (1.000) with rcCorner = 0
+[11/25 11:40:28     22s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[11/25 11:40:28     22s]  Visiting view : best_case
+[11/25 11:40:28     22s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[11/25 11:40:28     22s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Deleting Cell Server Begin ...
+[11/25 11:40:28     22s] 
+[11/25 11:40:28     22s] TimeStamp Deleting Cell Server End ...
+[11/25 11:40:28     22s] Reading floorplan file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.gz (mem = 1358.2M).
+[11/25 11:40:28     22s] % Begin Load floorplan data ... (date=11/25 11:40:28, mem=1332.7M)
+[11/25 11:40:28     22s] *info: reset 991 existing net BottomPreferredLayer and AvoidDetour
+[11/25 11:40:28     22s] Deleting old partition specification.
+[11/25 11:40:28     22s] Set FPlanBox to (0 0 189660 183860)
+[11/25 11:40:28     22s] **WARN: (IMPFP-3961):	The techSite 'pad' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/25 11:40:28     22s] Type 'man IMPFP-3961' for more detail.
+[11/25 11:40:28     22s] **WARN: (IMPFP-3961):	The techSite 'corner' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[11/25 11:40:28     22s] Type 'man IMPFP-3961' for more detail.
+[11/25 11:40:28     22s] Horizontal Layer M1 offset = 290 (derived)
+[11/25 11:40:28     22s] Vertical Layer M2 offset = 290 (derived)
+[11/25 11:40:28     22s] Start create_tracks
+[11/25 11:40:28     22s] Generated pitch 0.29 in Metal8 is different from 0.87 defined in technology file in unpreferred direction.
+[11/25 11:40:28     22s]  ... processed partition successfully.
+[11/25 11:40:28     22s] Reading binary special route file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.fp.spr.gz (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version: 1)
+[11/25 11:40:28     22s] Convert 0 swires and 0 svias from compressed groups
+[11/25 11:40:28     22s] 28 swires and 86 svias were compressed
+[11/25 11:40:28     22s] 28 swires and 62 svias were decompressed from small or sparse groups
+[11/25 11:40:28     22s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1332.7M, current mem=1332.7M)
+[11/25 11:40:28     22s] There are 10 nets with avoidDetour being set
+[11/25 11:40:28     22s] Extracting standard cell pins and blockage ...... 
+[11/25 11:40:28     22s] Pin and blockage extraction finished
+[11/25 11:40:28     22s] % End Load floorplan data ... (date=11/25 11:40:28, total cpu=0:00:00.1, real=0:00:00.0, peak res=1335.4M, current mem=1335.4M)
+[11/25 11:40:28     22s] Reading congestion map file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.route.congmap.gz ...
+[11/25 11:40:28     22s] % Begin Load SymbolTable ... (date=11/25 11:40:28, mem=1335.7M)
+[11/25 11:40:28     22s] routingBox: (0 0) (189660 183860)
+[11/25 11:40:28     22s] coreBox:    (16240 16240) (173420 167620)
+[11/25 11:40:28     22s] Un-suppress "**WARN ..." messages.
+[11/25 11:40:29     22s] % End Load SymbolTable ... (date=11/25 11:40:28, total cpu=0:00:00.0, real=0:00:01.0, peak res=1336.7M, current mem=1336.7M)
+[11/25 11:40:29     22s] Loading place ...
+[11/25 11:40:29     22s] % Begin Load placement data ... (date=11/25 11:40:29, mem=1336.7M)
+[11/25 11:40:29     22s] Reading placement file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.place.gz.
+[11/25 11:40:29     22s] ** Reading stdCellPlacement_binary (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version# 2) ...
+[11/25 11:40:29     22s] Read Views for adaptive view pruning ...
+[11/25 11:40:29     22s] Read 0 views from Binary DB for adaptive view pruning
+[11/25 11:40:29     22s] *** Checked 2 GNC rules.
+[11/25 11:40:29     22s] *** applyConnectGlobalNets disabled.
+[11/25 11:40:29     22s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1359.2M) ***
+[11/25 11:40:29     22s] Total net length = 9.924e+03 (5.030e+03 4.894e+03) (ext = 2.400e+03)
+[11/25 11:40:29     22s] % End Load placement data ... (date=11/25 11:40:29, total cpu=0:00:00.0, real=0:00:00.0, peak res=1337.9M, current mem=1337.9M)
+[11/25 11:40:29     22s] Reading PG file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.pg.gz, version#2, (Created by Innovus v21.15-s110_1 on       Wed Oct 21 14:17:04 2026)
+[11/25 11:40:29     22s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1355.2M) ***
+[11/25 11:40:29     22s] % Begin Load routing data ... (date=11/25 11:40:29, mem=1338.3M)
+[11/25 11:40:29     22s] Reading routing file - /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.route.gz.
+[11/25 11:40:29     22s] Reading Innovus routing data (Created by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026 Format: 20.1) ...
+[11/25 11:40:29     22s] *** Total 991 nets are successfully restored.
+[11/25 11:40:29     22s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1357.2M) ***
+[11/25 11:40:29     22s] % End Load routing data ... (date=11/25 11:40:29, total cpu=0:00:00.0, real=0:00:00.0, peak res=1340.7M, current mem=1339.8M)
+[11/25 11:40:29     22s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[11/25 11:40:29     22s] Reading property file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.prop
+[11/25 11:40:29     22s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1361.2M) ***
+[11/25 11:40:29     22s] Reading dirtyarea snapshot file /home/kite/FYP/Pd/mac_unit.enc.dat/mac_unit.db.da.gz (Create by Innovus v21.15-s110_1 on Wed Oct 21 14:17:04 2026, version: 4).
+[11/25 11:40:29     22s] Set Default Input Pin Transition as 0.1 ps.
+[11/25 11:40:30     23s] eee: readRCCornerMetaData, file read unsuccessful: /home/kite/FYP/Pd/mac_unit.enc.dat/extraction/extractionMetaData.gz
+[11/25 11:40:30     23s] Extraction setup Started 
+[11/25 11:40:30     23s] 
+[11/25 11:40:30     23s] Trim Metal Layers:
+[11/25 11:40:30     23s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[11/25 11:40:30     23s] **WARN: (IMPEXT-6202):	In addition to the technology file, the capacitance table file is specified for all the RC corners. If the technology file  is already specified for all the RC corners, the capacitance table file is not required for preRoute and postRoute extraction. In a new session, the capacitance table files can be removed from the create_rc_corner command to enable the technology file to be used for preRoute and postRoute (effort level medium/high/signoff) extraction engines.
+[11/25 11:40:30     23s] Type 'man IMPEXT-6202' for more detail.
+[11/25 11:40:30     23s] Reading Capacitance Table File /home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl ...
+[11/25 11:40:30     23s] Cap table was created using Encounter 05.20-s112_1.
+[11/25 11:40:30     23s] Process name: gpdk090_9l.
+[11/25 11:40:30     23s] Importing multi-corner RC tables ... 
+[11/25 11:40:30     23s] Summary of Active RC-Corners : 
+[11/25 11:40:30     23s]  
+[11/25 11:40:30     23s]  Analysis View: worst_case
+[11/25 11:40:30     23s]     RC-Corner Name        : rc_corner
+[11/25 11:40:30     23s]     RC-Corner Index       : 0
+[11/25 11:40:30     23s]     RC-Corner Temperature : 25 Celsius
+[11/25 11:40:30     23s]     RC-Corner Cap Table   : '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[11/25 11:40:30     23s]     RC-Corner PreRoute Res Factor         : 1
+[11/25 11:40:30     23s]     RC-Corner PreRoute Cap Factor         : 1
+[11/25 11:40:30     23s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/25 11:40:30     23s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/25 11:40:30     23s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/25 11:40:30     23s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/25 11:40:30     23s]     RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[11/25 11:40:30     23s]  
+[11/25 11:40:30     23s]  Analysis View: best_case
+[11/25 11:40:30     23s]     RC-Corner Name        : rc_corner
+[11/25 11:40:30     23s]     RC-Corner Index       : 0
+[11/25 11:40:30     23s]     RC-Corner Temperature : 25 Celsius
+[11/25 11:40:30     23s]     RC-Corner Cap Table   : '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/gpdk090.lef.extended.CapTbl'
+[11/25 11:40:30     23s]     RC-Corner PreRoute Res Factor         : 1
+[11/25 11:40:30     23s]     RC-Corner PreRoute Cap Factor         : 1
+[11/25 11:40:30     23s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/25 11:40:30     23s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/25 11:40:30     23s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/25 11:40:30     23s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/25 11:40:30     23s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/25 11:40:30     23s]     RC-Corner Technology file: '/home/kite/FYP/Pd/mac_unit.enc.dat/libs/mmmc/rc_corner/gpdk090_9l.tch'
+[11/25 11:40:30     23s] 
+[11/25 11:40:30     23s] Trim Metal Layers:
+[11/25 11:40:30     23s] LayerId::1 widthSet size::4
+[11/25 11:40:30     23s] LayerId::2 widthSet size::4
+[11/25 11:40:30     23s] LayerId::3 widthSet size::4
+[11/25 11:40:30     23s] LayerId::4 widthSet size::4
+[11/25 11:40:30     23s] LayerId::5 widthSet size::4
+[11/25 11:40:30     23s] LayerId::6 widthSet size::4
+[11/25 11:40:30     23s] LayerId::7 widthSet size::4
+[11/25 11:40:30     23s] LayerId::8 widthSet size::4
+[11/25 11:40:30     23s] LayerId::9 widthSet size::3
+[11/25 11:40:30     23s] Updating RC grid for preRoute extraction ...
+[11/25 11:40:30     23s] eee: pegSigSF::1.070000
+[11/25 11:40:30     23s] Initializing multi-corner capacitance tables ... 
+[11/25 11:40:30     23s] Initializing multi-corner resistance tables ...
+[11/25 11:40:30     23s] eee: l::1 avDens::0.090523 usedTrk::130.353659 availTrk::1440.000000 sigTrk::130.353659
+[11/25 11:40:30     23s] eee: l::2 avDens::0.143400 usedTrk::206.496113 availTrk::1440.000000 sigTrk::206.496113
+[11/25 11:40:30     23s] eee: l::3 avDens::0.145434 usedTrk::209.424922 availTrk::1440.000000 sigTrk::209.424922
+[11/25 11:40:30     23s] eee: l::4 avDens::0.047184 usedTrk::67.945250 availTrk::1440.000000 sigTrk::67.945250
+[11/25 11:40:30     23s] eee: l::5 avDens::0.009747 usedTrk::6.140671 availTrk::630.000000 sigTrk::6.140671
+[11/25 11:40:30     23s] eee: l::6 avDens::0.005646 usedTrk::2.032739 availTrk::360.000000 sigTrk::2.032739
+[11/25 11:40:30     23s] eee: l::7 avDens::0.009811 usedTrk::1.765958 availTrk::180.000000 sigTrk::1.765958
+[11/25 11:40:30     23s] eee: l::8 avDens::0.096514 usedTrk::46.326629 availTrk::480.000000 sigTrk::46.326629
+[11/25 11:40:30     23s] eee: l::9 avDens::0.102499 usedTrk::49.199693 availTrk::480.000000 sigTrk::49.199693
+[11/25 11:40:30     23s] {RT rc_corner 0 9 9 {8 0} 1}
+[11/25 11:40:30     23s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.232923 uaWl=1.000000 uaWlH=0.150335 aWlH=0.000000 lMod=0 pMax=0.814200 pMod=83 wcR=0.700000 newSi=0.001600 wHLS=1.750000 siPrev=0 viaL=0.000000
+[11/25 11:40:30     23s] Start generating vias ..
+[11/25 11:40:30     23s] #create default rule from bind_ndr_rule rule=0x7f4b36fd5d40 0x7f4b1bc56ff0
+[11/25 11:40:30     23s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[11/25 11:40:30     23s] #Skip building auto via since it is not turned on.
+[11/25 11:40:30     23s] Extracting standard cell pins and blockage ...... 
+[11/25 11:40:30     23s] Pin and blockage extraction finished
+[11/25 11:40:30     23s] Via generation completed.
+[11/25 11:40:30     23s] % Begin Load power constraints ... (date=11/25 11:40:30, mem=1355.4M)
+[11/25 11:40:30     23s] % End Load power constraints ... (date=11/25 11:40:30, total cpu=0:00:00.0, real=0:00:00.0, peak res=1362.5M, current mem=1362.5M)
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (IMPCTE-290):	Could not locate cell BUFX4 in any library for view best_case.
+[11/25 11:40:30     23s] Type 'man IMPCTE-290' for more detail.
+[11/25 11:40:30     23s] **WARN: (EMS-27):	Message (IMPCTE-290) has exceeded the current message display limit of 20.
+[11/25 11:40:30     23s] To increase the message display limit, refer to the product command reference manual.
+[11/25 11:40:30     23s] % Begin load AAE data ... (date=11/25 11:40:30, mem=1384.8M)
+[11/25 11:40:31     23s] AAE DB initialization (MEM=1425.24 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/25 11:40:31     23s] % End load AAE data ... (date=11/25 11:40:31, total cpu=0:00:00.6, real=0:00:01.0, peak res=1391.3M, current mem=1391.3M)
+[11/25 11:40:31     23s] Restoring CCOpt config...
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/25 11:40:31     23s] Summary for sequential cells identification: 
+[11/25 11:40:31     23s]   Identified SBFF number: 112
+[11/25 11:40:31     23s]   Identified MBFF number: 0
+[11/25 11:40:31     23s]   Identified SB Latch number: 0
+[11/25 11:40:31     23s]   Identified MB Latch number: 0
+[11/25 11:40:31     23s]   Not identified SBFF number: 8
+[11/25 11:40:31     23s]   Not identified MBFF number: 0
+[11/25 11:40:31     23s]   Not identified SB Latch number: 0
+[11/25 11:40:31     23s]   Not identified MB Latch number: 0
+[11/25 11:40:31     23s]   Number of sequential cells which are not FFs: 32
+[11/25 11:40:31     23s]  Visiting view : worst_case
+[11/25 11:40:31     23s]    : PowerDomain = none : Weighted F : unweighted  = 36.00 (1.000) with rcCorner = 0
+[11/25 11:40:31     23s]    : PowerDomain = none : Weighted F : unweighted  = 33.00 (1.000) with rcCorner = -1
+[11/25 11:40:31     23s]  Visiting view : best_case
+[11/25 11:40:31     23s]    : PowerDomain = none : Weighted F : unweighted  = 12.10 (1.000) with rcCorner = 0
+[11/25 11:40:31     23s]    : PowerDomain = none : Weighted F : unweighted  = 11.00 (1.000) with rcCorner = -1
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/25 11:40:31     23s]   Extracting original clock gating for sys_clk...
+[11/25 11:40:31     23s]     clock_tree sys_clk contains 32 sinks and 0 clock gates.
+[11/25 11:40:31     23s]   Extracting original clock gating for sys_clk done.
+[11/25 11:40:31     23s]   The skew group sys_clk/sdc was created. It contains 32 sinks and 1 sources.
+[11/25 11:40:31     23s] Restoring CCOpt config done.
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Deleting Cell Server Begin ...
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Deleting Cell Server End ...
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/25 11:40:31     23s] Summary for sequential cells identification: 
+[11/25 11:40:31     23s]   Identified SBFF number: 112
+[11/25 11:40:31     23s]   Identified MBFF number: 0
+[11/25 11:40:31     23s]   Identified SB Latch number: 0
+[11/25 11:40:31     23s]   Identified MB Latch number: 0
+[11/25 11:40:31     23s]   Not identified SBFF number: 8
+[11/25 11:40:31     23s]   Not identified MBFF number: 0
+[11/25 11:40:31     23s]   Not identified SB Latch number: 0
+[11/25 11:40:31     23s]   Not identified MB Latch number: 0
+[11/25 11:40:31     23s]   Number of sequential cells which are not FFs: 32
+[11/25 11:40:31     23s] Total number of combinational cells: 317
+[11/25 11:40:31     23s] Total number of sequential cells: 152
+[11/25 11:40:31     23s] Total number of tristate cells: 10
+[11/25 11:40:31     23s] Total number of level shifter cells: 0
+[11/25 11:40:31     23s] Total number of power gating cells: 0
+[11/25 11:40:31     23s] Total number of isolation cells: 0
+[11/25 11:40:31     23s] Total number of power switch cells: 0
+[11/25 11:40:31     23s] Total number of pulse generator cells: 0
+[11/25 11:40:31     23s] Total number of always on buffers: 0
+[11/25 11:40:31     23s] Total number of retention cells: 0
+[11/25 11:40:31     23s] List of usable buffers: BUFX2 BUFX12 BUFX16 BUFX20 CLKBUFX2 BUFX3 BUFX4 BUFX6 BUFX8 CLKBUFX12 CLKBUFX16 CLKBUFX20 CLKBUFX3 CLKBUFX4 CLKBUFX6 CLKBUFX8
+[11/25 11:40:31     23s] Total number of usable buffers: 16
+[11/25 11:40:31     23s] List of unusable buffers:
+[11/25 11:40:31     23s] Total number of unusable buffers: 0
+[11/25 11:40:31     23s] List of usable inverters: CLKINVX1 CLKINVX2 CLKINVX12 CLKINVX16 CLKINVX20 CLKINVX3 CLKINVX4 CLKINVX6 CLKINVX8 INVX1 INVX2 INVX12 INVX16 INVX20 INVXL INVX3 INVX4 INVX6 INVX8
+[11/25 11:40:31     23s] Total number of usable inverters: 19
+[11/25 11:40:31     23s] List of unusable inverters:
+[11/25 11:40:31     23s] Total number of unusable inverters: 0
+[11/25 11:40:31     23s] List of identified usable delay cells: DLY1X1 DLY1X4 DLY2X1 DLY2X4 DLY3X1 DLY3X4 DLY4X1 DLY4X4
+[11/25 11:40:31     23s] Total number of identified usable delay cells: 8
+[11/25 11:40:31     23s] List of identified unusable delay cells:
+[11/25 11:40:31     23s] Total number of identified unusable delay cells: 0
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Deleting Cell Server Begin ...
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] TimeStamp Deleting Cell Server End ...
+[11/25 11:40:31     23s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[11/25 11:40:31     23s] timing_enable_separate_device_slew_effect_sensitivities
+[11/25 11:40:31     23s] #% End load design ... (date=11/25 11:40:31, total cpu=0:00:03.6, real=0:00:06.0, peak res=1415.3M, current mem=1396.9M)
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] *** Summary of all messages that are not suppressed in this session:
+[11/25 11:40:31     23s] Severity  ID               Count  Summary                                  
+[11/25 11:40:31     23s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/25 11:40:31     23s] WARNING   IMPLF-105            2  The layer '%s' specified in SAMENET spac...
+[11/25 11:40:31     23s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[11/25 11:40:31     23s] WARNING   IMPEXT-6202          1  In addition to the technology file, the ...
+[11/25 11:40:31     23s] WARNING   IMPVL-159          958  Pin '%s' of cell '%s' is defined in LEF ...
+[11/25 11:40:31     23s] WARNING   IMPOPT-3602          1  The specified path group name %s is not ...
+[11/25 11:40:31     23s] WARNING   IMPCTE-290         152  Could not locate cell %s in any library ...
+[11/25 11:40:31     23s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[11/25 11:40:31     23s] *** Message Summary: 1120 warning(s), 0 error(s)
+[11/25 11:40:31     23s] 
+[11/25 11:40:31     23s] <CMD> setDrawView fplan
+[11/25 11:40:31     23s] <CMD> encMessage warning 1
+[11/25 11:40:31     23s] <CMD> encMessage debug 0
+[11/25 11:40:33     24s] <CMD> setDrawView place
+[11/25 11:40:47     26s] <CMD> streamOut /home/kite/FYP/Pd/PVC_RUN/DRC/mac_unit_out.gds -mapFile /home/kite/FYP/Pd/PVC_RUN/DRC/mac_unit.lmap -merge { } -stripes 1 -units 2000 -mode ALL
+[11/25 11:40:47     26s] **WARN: (IMPTCM-125):	Option "-stripes" for command streamOut is obsolete and will be ignored. It no longer has any effect and should be removed from your script.
+[11/25 11:40:47     26s] **ERROR: (IMPOGDS-58):	No merge file specified with '-merge' option
+
+[11/25 11:40:59     27s] child process exited abnormally
+[11/25 11:41:03     28s] invalid command name "1-9"

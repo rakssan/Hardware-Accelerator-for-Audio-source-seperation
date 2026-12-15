@@ -1,0 +1,18 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Cell Tree" output text /home/kite/FYP/Pd/PVC_RUN/DRC/cell_tree.txt
+"PVS Job Mode" internal none drc
+"Rule File" input text /home/kite/FYP/Pd/PVC_RUN/DRC/.technology.rul
+"Layout GDSII" input none /home/kite/FYP/Pd/PVC_RUN/DRC/mac_unit.gds.gz
+"DRC Summary" output text /home/kite/FYP/Pd/PVC_RUN/DRC/mac_unit.sum
+"ASCII DRC Report Database" output rdb /home/kite/FYP/Pd/PVC_RUN/DRC/mac_unit.drc_errors.ascii
+"Run Directory" internal none /home/kite/FYP/Pd/PVC_RUN/DRC/
+"UI Data" internal none ENABLED
+"PVS Mode Info" internal none PNEMDIMCCBLAJACLMHEPCOHIJDFDPHHI
+"Report MaxResults" internal none 1000
+"PVS Version" internal none 22.20-p031
+"Binary Name" internal none pvs
+"PVS Build Date" internal none "Thu Nov 17 19:06:38 PST 2022"
+"PVS Job Time" internal none 1795586159

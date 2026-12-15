@@ -1,0 +1,141 @@
+//----------------------------------------------------------------------------------------------------------------------------------------------------------------
+// Cadence(R) Modus(TM) DFT Software Solution, Version 20.12-s002_1, built Feb 26 2021 (linux26_64) 
+// This file was created on..............November 24, 2026 at 11:36:03
+// The date time stamp for the TBDbin file TBDbin.FULLSCAN.mac_unit_atpg;  20261124060600 
+//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+//   Total    Relative   Relative     Test      CPP       Pattern                    Event                                          Cycle    Scan      Relative   Measure
+//   Cycle    Cycle      Simulation   Sequence  Test      Odometer                   Type                                           Offset   Length    Scan       Event  
+//   Count    Count      Time (ns)    Number    Number                                                                                                 Number            
+//--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+// The vector file output name:  VER.FULLSCAN.mac_unit_atpg.data.scan.ex1.ts1.verilog
+         3         3          160         1         2    1.1.1.2.1.1                Scan_Load - Shift                                   0       32         1        N 
+        34        34         2720         1         2    1.1.1.2.1.1                end_of_Scan_Load                                   31        0         1        N 
+        36        36         2800         1         2    1.1.1.2.1.2                Scan_Unload - Shift                                 0       32         2        N 
+        67        67         5360         1         2    1.1.1.2.1.2                end_of_Scan_Unload                                 31        0         2        Y 
+// The vector file output name:  VER.FULLSCAN.mac_unit_atpg.data.logic.ex1.ts2.verilog
+        71         3          160         2         4    1.2.1.2.1.1                Scan_Load - Shift                                   0       32         1        N 
+       102        34         2720         2         4    1.2.1.2.1.1                end_of_Scan_Load                                   31        0         1        N 
+       105        37         2880         2         4    1.2.1.2.1.4                Scan_Unload - Shift - Overlap                       0       32         2        Y 
+       105        37         2880         3         5    1.2.1.3.1.1                Scan_Load - Shift - Overlap                         0       32         2        N 
+       136        68         5440         3         5    1.2.1.3.1.1                end_of_Scan_Load - Overlap                         31        0         2        Y 
+       137        69         5440         3         5    1.2.1.3.1.4                Measure_PO                                          0        1         2        Y 
+       139        71         5600         3         5    1.2.1.3.1.5                Scan_Unload - Shift - Overlap                       0       32         3        Y 
+       139        71         5600         4         6    1.2.1.3.2.1                Scan_Load - Shift - Overlap                         0       32         3        N 
+       170       102         8160         4         6    1.2.1.3.2.1                end_of_Scan_Load - Overlap                         31        0         3        Y 
+       171       103         8160         4         6    1.2.1.3.2.4                Measure_PO                                          0        1         3        Y 
+       173       105         8320         4         6    1.2.1.3.2.5                Scan_Unload - Shift - Overlap                       0       32         4        Y 
+       173       105         8320         5         7    1.2.1.3.3.1                Scan_Load - Shift - Overlap                         0       32         4        N 
+       204       136        10880         5         7    1.2.1.3.3.1                end_of_Scan_Load - Overlap                         31        0         4        Y 
+       205       137        10880         5         7    1.2.1.3.3.4                Measure_PO                                          0        1         4        Y 
+       207       139        11040         5         7    1.2.1.3.3.5                Scan_Unload - Shift - Overlap                       0       32         5        Y 
+       207       139        11040         6         8    1.2.1.3.4.1                Scan_Load - Shift - Overlap                         0       32         5        N 
+       238       170        13600         6         8    1.2.1.3.4.1                end_of_Scan_Load - Overlap                         31        0         5        Y 
+       239       171        13600         6         8    1.2.1.3.4.4                Measure_PO                                          0        1         5        Y 
+       241       173        13760         6         8    1.2.1.3.4.5                Scan_Unload - Shift - Overlap                       0       32         6        Y 
+       241       173        13760         7         9    1.2.1.3.5.1                Scan_Load - Shift - Overlap                         0       32         6        N 
+       272       204        16320         7         9    1.2.1.3.5.1                end_of_Scan_Load - Overlap                         31        0         6        Y 
+       273       205        16320         7         9    1.2.1.3.5.4                Measure_PO                                          0        1         6        Y 
+       275       207        16480         7         9    1.2.1.3.5.5                Scan_Unload - Shift - Overlap                       0       32         7        Y 
+       275       207        16480         8        10    1.2.1.3.6.1                Scan_Load - Shift - Overlap                         0       32         7        N 
+       306       238        19040         8        10    1.2.1.3.6.1                end_of_Scan_Load - Overlap                         31        0         7        Y 
+       307       239        19040         8        10    1.2.1.3.6.4                Measure_PO                                          0        1         7        Y 
+       309       241        19200         8        10    1.2.1.3.6.5                Scan_Unload - Shift - Overlap                       0       32         8        Y 
+       309       241        19200         9        11    1.2.1.3.7.1                Scan_Load - Shift - Overlap                         0       32         8        N 
+       340       272        21760         9        11    1.2.1.3.7.1                end_of_Scan_Load - Overlap                         31        0         8        Y 
+       341       273        21760         9        11    1.2.1.3.7.4                Measure_PO                                          0        1         8        Y 
+       343       275        21920         9        11    1.2.1.3.7.5                Scan_Unload - Shift - Overlap                       0       32         9        Y 
+       343       275        21920        10        12    1.2.1.3.8.1                Scan_Load - Shift - Overlap                         0       32         9        N 
+       374       306        24480        10        12    1.2.1.3.8.1                end_of_Scan_Load - Overlap                         31        0         9        Y 
+       375       307        24480        10        12    1.2.1.3.8.4                Measure_PO                                          0        1         9        Y 
+       377       309        24640        10        12    1.2.1.3.8.5                Scan_Unload - Shift - Overlap                       0       32        10        Y 
+       377       309        24640        11        13    1.2.1.3.9.1                Scan_Load - Shift - Overlap                         0       32        10        N 
+       408       340        27200        11        13    1.2.1.3.9.1                end_of_Scan_Load - Overlap                         31        0        10        Y 
+       409       341        27200        11        13    1.2.1.3.9.4                Measure_PO                                          0        1        10        Y 
+       411       343        27360        11        13    1.2.1.3.9.5                Scan_Unload - Shift - Overlap                       0       32        11        Y 
+       411       343        27360        12        14    1.2.1.3.10.1               Scan_Load - Shift - Overlap                         0       32        11        N 
+       442       374        29920        12        14    1.2.1.3.10.1               end_of_Scan_Load - Overlap                         31        0        11        Y 
+       443       375        29920        12        14    1.2.1.3.10.4               Measure_PO                                          0        1        11        Y 
+       445       377        30080        12        14    1.2.1.3.10.5               Scan_Unload - Shift - Overlap                       0       32        12        Y 
+       445       377        30080        13        15    1.2.1.3.11.1               Scan_Load - Shift - Overlap                         0       32        12        N 
+       476       408        32640        13        15    1.2.1.3.11.1               end_of_Scan_Load - Overlap                         31        0        12        Y 
+       477       409        32640        13        15    1.2.1.3.11.4               Measure_PO                                          0        1        12        Y 
+       479       411        32800        13        15    1.2.1.3.11.5               Scan_Unload - Shift - Overlap                       0       32        13        Y 
+       479       411        32800        14        16    1.2.1.3.12.1               Scan_Load - Shift - Overlap                         0       32        13        N 
+       510       442        35360        14        16    1.2.1.3.12.1               end_of_Scan_Load - Overlap                         31        0        13        Y 
+       511       443        35360        14        16    1.2.1.3.12.4               Measure_PO                                          0        1        13        Y 
+       513       445        35520        14        16    1.2.1.3.12.5               Scan_Unload - Shift - Overlap                       0       32        14        Y 
+       513       445        35520        15        17    1.2.1.3.13.1               Scan_Load - Shift - Overlap                         0       32        14        N 
+       544       476        38080        15        17    1.2.1.3.13.1               end_of_Scan_Load - Overlap                         31        0        14        Y 
+       545       477        38080        15        17    1.2.1.3.13.4               Measure_PO                                          0        1        14        Y 
+       547       479        38240        15        17    1.2.1.3.13.5               Scan_Unload - Shift - Overlap                       0       32        15        Y 
+       547       479        38240        16        18    1.2.1.3.14.1               Scan_Load - Shift - Overlap                         0       32        15        N 
+       578       510        40800        16        18    1.2.1.3.14.1               end_of_Scan_Load - Overlap                         31        0        15        Y 
+       579       511        40800        16        18    1.2.1.3.14.4               Measure_PO                                          0        1        15        Y 
+       581       513        40960        16        18    1.2.1.3.14.5               Scan_Unload - Shift - Overlap                       0       32        16        Y 
+       581       513        40960        17        19    1.2.1.3.15.1               Scan_Load - Shift - Overlap                         0       32        16        N 
+       612       544        43520        17        19    1.2.1.3.15.1               end_of_Scan_Load - Overlap                         31        0        16        Y 
+       613       545        43520        17        19    1.2.1.3.15.4               Measure_PO                                          0        1        16        Y 
+       615       547        43680        17        19    1.2.1.3.15.5               Scan_Unload - Shift - Overlap                       0       32        17        Y 
+       615       547        43680        18        20    1.2.1.3.16.1               Scan_Load - Shift - Overlap                         0       32        17        N 
+       646       578        46240        18        20    1.2.1.3.16.1               end_of_Scan_Load - Overlap                         31        0        17        Y 
+       647       579        46240        18        20    1.2.1.3.16.4               Measure_PO                                          0        1        17        Y 
+       649       581        46400        18        20    1.2.1.3.16.5               Scan_Unload - Shift - Overlap                       0       32        18        Y 
+       649       581        46400        19        21    1.2.1.4.1.1                Scan_Load - Shift - Overlap                         0       32        18        N 
+       680       612        48960        19        21    1.2.1.4.1.1                end_of_Scan_Load - Overlap                         31        0        18        Y 
+       681       613        48960        19        21    1.2.1.4.1.4                Measure_PO                                          0        1        18        Y 
+       683       615        49120        19        21    1.2.1.4.1.5                Scan_Unload - Shift - Overlap                       0       32        19        Y 
+       683       615        49120        20        22    1.2.1.4.2.1                Scan_Load - Shift - Overlap                         0       32        19        N 
+       714       646        51680        20        22    1.2.1.4.2.1                end_of_Scan_Load - Overlap                         31        0        19        Y 
+       715       647        51680        20        22    1.2.1.4.2.4                Measure_PO                                          0        1        19        Y 
+       717       649        51840        20        22    1.2.1.4.2.5                Scan_Unload - Shift - Overlap                       0       32        20        Y 
+       717       649        51840        21        23    1.2.1.4.3.1                Scan_Load - Shift - Overlap                         0       32        20        N 
+       748       680        54400        21        23    1.2.1.4.3.1                end_of_Scan_Load - Overlap                         31        0        20        Y 
+       749       681        54400        21        23    1.2.1.4.3.4                Measure_PO                                          0        1        20        Y 
+       751       683        54560        21        23    1.2.1.4.3.5                Scan_Unload - Shift - Overlap                       0       32        21        Y 
+       751       683        54560        22        24    1.2.1.4.4.1                Scan_Load - Shift - Overlap                         0       32        21        N 
+       782       714        57120        22        24    1.2.1.4.4.1                end_of_Scan_Load - Overlap                         31        0        21        Y 
+       783       715        57120        22        24    1.2.1.4.4.4                Measure_PO                                          0        1        21        Y 
+       785       717        57280        22        24    1.2.1.4.4.5                Scan_Unload - Shift - Overlap                       0       32        22        Y 
+       785       717        57280        23        25    1.2.1.4.5.1                Scan_Load - Shift - Overlap                         0       32        22        N 
+       816       748        59840        23        25    1.2.1.4.5.1                end_of_Scan_Load - Overlap                         31        0        22        Y 
+       817       749        59840        23        25    1.2.1.4.5.4                Measure_PO                                          0        1        22        Y 
+       819       751        60000        23        25    1.2.1.4.5.5                Scan_Unload - Shift - Overlap                       0       32        23        Y 
+       819       751        60000        24        26    1.2.1.4.6.1                Scan_Load - Shift - Overlap                         0       32        23        N 
+       850       782        62560        24        26    1.2.1.4.6.1                end_of_Scan_Load - Overlap                         31        0        23        Y 
+       851       783        62560        24        26    1.2.1.4.6.4                Measure_PO                                          0        1        23        Y 
+       853       785        62720        24        26    1.2.1.4.6.5                Scan_Unload - Shift - Overlap                       0       32        24        Y 
+       853       785        62720        25        27    1.2.1.4.7.1                Scan_Load - Shift - Overlap                         0       32        24        N 
+       884       816        65280        25        27    1.2.1.4.7.1                end_of_Scan_Load - Overlap                         31        0        24        Y 
+       885       817        65280        25        27    1.2.1.4.7.4                Measure_PO                                          0        1        24        Y 
+       887       819        65440        25        27    1.2.1.4.7.5                Scan_Unload - Shift - Overlap                       0       32        25        Y 
+       887       819        65440        26        28    1.2.1.4.8.1                Scan_Load - Shift - Overlap                         0       32        25        N 
+       918       850        68000        26        28    1.2.1.4.8.1                end_of_Scan_Load - Overlap                         31        0        25        Y 
+       919       851        68000        26        28    1.2.1.4.8.4                Measure_PO                                          0        1        25        Y 
+       921       853        68160        26        28    1.2.1.4.8.5                Scan_Unload - Shift - Overlap                       0       32        26        Y 
+       921       853        68160        27        29    1.2.1.4.9.1                Scan_Load - Shift - Overlap                         0       32        26        N 
+       952       884        70720        27        29    1.2.1.4.9.1                end_of_Scan_Load - Overlap                         31        0        26        Y 
+       953       885        70720        27        29    1.2.1.4.9.4                Measure_PO                                          0        1        26        Y 
+       955       887        70880        27        29    1.2.1.4.9.5                Scan_Unload - Shift - Overlap                       0       32        27        Y 
+       955       887        70880        28        30    1.2.1.4.10.1               Scan_Load - Shift - Overlap                         0       32        27        N 
+       986       918        73440        28        30    1.2.1.4.10.1               end_of_Scan_Load - Overlap                         31        0        27        Y 
+       987       919        73440        28        30    1.2.1.4.10.4               Measure_PO                                          0        1        27        Y 
+       989       921        73600        28        30    1.2.1.4.10.5               Scan_Unload - Shift - Overlap                       0       32        28        Y 
+       989       921        73600        29        31    1.2.1.4.11.1               Scan_Load - Shift - Overlap                         0       32        28        N 
+      1020       952        76160        29        31    1.2.1.4.11.1               end_of_Scan_Load - Overlap                         31        0        28        Y 
+      1021       953        76160        29        31    1.2.1.4.11.4               Measure_PO                                          0        1        28        Y 
+      1023       955        76320        29        31    1.2.1.4.11.5               Scan_Unload - Shift - Overlap                       0       32        29        Y 
+      1023       955        76320        30        32    1.2.1.4.12.1               Scan_Load - Shift - Overlap                         0       32        29        N 
+      1054       986        78880        30        32    1.2.1.4.12.1               end_of_Scan_Load - Overlap                         31        0        29        Y 
+      1055       987        78880        30        32    1.2.1.4.12.4               Measure_PO                                          0        1        29        Y 
+      1057       989        79040        30        32    1.2.1.4.12.5               Scan_Unload - Shift - Overlap                       0       32        30        Y 
+      1057       989        79040        31        33    1.2.1.4.13.1               Scan_Load - Shift - Overlap                         0       32        30        N 
+      1088      1020        81600        31        33    1.2.1.4.13.1               end_of_Scan_Load - Overlap                         31        0        30        Y 
+      1089      1021        81600        31        33    1.2.1.4.13.4               Measure_PO                                          0        1        30        Y 
+      1091      1023        81760        31        33    1.2.1.4.13.5               Scan_Unload - Shift - Overlap                       0       32        31        Y 
+      1091      1023        81760        32        34    1.2.1.4.14.1               Scan_Load - Shift - Overlap                         0       32        31        N 
+      1122      1054        84320        32        34    1.2.1.4.14.1               end_of_Scan_Load - Overlap                         31        0        31        Y 
+      1123      1055        84320        32        34    1.2.1.4.14.4               Measure_PO                                          0        1        31        Y 
+      1125      1057        84480        32        34    1.2.1.4.14.5               Scan_Unload - Shift                                 0       32        32        N 
+      1156      1088        87040        32        34    1.2.1.4.14.5               end_of_Scan_Unload                                 31        0        32        Y 

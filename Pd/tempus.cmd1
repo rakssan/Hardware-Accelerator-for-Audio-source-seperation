@@ -1,0 +1,92 @@
+#######################################################
+#                                                     
+#  Tempus Timing Signoff Solution Command Logging File                     
+#  Created on Tue Nov 24 10:16:46 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Tempus Timing Signoff Solution v21.18-s100_1 (64bit) 07/24/2023 10:44 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.18-s100_1 NR230707-1955/21_18-UB (database version 18.20.605) {superthreading v2.17}
+#@(#)CDS: AAE 21.18-s017 (64bit) 07/24/2023 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.18-s023_1 () Jul 22 2023 21:47:22 ( )
+#@(#)CDS: SYNTECH 21.18-s011_1 () Jul 21 2023 10:04:21 ( )
+#@(#)CDS: CPE v21.18-s054
+
+read_design -physical_data mac_unit.enc.dat/ mac_unit
+all_setup_analysis_views
+all_hold_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+read_spef mac_unit.spef
+read_sdf mac_unit.sdf
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+zoomSelected
+zoomSelected
+all_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+get_analysis_view $view -delay_corner
+get_delay_corner $dc -rc_corner
+change_cell -inst {acc_reg[26]} -cell DFFRX1
+redraw
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+zoomSelected
+zoomSelected
+all_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+get_analysis_view $view -delay_corner
+get_delay_corner $dc -rc_corner
+change_cell -inst {acc_reg[26]} -cell DFFRXL
+redraw
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -late > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+deselectAll
+selectInst {acc_reg[26]}
+zoomBox 75.78700 7.26050 85.30250 11.77000
+zoomBox 78.22900 8.54900 81.81850 10.25000
+zoomBox 79.15050 9.03450 80.50450 9.67600
+zoomBox 79.49700 9.21700 80.01000 9.46000
+deselectAll
+selectObject Pin {acc_reg[26]/CK}
+deselectAll
+selectObject Pin {acc_reg[26]/CK}
+zoomBox 78.89650 8.20950 81.96650 9.66450
+fit
+deselectAll
+selectInst csa_tree_ADD_TC_OP_groupi_g7805__5122
+deselectAll
+selectInst csa_tree_ADD_TC_OP_groupi_g7584__5526_dup
+deselectAll
+selectInst csa_tree_ADD_TC_OP_groupi_g8101__2398
+deselectAll
+selectInst csa_tree_ADD_TC_OP_groupi_g7818__2346
+write_eco -format innovus -output setup.tcl
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+zoomSelected
+zoomSelected
+all_analysis_views
+all_setup_analysis_views
+all_hold_analysis_views
+get_analysis_view $view -delay_corner
+get_delay_corner $dc -rc_corner
+change_cell -inst {acc_reg[26]} -cell DFFRX1
+redraw
+get_time_unit
+report_timing -machine_readable -max_paths 10000 -max_slack 0.75 -path_exceptions all -early > top.mtarpt
+load_timing_debug_report -name default_report top.mtarpt -max_path_num 10000 -updateCategory 0
+write_eco -format innovus -output hold.tcl
